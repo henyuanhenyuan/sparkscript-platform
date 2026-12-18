@@ -1,0 +1,90 @@
+{
+  "case_id": "B17",
+  "source_sequence": 17,
+  "title": "腮红刷｜新手教程",
+  "source_url": "https://v.douyin.com/ZQraCTBtxEg/",
+  "video_id": "7702078793943613093",
+  "user_label": "不认可",
+  "original_assistant_label": "认可",
+  "calibrated_assistant_label": "不认可",
+  "calibration_status": "explicit_feedback_label_changed",
+  "keep_items": [
+    {
+      "text": "多刷选一把、两种质地同手法、刷头解释用法可作局部结构参考，不能直接照拍整片。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "calibrated_for_this_case"
+    }
+  ],
+  "redo_or_reject_items": [
+    {
+      "text": "深绿背景、人脸和手分散注意，产品优势段刷子贴边且不突出。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "calibrated_for_this_case"
+    },
+    {
+      "text": "妆造和腮红结果未充分突出刷子价值，眼部特征抢镜，整体拍摄需重做。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "calibrated_for_this_case"
+    },
+    {
+      "text": "分别按刷头、接触动作及腮红结果组织背景、光线、构图与妆造。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "calibrated_for_this_case"
+    }
+  ],
+  "withdrawn_reasons": [
+    {
+      "text": "教学逻辑和动作对应即可整体认可。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "withdrawn_for_this_case"
+    },
+    {
+      "text": "脸部靠近镜头就说明腮红效果展示充分。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "withdrawn_for_this_case"
+    }
+  ],
+  "remaining_disagreement": "无整体标签差异；理由确认范围和证据缺口仍保留。",
+  "evidence_status": {
+    "current_pass": "existing_material_consolidation_only",
+    "new_playback": false,
+    "new_audio_listen": false,
+    "new_model_call": false,
+    "source_visual_basis": "sampled_frames_ASR_OCR",
+    "independent_audio_evidence": "not_available",
+    "feedback_audio": null,
+    "source_boundary": "既有拆解记录、用户明确反馈与三张截图；本轮未新增核听或完整动态复看。",
+    "attached_image_count": 3,
+    "performance": "not_verified",
+    "product_facts": "source_claims_not_verified"
+  },
+  "unresolved": [
+    "未听原音，不判断语气自然度、口播停顿或音乐；手法流畅性仍需动态视频核验。",
+    "已用字幕修正“腮红刷、点一下、蹭掉余粉、斜坡设计、面部轮廓”等ASR错字，关键时间与画面相符。",
+    "液体腮红未见完整演示，不能由另两种自动推出；刷子身份、材质和适用范围未独立核实，没有投放数据。",
+    "刷头和淡粉腮红可见，不夸大为完全看不见；绿色、美瞳、淡妆不是通用禁项。"
+  ],
+  "rule_ids": [
+    "R01",
+    "R10"
+  ],
+  "obsolete_reason_candidates": [],
+  "source_review": "<ARCHIVE_ROOT>/2026-10-30/20条视频标准校准/reviews/7702078793943613093.json",
+  "source_review_sha256": "768b9a8be7c73d3202e799ab28a3ff34fabd08095b59db575644898d92d28b49",
+  "source_calibration": "<ARCHIVE_ROOT>/2026-10-30/MCN达人内容体系/skills/mcn-creator-video-analysis/references/cases/17.json",
+  "source_calibration_sha256": "a6c963b4625e1a13d77f0517f40475e662ccffe7fac84c13a9097abb52a5bf05",
+  "suggested_rule_meanings": [
+    "视觉优先",
+    "妆造服务卖点",
+    "局部可借与整片分开"
+  ],
+  "original_review_record_status": "historical_source_only_not_current_confirmed_reason",
+  "original_summary": "内容机制推断，未经投放数据验证。认可这条围绕工具选择展开的演示：开头从一把刷子堆里挑出常用款，理由是兼容不同质地；随后一侧用膏状、一侧用粉状，展示相同点拍法，再给眼部用途与刷毛、斜坡结构。没有复杂情节，胜在问题、动作和观察结果一直对应，适合作为“我为什么常用这一个工具”的讲解参考。",
+  "original_unreviewed_reasons": [],
+  "original_unreviewed_reasons_status": "历史候选，须先排除 withdrawn_reasons 和 obsolete_reason_candidates，不等于现行结论或用户确认。",
+  "user_feedback_verbatim": "腮红刷：\n首先需要建立一个认知，判断视频不能只以脚本文案和逻辑框架作为判断标准，作为视频平台，画面的重要性远高于文案；\n画面里需要包含的信息密度很多，比如说拍摄背景需要符合产品使用场景；光线明亮能够让用户看清产品和使用效果；人物造型符合产品，更好的突出产品效果；画面以突出产品为主，达人为辅。显然这条视频上述四点都没有做到。\n例如：\n1.很暗的绿色墙面背景成了视觉中心，根本无法聚焦在腮红刷或者达人脸上\n[图片]\n2.此时达人在讲解产品优势，但产品几乎马上就要出画了，占据画面中心的反而是达人的脸和手\n[图片]\n3.彩妆工具和彩妆产品同理（底妆类可除外），完整的妆面在画面上效果会更好，但图里可以看出达人的妆容比较简单，并且上完腮红的效果并不明显，美瞳也成了一个抢镜的元素\n[图片]",
+  "original_script_status": "existing_ASR_OCR_with_gaps_preserved_at_source",
+  "batch": "second20",
+  "specific_feedback": true,
+  "feedback_file": "references/cases/17.json"
+}

@@ -1,0 +1,98 @@
+{
+  "case_id": "B14",
+  "source_sequence": 14,
+  "title": "N3面膜｜大干皮",
+  "source_url": "https://v.douyin.com/-pDWCZMBOus/",
+  "video_id": "7701977894444551419",
+  "user_label": "部分认可",
+  "original_assistant_label": "部分认可",
+  "calibrated_assistant_label": "部分认可",
+  "calibration_status": "labels_match_reasons_uncalibrated",
+  "keep_items": [
+    {
+      "text": "把物理结构对应到一个非常具体的痛点，观众能看到为什么这款不同；这是本片最值得前置的理由。",
+      "time_range_seconds": [
+        23.5,
+        35.6
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    },
+    {
+      "text": "不是只讲敷完水润，而是补了消费者真正关心的上妆场景，前后购买动机接得住。",
+      "time_range_seconds": [
+        35.6,
+        39.7
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    },
+    {
+      "text": "给出数量型机制，能理解买什么送什么；但没有到手价，迁移需补当期真实活动。",
+      "time_range_seconds": [
+        39.7,
+        49
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    }
+  ],
+  "redo_or_reject_items": [
+    {
+      "text": "痛点清楚，但说干燥、卡粉时一直是敷膜状态，没有相应问题近景；鼻子蓝色设计虽醒目，观众尚不知用途。",
+      "time_range_seconds": [
+        0,
+        9.8
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    },
+    {
+      "text": "倒液体是有效演示，可保留；随后滑嫩水润的近似描述占时较长，和一般面膜的表现区别有限。",
+      "time_range_seconds": [
+        9.8,
+        23.5
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    }
+  ],
+  "withdrawn_reasons": [],
+  "remaining_disagreement": "无整体标签差异；理由确认范围和证据缺口仍保留。",
+  "evidence_status": {
+    "current_pass": "existing_material_consolidation_only",
+    "new_playback": false,
+    "new_audio_listen": false,
+    "new_model_call": false,
+    "source_visual_basis": "sampled_frames_ASR_OCR",
+    "independent_audio_evidence": "not_available",
+    "feedback_audio": null,
+    "source_boundary": "No detailed user reason calibration",
+    "attached_image_count": 0,
+    "performance": "not_verified",
+    "product_facts": "source_claims_not_verified"
+  },
+  "unresolved": [
+    "画面中的光泽无法单独证明长期修护；原片字幕与ASR少数字词有偏差，分析以动作顺序为主。",
+    "用户只有整体标签，未逐项确认原分析理由；不得把旧理由升级为已校准标准。"
+  ],
+  "rule_ids": [],
+  "obsolete_reason_candidates": [
+    "没有到手价不能单独减分。",
+    "痛点或独特设计必须前置的建议应结合实际镜头作用，不固定套顺序。"
+  ],
+  "source_review": "<ARCHIVE_ROOT>/2026-10-30/20条视频标准校准/reviews/7701977894444551419.json",
+  "source_review_sha256": "17ac5ccbc6382a116381bf58fcd16c8eaa747d708c519b40ad26b36ce31e718a",
+  "source_calibration": null,
+  "source_calibration_sha256": null,
+  "suggested_rule_meanings": [],
+  "original_review_record_status": "historical_source_only_not_current_confirmed_reason",
+  "original_summary": "鼻翼覆盖和后续上妆是明确、可复刻的好段落，但最有差异的鼻贴设计直到中段才讲清；前半用大干皮、补水、光泽反复铺垫，开头的辨识度低于后半。",
+  "original_unreviewed_reasons": [],
+  "original_unreviewed_reasons_status": "历史候选，须先排除 withdrawn_reasons 和 obsolete_reason_candidates，不等于现行结论或用户确认。",
+  "user_feedback_verbatim": null,
+  "original_script_status": "existing_ASR_OCR_with_gaps_preserved_at_source",
+  "candidate_excerpt_note": "列主要原分析候选；完整旧分段见 source_review，不表示全部理由已确认。",
+  "batch": "second20",
+  "specific_feedback": false
+}

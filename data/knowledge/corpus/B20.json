@@ -1,0 +1,102 @@
+{
+  "case_id": "B20",
+  "source_sequence": 20,
+  "title": "家用面部刮痧美容仪",
+  "source_url": "https://v.douyin.com/w-8KHxz-bps/",
+  "video_id": "7683401828633717169",
+  "user_label": "不认可",
+  "original_assistant_label": "待核验",
+  "calibrated_assistant_label": "待核验",
+  "calibration_status": "unresolved_label_disagreement",
+  "keep_items": [
+    {
+      "text": "能看见使用前的准备，但仅凭画面不知道开头提出什么问题，不能补写钩子或痛点。",
+      "time_range_seconds": [
+        0,
+        21
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    },
+    {
+      "text": "有外形介绍动作，能衔接后续示范；镜头仍偏远，品牌、档位等信息不可辨。",
+      "time_range_seconds": [
+        21,
+        33
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    }
+  ],
+  "redo_or_reject_items": [
+    {
+      "text": "画面信息变化较少，一分多钟主要是同类动作；若口播没有新增解释，会使信息节奏拖长，需核验声音后再定。",
+      "time_range_seconds": [
+        33,
+        99
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    },
+    {
+      "text": "增加了一个部位，但没有局部特写帮助看清操作要领或变化，后退反而减少面部可见细节。",
+      "time_range_seconds": [
+        99,
+        118
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    },
+    {
+      "text": "采样到的结尾仍在操作，未看到明确停手后对照或产品收尾；因此目前只能说视觉闭环弱，不能断言口播没有成交引导。",
+      "time_range_seconds": [
+        118,
+        138.53
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    }
+  ],
+  "withdrawn_reasons": [],
+  "remaining_disagreement": "用户不认可，原助手待核验；低置信度ASR及无可用连续字幕，不能补造完整文案或强行不认可。",
+  "evidence_status": {
+    "current_pass": "existing_material_consolidation_only",
+    "new_playback": false,
+    "new_audio_listen": false,
+    "new_model_call": false,
+    "source_visual_basis": "sampled_frames_only_unreliable_ASR_excluded",
+    "independent_audio_evidence": "not_available",
+    "feedback_audio": null,
+    "source_boundary": "No detailed user reason calibration",
+    "attached_image_count": 0,
+    "performance": "not_verified",
+    "product_facts": "source_claims_not_verified",
+    "complete_script_available": false
+  },
+  "unresolved": [
+    "语种与原文均未可靠确认；不采用本地模型根据低置信度转写生成的中文解释。",
+    "只能完成画面拆解，完整文案、声音节奏、价格及背书判断待核验。",
+    "用户只有整体标签，未逐项确认原分析理由；不得把旧理由升级为已校准标准。",
+    "口播、语种、声音节奏、价格与背书未可靠恢复；补可靠原声转写或人工听译前不完成整片标签。"
+  ],
+  "rule_ids": [
+    "R10"
+  ],
+  "obsolete_reason_candidates": [
+    "仅画面重复不能推断口播无新信息、无钩子或无成交引导。"
+  ],
+  "source_review": "<ARCHIVE_ROOT>/2026-10-30/20条视频标准校准/reviews/7683401828633717169.json",
+  "source_review_sha256": "460df768717da7cb4b184806e32e1f78850205f241a33927dac3f8c5c5d82404",
+  "source_calibration": null,
+  "source_calibration_sha256": null,
+  "suggested_rule_meanings": [],
+  "original_review_record_status": "historical_source_only_not_current_confirmed_reason",
+  "original_summary": "画面层面，约2分18秒以同一机位反复按摩为主，使用步骤能看懂，但缺少明显的结果回收与产品信息近景。口播无法可靠转写，因此暂不对整条说服逻辑下认可/不认可结论。",
+  "original_unreviewed_reasons": [],
+  "original_unreviewed_reasons_status": "历史候选，须先排除 withdrawn_reasons 和 obsolete_reason_candidates，不等于现行结论或用户确认。",
+  "user_feedback_verbatim": null,
+  "original_script_status": "unreliable_cannot_recover",
+  "candidate_excerpt_note": "列主要原分析候选；完整旧分段见 source_review，不表示全部理由已确认。",
+  "batch": "second20",
+  "specific_feedback": false
+}

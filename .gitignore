@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+apps/web/vite.config.js
+apps/web/vite.config.d.ts
+
+# Env and secrets
+.env
+.env.*
+!.env.example
+.dev.vars*
+*.pem
+
+# Local runtime
+.local-debug/
+.planning/
+.playwright-mcp/
+.claude/settings.local.json
+var/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+.worker-runs/
+services/sources/target/
+/unsloth_compiled_cache/

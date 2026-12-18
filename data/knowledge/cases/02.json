@@ -1,0 +1,44 @@
+{
+  "recorded_at": "2026-10-30T14:21:28.281951+08:00",
+  "scope": "带货创意的整体及局部借鉴价值",
+  "user_label": "认可",
+  "evidence_boundary": "内容机制分析；不将心理作用写成商品事实或已验证投放效果。音乐/音效信息来源于用户听审反馈，本轮未重新核听原音。",
+  "case_sequence": 2,
+  "video_id": "7693102933592023386",
+  "title": "转色液｜底妆干净轻薄",
+  "source_url": "https://v.douyin.com/zQVJA8w7XAs/",
+  "user_feedback_verbatim": "认可第二条：选择理由还需要增加一个内容形式新颖（包括开头但不局限于开头），00:00—00:18都不是传统的口播+画面的形式，而是用很有热度的ai音乐歌词+画面演绎的形式，解决完第一个问题自然的接过人声口播，这一点也很重要，形式新颖有时候比内容更难得更值得借鉴",
+  "feedback_id": "7f1c23c0af8e97011020b150d06248fa232ba2fcea774bf7f67e15b0bb7c6b99",
+  "assistant_judgment_before": "认可",
+  "assistant_judgment_calibrated": "认可",
+  "correction_type": "标签维持认可，补充遗漏的声画形式与转换方式",
+  "revision_basis": "字幕和静帧拆解遗漏了声音承担叙述的方式，未识别前18秒的形式创新及与后续真人口播的衔接。",
+  "report_corrections": [
+    {
+      "location": "选择理由",
+      "add": "据用户听审反馈，00:00—00:18使用有热度的AI音乐歌词与画面演绎共同完成第一个问题的说明，再自然切换真人口播。形式变化贯穿一个完整的信息段，应作为主要借鉴点列出。"
+    },
+    {
+      "location": "00:00—00:18 跨段形式层",
+      "add": "在原有内容分段之外，标注音乐歌词承担的叙述、画面对应动作、问题完成节点和人声接入；不把这18秒统一写成常规口播或仅评价前三秒。"
+    },
+    {
+      "location": "迁移提示",
+      "add": "同时交接歌词叙述与动作演绎配合、音乐到人声的切换设计；根据目标内容保留形式创新，不仅迁移文字。"
+    }
+  ],
+  "generalization_boundary": "AI音乐来源、热度及精确切换点依据用户反馈，尚未独立核听或查证；有新形式不自动证明投放表现更好。",
+  "attachments": [
+    {
+      "path": "assets/calibration-images/02_转色液_选择理由批注.jpg",
+      "sha256": "ca8438e1acf35787cee2699a144b7d3b87330f598d8ed3dcdc9d720f676ca5e4",
+      "path_base": "skill_root",
+      "source_path": "<ARCHIVE_ROOT>/2026-10-30/20条视频标准校准/_过程文件/标准校准/用户反馈截图/02_转色液_选择理由批注.jpg"
+    }
+  ],
+  "provenance": {
+    "source_calibration": "<ARCHIVE_ROOT>/2026-10-30/20条视频标准校准/_过程文件/标准校准/02_转色液_内容形式校准.json",
+    "source_sha256": "67e0b3c601052d12ae0378529296c988a9dec6ab48237396671edfb468fd0d6a",
+    "copied_at": "2026-10-30T15:45:45.857927+08:00"
+  }
+}

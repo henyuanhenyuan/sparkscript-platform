@@ -1,0 +1,14 @@
+{
+  "case_id": "C03",
+  "video_id": "7697192481889074085",
+  "title": "VT痘痘贴",
+  "user_label": "认可",
+  "original_judgment": "认可",
+  "calibrated_judgment": "认可",
+  "feedback_type": "general_confirmation",
+  "feedback": "其余的没有问题",
+  "updated_at": "2026-10-31T14:37:25.951835+08:00",
+  "corpus_file": "references/corpus/C03.json",
+  "image": null,
+  "new_audio_listen": false
+}

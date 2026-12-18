@@ -1,0 +1,103 @@
+{
+  "case_id": "A06",
+  "batch": "first10",
+  "source_label": "部分认可",
+  "product_title": "毛戈平黑霜",
+  "creator": "旺旺小仙（专场版）",
+  "source_reason_summary": "源文档认可早起/通勤的具体痛点与自然分享、不堆专业术语的文案；不认可粗糙无质感的产品空镜，以及模糊、太远、看不清皮肤状态的使用镜头。文案优点与镜头问题分开处理。",
+  "keep_items": [
+    {
+      "item": "早起与通勤化妆情境切入",
+      "source_lines": [
+        513,
+        517
+      ],
+      "source_time_range": null,
+      "why": "明确一个生活需求，便于消费者理解使用价值。"
+    },
+    {
+      "item": "自然分享、少专业术语的卖点表达",
+      "source_lines": [
+        519,
+        519
+      ],
+      "source_time_range": null,
+      "why": "保留达人分享口吻和日常可理解的描述。"
+    }
+  ],
+  "redo_or_reject_items": [
+    {
+      "item": "产品空镜粗糙、缺少质感",
+      "source_lines": [
+        521,
+        525
+      ],
+      "why": "产品出现不等于商品外观被有效展示。",
+      "kind": "visual"
+    },
+    {
+      "item": "使用场景画面模糊且距离太远",
+      "source_lines": [
+        527,
+        529
+      ],
+      "why": "源文档指出皮肤状态与重点看不清，需按主体展示任务调整景别与清晰度。",
+      "kind": "visual"
+    }
+  ],
+  "rule_candidates": [
+    {
+      "id": "script_visual_separate_acceptance",
+      "rule": "自然脚本可保留，粗糙空镜或看不清使用结果仍需重做；整体可判部分认可。",
+      "scope": "有明确文案价值、镜头可替换的达人案例。",
+      "source_lines": [
+        513,
+        529
+      ]
+    },
+    {
+      "id": "clarity_of_main_display",
+      "rule": "主体产品及使用效果的拍摄失焦或过远，不能用文案说明替代。",
+      "scope": "本例为展示不足；与有明确审核目的的痛点/竞品遮蔽分开判断。",
+      "source_lines": [
+        523,
+        529
+      ]
+    }
+  ],
+  "unresolved": [
+    "本轮未看原片，‘模糊’的技术原因不能独立断定；源文档将其作为使用场景拍摄问题。",
+    "与A10为同达人同商品、不同视频，须保留独立链接和判断，不能按达人或商品合并。"
+  ],
+  "source_url": "https://v.douyin.com/lSFzdcC_zuo/",
+  "source_lines": {
+    "start": 501,
+    "end": 530
+  },
+  "source_document": "<ARCHIVE_DOWNLOADS>/达人带货视频拆解首批.md",
+  "source_sha256": "d63711396bc4c61254a18e1686632e511e1d62204a3e0f1b55981241084c5edc",
+  "source_image_reference_count": 2,
+  "evidence_status": {
+    "mode": "document_based",
+    "new_video_review": false,
+    "new_audio_review": false,
+    "new_image_review": false,
+    "source_evaluation_preserved": true,
+    "video_id_resolved": false
+  },
+  "title": "毛戈平黑霜",
+  "user_label": "部分认可",
+  "original_assistant_label": null,
+  "calibrated_assistant_label": null,
+  "calibration_status": "user_source_document",
+  "withdrawn_reasons": [],
+  "obsolete_reason_candidates": [],
+  "specific_feedback": false,
+  "rule_ids": [
+    "R01",
+    "R02",
+    "R04",
+    "R09",
+    "R10"
+  ]
+}

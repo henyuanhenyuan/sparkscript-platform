@@ -1,0 +1,83 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-mcn}
+      POSTGRES_USER: ${POSTGRES_USER:-mcn}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change-me}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - "127.0.0.1:5434:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-mcn} -d ${POSTGRES_DB:-mcn}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  searxng:
+    build: ./infra/searxng
+    volumes:
+      - searchconfig:/etc/searxng
+
+  sources:
+    build: ./services/sources
+    environment:
+      SOURCE_BIND_HOST: 0.0.0.0
+      RESEARCH_BRIDGE_TOKEN: ${RESEARCH_BRIDGE_TOKEN:-}
+      SEARXNG_URL: ${SEARXNG_URL:-http://searxng:8080}
+      TIKHUB_API_KEY: ${TIKHUB_API_KEY:-}
+      TIKHUB_BASE_URL: ${TIKHUB_BASE_URL:-https://api.tikhub.io}
+      RPA_BUYIN_URL: ${RPA_BUYIN_URL:-}
+      RPA_BUYIN_STATE: /run/buyin/storage-state.json
+      TIKHUB_DETAIL_BUDGET: ${TIKHUB_DETAIL_BUDGET:-12}
+      MEDIA_MODEL_BASE_URL: ${MEDIA_MODEL_BASE_URL:-}
+      MEDIA_MODEL_NAME: ${MEDIA_MODEL_NAME:-}
+      MEDIA_MODEL_API_KEY: ${MEDIA_MODEL_API_KEY:-}
+      MEDIA_CDN_HOSTS: ${MEDIA_CDN_HOSTS:-}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ${BUYIN_AUTH_DIR:-./var/buyin}:/run/buyin:ro
+    depends_on:
+      - searxng
+
+  api:
+    build:
+      context: .
+      dockerfile: services/api/Dockerfile
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATABASE_URL: ${CONTAINER_DATABASE_URL:-postgresql+asyncpg://${POSTGRES_USER:-mcn}:${POSTGRES_PASSWORD:-change-me}@db:5432/${POSTGRES_DB:-mcn}}
+      OLLAMA_BASE_URL: ${CONTAINER_OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+      RESEARCH_SOURCE_URL: http://sources:8090
+      BUYIN_AUTH_DIR: /run/buyin
+      SPEECH_MODEL_DIR: ${SPEECH_MODEL_DIR:-/var/local-runtime/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17}
+      SPEECH_STORE_DIR: /var/research-speech
+    volumes:
+      - ${BUYIN_AUTH_DIR:-./var/buyin}:/run/buyin:rw
+      - ./var/local-runtime:/var/local-runtime:ro
+      - ./var/research-speech:/var/research-speech:rw
+    command: ["sh", "-c", "alembic upgrade head && exec uvicorn app.main:app --host 0.0.0.0 --port 8000"]
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    depends_on:
+      db:
+        condition: service_healthy
+    expose:
+      - "8000"
+
+  nginx:
+    build:
+      context: .
+      dockerfile: infra/nginx/Dockerfile
+    ports:
+      - "127.0.0.1:8080:80"
+    depends_on:
+      - api
+
+volumes:
+  pgdata:
+  searchconfig:

@@ -1,0 +1,109 @@
+{
+  "case_id": "C04",
+  "batch": "third6",
+  "title": "家庭囤货纸巾",
+  "creator": "小刘脸不圆🙅",
+  "source_url": "https://v.douyin.com/uHVE5pMY6Ks/",
+  "user_label": "部分认可",
+  "original_assistant_label": "部分认可",
+  "calibrated_assistant_label": "部分认可",
+  "calibration_status": "specific_feedback_calibrated",
+  "rule_ids": [
+    "R04",
+    "R05",
+    "R10"
+  ],
+  "case_file": "references/corpus/C04.json",
+  "video_id": "7691640436318775027",
+  "specific_feedback": true,
+  "feedback_file": "references/cases/C04.json",
+  "user_feedback": "认可的部分我觉得没有问题，不认可的部分还需要补充一些：1、这个视频整体场景偏素净，虽然很日常但是非常单一，可以修改在客厅沙发前，就是生活场景需要丰富一点意思。2、文案上只是在输出卖点没有自己的个人感受，就会有很强烈的广告感。",
+  "original_summary": "部分认可。家居环境、日常造型和堆在前景的抽纸与家庭囤货场景适配，品牌、单包价格及渠道说法让推荐内容容易理解，商品也没有被人物抢走主体。需要重做的是实际纸张卖点的展示：前段长时间持包装，讲到湿水不破时，所核看的对应画面是抽纸、展开纸张，没有呈现湿水条件；可以保留囤货与划算的表达，补清楚的纸张和湿水使用特写。",
+  "calibrated_summary": "部分认可。保留家居囤货、商品堆量、价格与渠道表达，以及原有纸张/湿水演示需补足的判断。新增两项：生活场景虽日常但单一，缺少环境与使用层次；文案主要罗列卖点，缺少个人实际感受，广告感明显。客厅沙发前是可选改景方向，应围绕真实使用布置，不机械要求多房间。",
+  "keep_items": [
+    "堆量包装直接表达家庭囤货，商品在前景占据主要面积，家居环境和日常造型符合纸巾使用情境。",
+    "开头用领鸡蛋的生活梗联系占便宜、囤日用品的心理，随后转到品牌和单包价格，话题衔接能理解。",
+    "价格、商超同款与旗舰店发货承担购买理由与信任提示，结尾面向家庭成员收口，短片内容没有明显断裂。",
+    "实际纸张展示仍偏弱，尤其湿水卖点与所见动作不对应，因此保留表达方向，不直接把现有拍摄整体照用。",
+    "生活场景适配与场景有层次分开判断；本条后者及个人感受表达仍需补足。"
+  ],
+  "redo_or_reject_items": [
+    {
+      "start": 0,
+      "end": 5.8,
+      "heading": "开头可更早加入纸张动作",
+      "copy_summary": "引子占据前5秒多，产品主要以包装堆量出现。",
+      "quote": "谁懂啊，家人们",
+      "frame_times": [
+        0.5,
+        3,
+        5.5
+      ],
+      "visual": "核看的开头采样里持续持包，主要变化是人物表情与字幕；尚未看到纸张本体。",
+      "reason": "包装堆量可以保留，但如此短的片长还要介绍价格、渠道和使用卖点，只持包会压缩后面的产品展示。可让开口梗与抽出纸张或摊开纸张同步，不必删掉生活梗，也不要求换场景。",
+      "keep": false
+    },
+    {
+      "start": 10.8,
+      "end": 18.03,
+      "heading": "湿水卖点缺少对应的可见使用演示",
+      "copy_summary": "提出囤货、湿水不破和家庭使用后收尾。",
+      "quote": "而且它湿水不破",
+      "frame_times": [
+        13,
+        13.5,
+        17.5
+      ],
+      "visual": "从包装内抽纸后双手展开，至结尾仍以人物、纸张和堆包同框；对应采样中未看见湿水过程或明确湿后细节。",
+      "reason": "消费者看见了抽出和展开，却没有看见湿水条件下会怎样。需要替换为与湿水卖点同步的近景，或拍一段具体家庭擦拭用途，并让纸张质感清楚；现有同一景别没有完成这段的展示任务，不能仅凭文案完整就认可全部画面。",
+      "keep": false
+    },
+    {
+      "start": 0,
+      "end": 18.03,
+      "heading": "生活场景单一",
+      "copy_summary": "整条制作/表达的用户校准，不代表定位了单一发生时刻。",
+      "quote": "",
+      "frame_times": [],
+      "visual": "依据用户对原片的反馈；本轮未重新完整播放。",
+      "reason": "家居属性匹配可以保留，但环境及实际使用内容缺少层次。客厅沙发前是用户提供的可选方向，应借助真实使用关系丰富画面。",
+      "keep": false,
+      "source": "user_feedback_20261031",
+      "temporal_scope": "whole_video_feedback"
+    },
+    {
+      "start": 0,
+      "end": 18.03,
+      "heading": "硬卖点多，个人感受不足",
+      "copy_summary": "整条制作/表达的用户校准，不代表定位了单一发生时刻。",
+      "quote": "",
+      "frame_times": [],
+      "visual": "依据用户对原片的反馈；本轮未重新完整播放。",
+      "reason": "不只报价格、渠道和性能，应表达本人在真实使用时注意到的感受；没有经历就不能编造。口语化称呼不等于个人体验。",
+      "keep": false,
+      "source": "user_feedback_20261031",
+      "temporal_scope": "whole_video_feedback"
+    }
+  ],
+  "withdrawn_reasons": [],
+  "source_review": "<ARCHIVE_ROOT>/2026-10-30/6条新视频独立判断/reviews/7691640436318775027.json",
+  "source_review_sha256": "59693a441a844048e4be63f62e9f31311cd02d66582f11d269c38deab3de266a",
+  "first_judgment_source": "<ARCHIVE_ROOT>/2026-10-30/MCN达人内容体系/_process/feedback-20261031-six/backups/Documents/Codex/2026-10-30/6条新视频独立判断/reviews/7691640436318775027.json",
+  "evidence_status": {
+    "current_pass": "user_feedback_calibration",
+    "new_playback": false,
+    "new_audio_listen": false,
+    "new_model_call": false,
+    "source_boundary": "用户明确反馈与既有拆解；C02补充商品截图。其余没有问题不等于确认此前待核听项。",
+    "attached_image": null,
+    "performance": "not_verified"
+  },
+  "local_structure_candidates": [],
+  "unresolved": [
+    "实际核看1张联系表的11个取样画面，覆盖0—18秒，并补看7.5、10、12.5、13、13.5、14秒原帧；未原速完整播放，未核听音轨。",
+    "湿水展示不足的判断针对已核看的对应图像；未观察到湿水动作不等于证明产品不具备湿水强度。",
+    "不评价声音自然度、配乐、音效和口播节奏。ASR中的品牌等误字按可见字幕校对。",
+    "价格、旗舰店发货、商超同款及老人小孩适用等属于片中说法，未作商品或活动事实核验。",
+    "这是按家居消耗品内容作出的独立判断，未查看用户标签或其他候选结论。"
+  ]
+}

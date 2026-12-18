@@ -1,0 +1,93 @@
+{
+  "case_id": "B15",
+  "source_sequence": 15,
+  "title": "鱼子酱涂抹眼膜",
+  "source_url": "https://v.douyin.com/0lHPikFJoZM/",
+  "video_id": "7694218703571821163",
+  "user_label": "不认可",
+  "original_assistant_label": "部分认可",
+  "calibrated_assistant_label": "部分认可",
+  "calibration_status": "unresolved_label_disagreement",
+  "keep_items": [
+    {
+      "text": "眼膜用到不同部位能形成新用法选题，刷具动作有示范价值；但省手机、价格翻倍都是比较口号，没有算账落点。",
+      "time_range_seconds": [
+        0,
+        10
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    }
+  ],
+  "redo_or_reject_items": [
+    {
+      "text": "没有把多部位使用前后的具体变化讲清，口号一次跳到没有皱纹、整体向上；观众看到的是完成状态，难顺着画面理解这个新用法到底好在哪里。",
+      "time_range_seconds": [
+        10,
+        15.3
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    },
+    {
+      "text": "产品质感镜头可保留，但信息由成分名称、熨开、包装两个字轮番推进，没有转成消费者易懂的区别；快闪报告也难读。",
+      "time_range_seconds": [
+        15.3,
+        25.3
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    },
+    {
+      "text": "多次涂抹并未增加步骤、用量、肤感的新信息；场景变化更像素材拼接，不能替代论证推进。",
+      "time_range_seconds": [
+        25.3,
+        32
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    }
+  ],
+  "withdrawn_reasons": [],
+  "remaining_disagreement": "用户不认可，原助手部分认可；旧理由有模板偏差，不足以反推用户真实否定原因。",
+  "evidence_status": {
+    "current_pass": "existing_material_consolidation_only",
+    "new_playback": false,
+    "new_audio_listen": false,
+    "new_model_call": false,
+    "source_visual_basis": "sampled_frames_ASR_OCR",
+    "independent_audio_evidence": "not_available",
+    "feedback_audio": null,
+    "source_boundary": "No detailed user reason calibration",
+    "attached_image_count": 0,
+    "performance": "not_verified",
+    "product_facts": "source_claims_not_verified"
+  },
+  "unresolved": [
+    "原ASR苹果型号及局部词句有误差，字幕不足以逐字确认；不把这些字句作为判断依据。",
+    "功效与适用部位需依商品真实说明核验，不从视频自行认定可用于全脸。",
+    "用户只有整体标签，未逐项确认原分析理由；不得把旧理由升级为已校准标准。"
+  ],
+  "rule_ids": [
+    "R10"
+  ],
+  "obsolete_reason_candidates": [
+    "报告快闪难读不能单独否定辅助背书。",
+    "换服装使用画面被概括成无效拼接需复核，不强制每次换场景新增功能论点。",
+    "省钱是否需具体计算取决于原文比较承诺；不等于所有催单必须报价格。"
+  ],
+  "source_review": "<ARCHIVE_ROOT>/2026-10-30/20条视频标准校准/reviews/7694218703571821163.json",
+  "source_review_sha256": "8c7aabbfe0aa4a965b36652a9943a6a4fcb9ac8d7fb61dfd732dc96612fb5b27",
+  "source_calibration": null,
+  "source_calibration_sha256": null,
+  "suggested_rule_meanings": [],
+  "original_review_record_status": "historical_source_only_not_current_confirmed_reason",
+  "original_summary": "换一种用法获得更高价值的思路可以学，涂不同部位的动作也清楚。但开头省手机的夸张说法与后面的产品价格没有接上，后半多轮指脸和背书口号未继续证明全脸使用的具体价值。",
+  "original_unreviewed_reasons": [],
+  "original_unreviewed_reasons_status": "历史候选，须先排除 withdrawn_reasons 和 obsolete_reason_candidates，不等于现行结论或用户确认。",
+  "user_feedback_verbatim": null,
+  "original_script_status": "existing_ASR_OCR_with_gaps_preserved_at_source",
+  "candidate_excerpt_note": "列主要原分析候选；完整旧分段见 source_review，不表示全部理由已确认。",
+  "batch": "second20",
+  "specific_feedback": false
+}

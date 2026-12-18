@@ -1,0 +1,100 @@
+{
+  "case_id": "A01",
+  "batch": "first10",
+  "source_label": "认可",
+  "product_title": "嵘盛天创加热高颅顶蓬松夹发器",
+  "creator": "单良不是善良",
+  "source_reason_summary": "源文档认可卡点音乐与显著发型变化共同构成开头、明亮均匀的拍摄、自然分享及边讲边用。化妆/早起/通勤旅行场景说明省时易操作；多角度发根结果和加热板、充电口细节承接产品差异。",
+  "keep_items": [
+    {
+      "item": "音乐与发型变化配合的开头",
+      "source_lines": [
+        15,
+        43
+      ],
+      "source_time_range": "00:00–00:06",
+      "why": "源文档将节奏和视觉反差共同作为停留理由；不是仅凭台词定义钩子。"
+    },
+    {
+      "item": "把使用嵌入化妆和早起流程",
+      "source_lines": [
+        49,
+        85
+      ],
+      "source_time_range": "00:06–00:30",
+      "why": "具体说明何时夹、什么时候摘及能同时做什么，减少消费者对操作和时间成本的想象负担。"
+    },
+    {
+      "item": "多角度结果与结构特写",
+      "source_lines": [
+        61,
+        105
+      ],
+      "source_time_range": "00:10–00:40",
+      "why": "发根状态、加热板、接口等分别承担结果和功能差异的展示任务。"
+    },
+    {
+      "item": "通勤、旅行及拍照场景收尾",
+      "source_lines": [
+        111,
+        119
+      ],
+      "source_time_range": "00:40–00:50",
+      "why": "把便携、造型与具体使用需求连接起来。"
+    }
+  ],
+  "redo_or_reject_items": [],
+  "rule_candidates": [
+    {
+      "id": "daily_routine_action_value",
+      "rule": "以具体日常流程串起操作、结果及省时价值；能边用边讲时，动作本身承担解释。",
+      "scope": "操作简易、效果或功能可观察的工具；不可把本产品效果直接迁移为他品事实。",
+      "source_lines": [
+        49,
+        85
+      ]
+    },
+    {
+      "id": "opening_audio_visual_joint",
+      "rule": "开头价值可以来自音乐、动作和结果反差共同作用，应核对完整声画，不只检查文案。",
+      "scope": "原片确有对应音效/卡点或声画变化；源文档音乐评价不能代替本轮独立核听。",
+      "source_lines": [
+        15,
+        43
+      ]
+    }
+  ],
+  "unresolved": [
+    "本轮未打开原片或源文档中的远程图片，音乐卡点、光线和结果描述沿用源文档评价。",
+    "‘同托尼效果’及效果持续性是片中表达，不是已核验产品效果或投放数据。"
+  ],
+  "source_url": "https://v.douyin.com/7-T40aFdaIk/",
+  "source_lines": {
+    "start": 5,
+    "end": 130
+  },
+  "source_document": "<ARCHIVE_DOWNLOADS>/达人带货视频拆解首批.md",
+  "source_sha256": "d63711396bc4c61254a18e1686632e511e1d62204a3e0f1b55981241084c5edc",
+  "source_image_reference_count": 18,
+  "evidence_status": {
+    "mode": "document_based",
+    "new_video_review": false,
+    "new_audio_review": false,
+    "new_image_review": false,
+    "source_evaluation_preserved": true,
+    "video_id_resolved": false
+  },
+  "title": "嵘盛天创加热高颅顶蓬松夹发器",
+  "user_label": "认可",
+  "original_assistant_label": null,
+  "calibrated_assistant_label": null,
+  "calibration_status": "user_source_document",
+  "withdrawn_reasons": [],
+  "obsolete_reason_candidates": [],
+  "specific_feedback": false,
+  "rule_ids": [
+    "R03",
+    "R04",
+    "R06"
+  ]
+}

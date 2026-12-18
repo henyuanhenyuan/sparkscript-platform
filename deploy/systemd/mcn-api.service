@@ -1,0 +1,26 @@
+[Unit]
+Description=MCN Workbench API
+Documentation=file:///opt/mcn-workbench/docs/handover.md
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=mcn
+Group=mcn
+WorkingDirectory=/opt/mcn-workbench
+EnvironmentFile=/etc/mcn-workbench/api.env
+ExecStart=/opt/mcn-workbench/.venv/bin/python -m uvicorn app.main:app \
+    --app-dir services/api --host 127.0.0.1 --port 8000 \
+    --proxy-headers --forwarded-allow-ips=127.0.0.1
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=30
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/mcn-workbench/var
+
+[Install]
+WantedBy=multi-user.target

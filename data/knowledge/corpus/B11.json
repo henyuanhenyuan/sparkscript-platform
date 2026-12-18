@@ -1,0 +1,91 @@
+{
+  "case_id": "B11",
+  "source_sequence": 11,
+  "title": "熬夜党｜越往下越服帖",
+  "source_url": "https://v.douyin.com/iv8-6weKEfg/",
+  "video_id": "7687114069720375931",
+  "user_label": "部分认可",
+  "original_assistant_label": "认可",
+  "calibrated_assistant_label": "部分认可",
+  "calibration_status": "explicit_feedback_label_changed",
+  "keep_items": [
+    {
+      "text": "开包、展膜到上脸连贯，包装、膜布、贴法靠动作推进。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "calibrated_for_this_case"
+    },
+    {
+      "text": "用户认可文案结构合理，无明显广告感。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "calibrated_for_this_case"
+    }
+  ],
+  "redo_or_reject_items": [
+    {
+      "text": "景别偏远，面膜主体与所讲细节不清，应随镜头任务调整距离。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "calibrated_for_this_case"
+    },
+    {
+      "text": "有效产品空镜不足，精华卖点处可补后置产品拍摄或近距离捏出精华特写。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "calibrated_for_this_case"
+    }
+  ],
+  "withdrawn_reasons": [
+    {
+      "text": "操作动作存在就等于产品细节展示充分，足以整体认可。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "withdrawn_for_this_case"
+    }
+  ],
+  "remaining_disagreement": "无整体标签差异；理由确认范围和证据缺口仍保留。",
+  "evidence_status": {
+    "current_pass": "existing_material_consolidation_only",
+    "new_playback": false,
+    "new_audio_listen": false,
+    "new_model_call": false,
+    "source_visual_basis": "sampled_frames_ASR_OCR",
+    "independent_audio_evidence": "not_available",
+    "feedback_audio": null,
+    "source_boundary": "本轮依据用户文字反馈和既有首轮review校准，无新截图，未重新播放或核听全片。构图偏远、产品空镜不足的评价标注为用户反馈；原报告记录有产品及操作画面，不能据此改写成独立确认全片从未出现产品镜头。",
+    "attached_image_count": 0,
+    "performance": "not_verified",
+    "product_facts": "source_claims_not_verified"
+  },
+  "unresolved": [
+    "已逐页查看3页contact sheets，并放大16.5、17、27.5秒原帧；未听原音，不判断声调与节拍。",
+    "16.5—18秒比喻词ASR异常且字幕自身缺字，标记不清；开头和结尾保留原字幕口语，不补造顺畅句子。",
+    "温热感、材质与成分是片中说法；展示支持当时贴法与附着，不能直接证明长期提拉或真实功效。",
+    "原稿记录有产品和操作镜头，不能改写为全片没有产品镜头；无新图或核听。"
+  ],
+  "rule_ids": [
+    "R02",
+    "R03",
+    "R04",
+    "R10"
+  ],
+  "obsolete_reason_candidates": [
+    "旧23.7—31.8秒要求把模糊旧困扰拍清，与必要模糊区分规则冲突；需复核该片处理目的。"
+  ],
+  "source_review": "<ARCHIVE_ROOT>/2026-10-30/20条视频标准校准/reviews/7687114069720375931.json",
+  "source_review_sha256": "017eaa4d947bf507f9506fa262ae96f5d6cf28c70649731aeef188362ae1a2bc",
+  "source_calibration": "<ARCHIVE_ROOT>/2026-10-30/MCN达人内容体系/skills/mcn-creator-video-analysis/references/cases/11.json",
+  "source_calibration_sha256": "4a2445541a7644c9e9bf6105cd4cf217c8285c65fa4aa1301fb4e8680cdd2dc9",
+  "suggested_rule_meanings": [
+    "景别与镜头任务",
+    "卖点与特写同步",
+    "动作与主张对应"
+  ],
+  "original_review_record_status": "historical_source_only_not_current_confirmed_reason",
+  "original_summary": "内容机制推断，未经投放数据验证。认可这条以膜布与贴合为中心的实操说服：先预告特殊形态，再拆管、展膜、贴脸、显示不滴液及颈部贴法，观众一路能看见产品怎么用、与普通片膜哪里不同。局部模糊对比和夸张比喻可以删，核心无需依赖它们仍成立。",
+  "original_unreviewed_reasons": [
+    "包装让信息有出处，但“之前一大坨”“挂耳朵”的旧对象没拍清，模糊插图也不能帮助辨认。保留包装指认，旧困扰应以清楚实物比较重拍。"
+  ],
+  "original_unreviewed_reasons_status": "历史候选，须先排除 withdrawn_reasons 和 obsolete_reason_candidates，不等于现行结论或用户确认。",
+  "user_feedback_verbatim": "11:熬夜党｜越往下越服帖\n我的判断：部分认可\n认可原因：开包到上脸一气呵成，逐步回答包装新在哪、膜布是什么样、实际如何贴，主张靠动作推进。整篇文案结构合理无明显广告感\n不认可部分：这个产品是个面膜，整条视频的构图都是离镜头太远了，无法看出所讲述的产品主体，其二缺少产品空镜，例如讲述精华部分的卖点可以切后置拍摄镜头，或者凑近捏出精华特写，",
+  "original_script_status": "existing_ASR_OCR_with_gaps_preserved_at_source",
+  "batch": "second20",
+  "specific_feedback": true,
+  "feedback_file": "references/cases/11.json"
+}

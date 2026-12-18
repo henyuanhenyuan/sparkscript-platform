@@ -1,0 +1,79 @@
+{
+  "case_id": "B07",
+  "source_sequence": 7,
+  "title": "蛇毒肽眼膜｜25+抗皱",
+  "source_url": "https://v.douyin.com/0zL2_n3lx_Q/",
+  "video_id": "7678654687779822324",
+  "user_label": "认可",
+  "original_assistant_label": "认可",
+  "calibrated_assistant_label": "认可",
+  "calibration_status": "labels_match_reasons_uncalibrated",
+  "keep_items": [
+    {
+      "text": "开头没有先拿产品介绍，目标问题与解法外形同时可见；短时间内几个动作变化形成关注点。",
+      "time_range_seconds": [
+        0,
+        4.9
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    },
+    {
+      "text": "“出门”把护理结果带入生活，老公近看也看不到的说法放大需求；画面虽是状态展示而非受控效果试验，但表达有直观落点。",
+      "time_range_seconds": [
+        4.9,
+        12.7
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    },
+    {
+      "text": "给前面结果主张补一个理由，包装特写承担证据感。实际广告功效和比较结论仍不能由包装本身证实，迁移需产品事实。",
+      "time_range_seconds": [
+        12.7,
+        19.5
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    }
+  ],
+  "redo_or_reject_items": [],
+  "withdrawn_reasons": [],
+  "remaining_disagreement": "无整体标签差异；理由确认范围和证据缺口仍保留。",
+  "evidence_status": {
+    "current_pass": "existing_material_consolidation_only",
+    "new_playback": false,
+    "new_audio_listen": false,
+    "new_model_call": false,
+    "source_visual_basis": "sampled_frames_ASR_OCR",
+    "independent_audio_evidence": "not_available",
+    "feedback_audio": null,
+    "source_boundary": "No detailed user reason calibration",
+    "attached_image_count": 0,
+    "performance": "not_verified",
+    "product_facts": "source_claims_not_verified"
+  },
+  "unresolved": [
+    "未核实成分与功效；状态图不等于长期抗皱已验证。",
+    "口播音色、音乐卡点没有逐秒听审。",
+    "用户只有整体标签，未逐项确认原分析理由；不得把旧理由升级为已校准标准。"
+  ],
+  "rule_ids": [],
+  "obsolete_reason_candidates": [
+    "快节奏是原稿基于字幕和抽帧的评语，不能当成独立核听卡点结论。"
+  ],
+  "source_review": "<ARCHIVE_ROOT>/2026-10-30/20条视频标准校准/reviews/7678654687779822324.json",
+  "source_review_sha256": "4b80d54d42b34d08f406e25aca3a6aa543a80594085ed0162dfe8f3275489489",
+  "source_calibration": null,
+  "source_calibration_sha256": null,
+  "suggested_rule_meanings": [],
+  "original_review_record_status": "historical_source_only_not_current_confirmed_reason",
+  "original_summary": "眼周问题与全包裹眼膜在开头同时出现，随后以眼周近景、包装、使用感受和一个月用量推进，整体适合作为快节奏眼膜带货结构参考。",
+  "original_unreviewed_reasons": [],
+  "original_unreviewed_reasons_status": "历史候选，须先排除 withdrawn_reasons 和 obsolete_reason_candidates，不等于现行结论或用户确认。",
+  "user_feedback_verbatim": null,
+  "original_script_status": "existing_ASR_OCR_with_gaps_preserved_at_source",
+  "candidate_excerpt_note": "列主要原分析候选；完整旧分段见 source_review，不表示全部理由已确认。",
+  "batch": "second20",
+  "specific_feedback": false
+}

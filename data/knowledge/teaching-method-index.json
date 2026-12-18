@@ -1,0 +1,399 @@
+{
+  "version": "1.3",
+  "snapshot_date": "2026-11-05",
+  "purpose": "按当前写作或拍摄问题检索方法；先读摘要和适用条件，再按ID定点查原记录。无需加载全部教程。",
+  "selected_count": 14,
+  "full_registry": {
+    "path": "<ARCHIVE_ROOT>/2026-11-05/文案内容拍摄老师案例学习/process/learning-registry.json",
+    "record_count": 513,
+    "source_counts": {
+      "W": 30,
+      "T03": 45,
+      "T04": 244,
+      "T05": 188,
+      "T06": 6
+    },
+    "lookup_fields": [
+      "video_id",
+      "source_key",
+      "homepage_order",
+      "topic",
+      "methods",
+      "record_path"
+    ],
+    "coverage": "当日接口公开可访问作品的学习记录，含重复、招生和日常；不是独立方法数或认可数。"
+  },
+  "provenance_boundary": "精选摘要自包含必要方法、条件与缺口；本地原记录路径只用于深入核查，不要求读取全量媒体。路径不可用时按已有摘要限定说明，不能称重新核验。教师销量、收益、算法、产品功效和动态听感不因收录而成立。",
+  "cases": [
+    {
+      "method_id": "M01",
+      "topic": "同品面对不同购买阶段",
+      "keywords": [
+        "购买阶段",
+        "选款",
+        "选规格",
+        "已认品牌",
+        "新客"
+      ],
+      "source_author": "明月来了呀（11.21/22杭州）",
+      "source_video_id": "7667125809672391955",
+      "source_url": "https://www.douyin.com/video/7667125809672391955",
+      "source_title": "一个品针对不同人群不同需求有不一样的框架#带货 #短视频带货 #干货 #短视频创业",
+      "source_key": "T04",
+      "homepage_order": 128,
+      "record_path": "<ARCHIVE_ROOT>/2026-11-05/文案内容拍摄老师案例学习/sources/T04/lessons-root-124-138.json",
+      "record_lookup": {
+        "video_id": "7667125809672391955",
+        "homepage_order": 128
+      },
+      "summary": "妊娠油现场改稿中，老师区分了已经认定品牌、还在选品牌、以及不会正确使用的人。前者可能需要规格选择理由，后者需要低门槛尝试或操作讲解。可迁移的是判断顾客卡在哪一步，原品的用量、功效和价格不随框架迁移。",
+      "use_when": "同品面对不同购买阶段，需调整观看与选择理由时。",
+      "transfer_boundary": "原品价格、用量、效果和具体规格不迁移；不同阶段不是固定人群分层。",
+      "evidence_level": "教师观点或片内示范的学习摘要；完整可用转写/图文文字与抽样静帧，未独立核听原声或全片动态。直接观察与推断以原记录字段为准。",
+      "approval_status": "教学方法参考，不是用户认可对标或目标商品事实。"
+    },
+    {
+      "method_id": "M02",
+      "topic": "开头圈的人后文不要丢",
+      "keywords": [
+        "开头承诺",
+        "人群",
+        "正文承接",
+        "反差"
+      ],
+      "source_author": "大栗【铖系带货达人孵化】",
+      "source_video_id": "7696859831713554171",
+      "source_url": "https://www.douyin.com/video/7696859831713554171",
+      "source_title": "给粉丝看账号第六期 #短视频带货 #视频带货 #带货达人 #带货视频 #带货短视频",
+      "source_key": "T03",
+      "homepage_order": 6,
+      "record_path": "<ARCHIVE_ROOT>/2026-11-05/文案内容拍摄老师案例学习/sources/T03/lessons.json",
+      "record_lookup": {
+        "video_id": "7696859831713554171",
+        "homepage_order": 6
+      },
+      "summary": "儿童唇膏案例以成年人也想用的反差开头，正文就要先解释成年人为什么喜欢这个使用感。若马上转去讲孩子喜欢猫爪造型，观看理由便断了。其他人群与外观特点可以补充，但不能挤走开头答应解决的问题。",
+      "use_when": "开头圈定一种人或需求，正文容易转向另一种人时。",
+      "transfer_boundary": "成年人和儿童的反差是本例；不要求所有稿都圈两类人。",
+      "evidence_level": "教师观点或片内示范的学习摘要；完整可用转写/图文文字与抽样静帧，未独立核听原声或全片动态。直接观察与推断以原记录字段为准。",
+      "approval_status": "教学方法参考，不是用户认可对标或目标商品事实。"
+    },
+    {
+      "method_id": "M03",
+      "topic": "好用要回答具体怎么好用",
+      "keywords": [
+        "形容词",
+        "具体事件",
+        "好用",
+        "性价比",
+        "计算"
+      ],
+      "source_author": "王大麻子聊带货（深耕AI）",
+      "source_video_id": "7582781332008520960",
+      "source_url": "https://www.douyin.com/video/7582781332008520960",
+      "source_title": "来了来了 抛开形容词 去说具体的事！具体的感受！#带货 #销售 #王大麻子",
+      "source_key": "W",
+      "homepage_order": 25,
+      "record_path": "<ARCHIVE_ROOT>/2026-11-05/文案内容拍摄老师案例学习/accounts/wangdamazi/learning-records.json",
+      "record_lookup": {
+        "video_id": "7582781332008520960",
+        "homepage_order": 25
+      },
+      "summary": "老师把抽象的容易使用，改成第一次接触产品时的操作经历；把性价比换成可以核算的花费单位。可学的是用事件和计算解释评价，不能继承示例中的操作次数、日成本或功效数字。",
+      "use_when": "评价空泛，缺少让人理解的体验细节时。",
+      "transfer_boundary": "示例次数、日成本、功效和个人亲历未转为目标事实。",
+      "evidence_level": "教师观点或片内示范的学习摘要；完整可用转写/图文文字与抽样静帧，未独立核听原声或全片动态。直接观察与推断以原记录字段为准。",
+      "approval_status": "教学方法参考，不是用户认可对标或目标商品事实。"
+    },
+    {
+      "method_id": "M04",
+      "topic": "动作与使用负担比空夸更具体",
+      "keywords": [
+        "操作",
+        "使用负担",
+        "服帖",
+        "用量",
+        "补妆"
+      ],
+      "source_author": "王大麻子聊带货（深耕AI）",
+      "source_video_id": "7583591547175226664",
+      "source_url": "https://www.douyin.com/video/7583591547175226664",
+      "source_title": "活人感文案第二期 什么叫好用？怎么让用户感觉到好用？你用了吗你就说好用？！#带货 #销售",
+      "source_key": "W",
+      "homepage_order": 23,
+      "record_path": "<ARCHIVE_ROOT>/2026-11-05/文案内容拍摄老师案例学习/accounts/wangdamazi/learning-records.json",
+      "record_lookup": {
+        "video_id": "7583591547175226664",
+        "homepage_order": 23
+      },
+      "summary": "粉底示例把抽象的服帖，改写成取两泵、用手推开的操作，再解释减少补妆的使用负担。它提醒我们先收集真实体验，再挑最能解释卖点的细节；示例的用量和效果不自动适用于目标商品，容易推开也不单独证明全天无需补妆。",
+      "use_when": "需要把使用感受转为动作与生活负担时。",
+      "transfer_boundary": "两泵、减少补妆等为案例表达；用量按目标说明，容易推开不证明全天持妆。",
+      "evidence_level": "教师观点或片内示范的学习摘要；完整可用转写/图文文字与抽样静帧，未独立核听原声或全片动态。直接观察与推断以原记录字段为准。",
+      "approval_status": "教学方法参考，不是用户认可对标或目标商品事实。"
+    },
+    {
+      "method_id": "M05",
+      "topic": "重复情绪时增加新信息",
+      "keywords": [
+        "重复",
+        "感叹",
+        "情绪递进",
+        "新信息"
+      ],
+      "source_author": "刘六六说内容",
+      "source_video_id": "7701647472758811594",
+      "source_url": "https://www.douyin.com/video/7701647472758811594",
+      "source_title": "爆款带货视频拆解第5期:爆单的前提是调动起消费者情绪#短视频运营 #短视频带货 #短视频变现 #脚本创作 #新手小白做自媒体",
+      "source_key": "T06",
+      "homepage_order": 2,
+      "record_path": "<ARCHIVE_ROOT>/2026-11-05/文案内容拍摄老师案例学习/sources/T06/lessons.json",
+      "record_lookup": {
+        "video_id": "7701647472758811594",
+        "homepage_order": 2
+      },
+      "summary": "蛋糕案例的反复感叹伴随切面、夹层、原料或情境的新信息。可保留情绪递进，但不能连续两段都只有相同的润、亮、细腻。删掉其中一句后信息没有损失，就需要改或删。",
+      "use_when": "连续感叹可能强化情绪也可能空转，需要判断保留或删减时。",
+      "transfer_boundary": "不用词频机械去重；原声节奏未独立核听，蛋糕信息不能变成美妆功效。",
+      "evidence_level": "教师观点或片内示范的学习摘要；完整可用转写/图文文字与抽样静帧，未独立核听原声或全片动态。直接观察与推断以原记录字段为准。",
+      "approval_status": "教学方法参考，不是用户认可对标或目标商品事实。"
+    },
+    {
+      "method_id": "M06",
+      "topic": "一句说不顺就按意思与动作拆开",
+      "keywords": [
+        "口语",
+        "说不顺",
+        "拆句",
+        "动作承接"
+      ],
+      "source_author": "美伢伢🍇长沙11月陆地",
+      "source_video_id": "7660794707672480219",
+      "source_url": "https://www.douyin.com/video/7660794707672480219",
+      "source_title": "当你是自信的普通人，听我的做口播带货👌 #短视频创业 #短视频运营 #短视频带货 #短视频制作 #亿星伊可依",
+      "source_key": "T05",
+      "homepage_order": 69,
+      "record_path": "<ARCHIVE_ROOT>/2026-11-05/文案内容拍摄老师案例学习/sources/T05/lessons-facts-069-072.json",
+      "record_lookup": {
+        "video_id": "7660794707672480219",
+        "homepage_order": 69
+      },
+      "summary": "充电产品现场稿把品牌、技术名和功能挤在一句，达人追词明显。老师将其拆成先换用某技术的低温快充，再提醒认准品牌，并用拿手机、展示接头分别承接。可学的是一句完成一个意思和动作；原片品牌与技术名转写不稳，不能当准确商品资料。",
+      "use_when": "技术、品牌、功能挤在一句，表达难以自然落地时。",
+      "transfer_boundary": "品牌与技术名转写不稳；一句一动作只是本例调整，不要求机械短句。",
+      "evidence_level": "教师观点或片内示范的学习摘要；完整可用转写/图文文字与抽样静帧，未独立核听原声或全片动态。直接观察与推断以原记录字段为准。",
+      "approval_status": "教学方法参考，不是用户认可对标或目标商品事实。"
+    },
+    {
+      "method_id": "M07",
+      "topic": "删铺垫并让动作连续",
+      "keywords": [
+        "动作连续",
+        "删铺垫",
+        "卖点顺序",
+        "操作推进"
+      ],
+      "source_author": "大栗【铖系带货达人孵化】",
+      "source_video_id": "7689085551773838954",
+      "source_url": "https://www.douyin.com/video/7689085551773838954",
+      "source_title": "给粉丝看账号第五期 #短视频带货 #视频带货 #带货视频 #带货达人 #带货视频",
+      "source_key": "T03",
+      "homepage_order": 12,
+      "record_path": "<ARCHIVE_ROOT>/2026-11-05/文案内容拍摄老师案例学习/sources/T03/lessons.json",
+      "record_lookup": {
+        "video_id": "7689085551773838954",
+        "homepage_order": 12
+      },
+      "summary": "干发帽原稿先说想来分享，修改后直接用包、卷、塞、甩、取下的操作推进。吸水的核心问题先讲，再补外观和材质；不在养发、材质、价格之间来回跳。",
+      "use_when": "无效分享铺垫或不相关信息打断使用过程时。",
+      "transfer_boundary": "包卷塞甩是干发帽操作，不移植为其他商品固定步骤。",
+      "evidence_level": "教师观点或片内示范的学习摘要；完整可用转写/图文文字与抽样静帧，未独立核听原声或全片动态。直接观察与推断以原记录字段为准。",
+      "approval_status": "教学方法参考，不是用户认可对标或目标商品事实。"
+    },
+    {
+      "method_id": "M08",
+      "topic": "先展示任务再介绍产品",
+      "keywords": [
+        "任务场景",
+        "效果先行",
+        "容量",
+        "展示任务"
+      ],
+      "source_author": "大栗【铖系带货达人孵化】",
+      "source_video_id": "7657497619157731051",
+      "source_url": "https://www.douyin.com/video/7657497619157731051",
+      "source_title": "给粉丝看账号第二期 #短视频带货 #视频带货 #带货达人 #只讲干货不讲废话 #带货视频",
+      "source_key": "T03",
+      "homepage_order": 35,
+      "record_path": "<ARCHIVE_ROOT>/2026-11-05/文案内容拍摄老师案例学习/sources/T03/lessons.json",
+      "record_lookup": {
+        "video_id": "7657497619157731051",
+        "homepage_order": 35
+      },
+      "summary": "收纳袋案例把低价开头改成出差整理场景，用行李箱和逐件取物解释容量与分区。对应美妆稿，使用动作和局部结果先能看明白，成分与品牌信息才有承接的位置。",
+      "use_when": "产品特点需要由真实任务和物品关系解释时。",
+      "transfer_boundary": "出差行李场景适用于对应商品和达人；不强制所有稿效果前置。",
+      "evidence_level": "教师观点或片内示范的学习摘要；完整可用转写/图文文字与抽样静帧，未独立核听原声或全片动态。直接观察与推断以原记录字段为准。",
+      "approval_status": "教学方法参考，不是用户认可对标或目标商品事实。"
+    },
+    {
+      "method_id": "M09",
+      "topic": "人物情绪和商品细节轮流成为主体",
+      "keywords": [
+        "主次",
+        "持品",
+        "商品特写",
+        "达人情绪"
+      ],
+      "source_author": "王大麻子聊带货（深耕AI）",
+      "source_video_id": "7583743473510976808",
+      "source_url": "https://www.douyin.com/video/7583743473510976808",
+      "source_title": "老生常谈的话了 听懂了就赶紧改一下吧#带货 #销售",
+      "source_key": "W",
+      "homepage_order": 21,
+      "record_path": "<ARCHIVE_ROOT>/2026-11-05/文案内容拍摄老师案例学习/accounts/wangdamazi/learning-records.json",
+      "record_lookup": {
+        "video_id": "7583743473510976808",
+        "homepage_order": 21
+      },
+      "summary": "持书示范区分了讲自己感想与让观众看清商品的时刻。后续美妆脚本会据此写清：何时回达人口播，何时产品靠近镜头，何时切局部操作。",
+      "use_when": "人物态度与商品细节互相抢主体时。",
+      "transfer_boundary": "不要求每句话切镜；商品、人物各自需要被看清才调整景别。",
+      "evidence_level": "教师观点或片内示范的学习摘要；完整可用转写/图文文字与抽样静帧，未独立核听原声或全片动态。直接观察与推断以原记录字段为准。",
+      "approval_status": "教学方法参考，不是用户认可对标或目标商品事实。"
+    },
+    {
+      "method_id": "M10",
+      "topic": "用自然动作让关键部位进入镜头",
+      "keywords": [
+        "部位可见",
+        "自然动作",
+        "场景",
+        "角度"
+      ],
+      "source_author": "美伢伢🍇长沙11月陆地",
+      "source_video_id": "7690154493392443466",
+      "source_url": "https://www.douyin.com/video/7690154493392443466",
+      "source_title": "讲一个原创带货爆款的预判过程！！！ #短视频创业 #短视频运营 #短视频带货 #短视频知识分享 #亿星伊可依",
+      "source_key": "T05",
+      "homepage_order": 28,
+      "record_path": "<ARCHIVE_ROOT>/2026-11-05/文案内容拍摄老师案例学习/sources/T05/lessons-facts-028-032.json",
+      "record_lookup": {
+        "video_id": "7690154493392443466",
+        "homepage_order": 28
+      },
+      "summary": "提拉面罩片多版复盘先解决场景暗，再找侧脸与下颌可见的角度，接着用喝水动作自然带出部位，并将关键动作前置。这里可借鉴可见性与动作设计，抬头角度不能被当成提拉效果证明。",
+      "use_when": "关键部位看不清，需设计自然动作进入画面时。",
+      "transfer_boundary": "抬头或角度变化不证明提拉；教师预判及销量表述不作为验证。",
+      "evidence_level": "教师观点或片内示范的学习摘要；完整可用转写/图文文字与抽样静帧，未独立核听原声或全片动态。直接观察与推断以原记录字段为准。",
+      "approval_status": "教学方法参考，不是用户认可对标或目标商品事实。"
+    },
+    {
+      "method_id": "M11",
+      "topic": "护肤空镜要拍互动过程",
+      "keywords": [
+        "护肤空镜",
+        "包装",
+        "质地",
+        "互动",
+        "补拍"
+      ],
+      "source_author": "美伢伢🍇长沙11月陆地",
+      "source_video_id": "7682379132361471091",
+      "source_url": "https://www.douyin.com/video/7682379132361471091",
+      "source_title": "50万单护肤达人拍摄实操：8个tips #短视频带货 #短视频运营 #短视频知识分享 #亿星伊可依",
+      "source_key": "T05",
+      "homepage_order": 37,
+      "record_path": "<ARCHIVE_ROOT>/2026-11-05/文案内容拍摄老师案例学习/sources/T05/lessons-facts-037-045.json",
+      "record_lookup": {
+        "video_id": "7682379132361471091",
+        "homepage_order": 37
+      },
+      "summary": "现场讲包装清洁、固定支架、挤出、触摸与涂开的独立素材。对黑霜，挖取和摊开承担质地说明；对面膜，开包、铺平、局部贴合和揭膜分别承担不同任务，具体动作与用量须符合该产品。",
+      "use_when": "商品空镜只摆包装，缺少取用、触摸和质地信息时。",
+      "transfer_boundary": "动作和用量须适合目标产品；教程标题的销量不是本次验证结果。",
+      "evidence_level": "教师观点或片内示范的学习摘要；完整可用转写/图文文字与抽样静帧，未独立核听原声或全片动态。直接观察与推断以原记录字段为准。",
+      "approval_status": "教学方法参考，不是用户认可对标或目标商品事实。"
+    },
+    {
+      "method_id": "M12",
+      "topic": "按光线缺口调整而非固定堆灯",
+      "keywords": [
+        "打光",
+        "窗光",
+        "空间",
+        "曝光",
+        "对比"
+      ],
+      "source_author": "美伢伢🍇长沙11月陆地",
+      "source_video_id": "7700828850980565321",
+      "source_url": "https://www.douyin.com/video/7700828850980565321",
+      "source_title": "万能打光实操：普通出租屋如何拍带货👏 #短视频创业 #短视频运营 #短视频制作 #短视频知识分享 #亿星伊可依",
+      "source_key": "T05",
+      "homepage_order": 11,
+      "record_path": "<ARCHIVE_ROOT>/2026-11-05/文案内容拍摄老师案例学习/sources/T05/lessons-facts-007-013.json",
+      "record_lookup": {
+        "video_id": "7700828850980565321",
+        "homepage_order": 11
+      },
+      "summary": "有限空间示范先找窗光和稳定机位，再根据脸部阴影补光。原片设备亮度百分比不照搬；用于前后对照时，要保持可比曝光和妆面，不能靠补油、滤镜或换灯伪装效果。",
+      "use_when": "有限空间的脸部阴影或商品细节不清，需要定位光线缺口时。",
+      "transfer_boundary": "不照搬设备亮度参数；调整光线不能被写成产品前后效果。",
+      "evidence_level": "教师观点或片内示范的学习摘要；完整可用转写/图文文字与抽样静帧，未独立核听原声或全片动态。直接观察与推断以原记录字段为准。",
+      "approval_status": "教学方法参考，不是用户认可对标或目标商品事实。"
+    },
+    {
+      "method_id": "M13",
+      "topic": "同品可以测试不同入口",
+      "keywords": [
+        "批量",
+        "不同入口",
+        "同品",
+        "测试"
+      ],
+      "source_author": "大栗【铖系带货达人孵化】",
+      "source_video_id": "7682361182023491539",
+      "source_url": "https://www.douyin.com/video/7682361182023491539",
+      "source_title": "怎么样快速拍出10条视频？ 从不同的开头形式去吸引不同的用户人群，快速出10条视频去进行测品、追品，全品类都适用#短视频带货 #视频带货 #带货达人 #带货短视频 #带货视频",
+      "source_key": "T03",
+      "homepage_order": 15,
+      "record_path": "<ARCHIVE_ROOT>/2026-11-05/文案内容拍摄老师案例学习/sources/T03/lessons.json",
+      "record_lookup": {
+        "video_id": "7682361182023491539",
+        "homepage_order": 15
+      },
+      "summary": "干发喷雾用机制、痛点、对比、反话、效果前置等不同入口测试。它们是备选路径，不是一条稿必须塞满的模块；测试后应根据反馈决定下一批侧重。",
+      "use_when": "同品多稿需要对应不同顾虑、关系或表达入口时。",
+      "transfer_boundary": "备选形式不是每条必须具备的模块；数量与表现无保证。",
+      "evidence_level": "教师观点或片内示范的学习摘要；完整可用转写/图文文字与抽样静帧，未独立核听原声或全片动态。直接观察与推断以原记录字段为准。",
+      "approval_status": "教学方法参考，不是用户认可对标或目标商品事实。"
+    },
+    {
+      "method_id": "M14",
+      "topic": "面膜形式可以围绕不同任务变化",
+      "keywords": [
+        "面膜",
+        "同品多形式",
+        "纠正用法",
+        "选款",
+        "沉浸"
+      ],
+      "source_author": "美伢伢🍇长沙11月陆地",
+      "source_video_id": "7673409047844922862",
+      "source_url": "https://www.douyin.com/video/7673409047844922862",
+      "source_title": "随便拿一个护肤品举例，6个爆款文案👌 #短视频创业 #短视频运营 #短视频制作 #短视频知识分享 #亿星伊可依",
+      "source_key": "T05",
+      "homepage_order": 52,
+      "record_path": "<ARCHIVE_ROOT>/2026-11-05/文案内容拍摄老师案例学习/sources/T05/lessons-facts-046-053.json",
+      "record_lookup": {
+        "video_id": "7673409047844922862",
+        "homepage_order": 52
+      },
+      "summary": "同款面膜分别采用纠正用法、帮助选款、直接操作、沉浸展示、对比和痛点分组。迁移到FANBEAUTY前先核对本品是否存在相应问题和事实，不继承原片的用量、价格、效果与制造水光的做法。",
+      "use_when": "需辨别同品可采用哪些实际成立的展示任务时。",
+      "transfer_boundary": "先核目标是否存在相应问题；不继承原品用量、价格、功效或制造水光的方法。",
+      "evidence_level": "教师观点或片内示范的学习摘要；完整可用转写/图文文字与抽样静帧，未独立核听原声或全片动态。直接观察与推断以原记录字段为准。",
+      "approval_status": "教学方法参考，不是用户认可对标或目标商品事实。"
+    }
+  ]
+}

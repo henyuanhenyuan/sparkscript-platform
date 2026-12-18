@@ -1,0 +1,90 @@
+{
+  "case_id": "A10",
+  "batch": "first10",
+  "source_label": "不认可",
+  "product_title": "毛戈平黑霜",
+  "creator": "旺旺小仙（专场版）",
+  "source_reason_summary": "源文档认为特效、妆造和美瞳抢走产品注意，整体画面不清晰、长时间静止持品且无有效特写；脚本硬广感强、缺少个人使用感受，商品没讲清，故整体不认可。与A06同达人同商品但不同片，不能沿用同一档位。",
+  "keep_items": [],
+  "redo_or_reject_items": [
+    {
+      "item": "特效、妆造和美瞳抢主体",
+      "source_lines": [
+        709,
+        717
+      ],
+      "why": "判断的是这些元素在本片是否妨碍商品聚焦，不是把美瞳或妆造设为禁用。",
+      "kind": "attention"
+    },
+    {
+      "item": "口播画面清晰度不足且无有效细节展示",
+      "source_lines": [
+        719,
+        721
+      ],
+      "why": "静止持品不能完成产品和结果的展示任务。",
+      "kind": "visual"
+    },
+    {
+      "item": "硬广感强，缺少实际使用感受",
+      "source_lines": [
+        723,
+        723
+      ],
+      "why": "价格与促单不能代替把产品讲清或建立个人使用连接。",
+      "kind": "script_creator"
+    }
+  ],
+  "rule_candidates": [
+    {
+      "id": "creator_style_serves_product",
+      "rule": "妆造、服饰、特效、镜头应服务目标商品；抢走产品注意时需要调整，不按元素名称一刀切判差。",
+      "scope": "结合具体构图、商品定位和展示任务判断。",
+      "source_lines": [
+        711,
+        721
+      ]
+    },
+    {
+      "id": "same_creator_product_different_execution",
+      "rule": "同商品、同达人仍须逐视频按实际脚本和镜头判断，局部可学不能自动推为整条认可。",
+      "scope": "A06与A10对照及同商品多视频对照。",
+      "source_lines": [
+        689,
+        723
+      ]
+    }
+  ],
+  "unresolved": [
+    "与A06同商品同达人但链接不同，不能去重为一个案例。",
+    "源文档无完整时码，本轮未核听音轨或查看远程图片。"
+  ],
+  "source_url": "https://v.douyin.com/tVfkEVdj_gc/",
+  "source_lines": {
+    "start": 689,
+    "end": 726
+  },
+  "source_document": "<ARCHIVE_DOWNLOADS>/达人带货视频拆解首批.md",
+  "source_sha256": "d63711396bc4c61254a18e1686632e511e1d62204a3e0f1b55981241084c5edc",
+  "source_image_reference_count": 3,
+  "evidence_status": {
+    "mode": "document_based",
+    "new_video_review": false,
+    "new_audio_review": false,
+    "new_image_review": false,
+    "source_evaluation_preserved": true,
+    "video_id_resolved": false
+  },
+  "title": "毛戈平黑霜",
+  "user_label": "不认可",
+  "original_assistant_label": null,
+  "calibrated_assistant_label": null,
+  "calibration_status": "user_source_document",
+  "withdrawn_reasons": [],
+  "obsolete_reason_candidates": [],
+  "specific_feedback": false,
+  "rule_ids": [
+    "R01",
+    "R04"
+  ]
+}

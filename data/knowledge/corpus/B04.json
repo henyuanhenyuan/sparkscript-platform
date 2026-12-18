@@ -1,0 +1,81 @@
+{
+  "case_id": "B04",
+  "source_sequence": 4,
+  "title": "提拉内衣｜舒服划算",
+  "source_url": "https://v.douyin.com/6HMz4k5RNhc/",
+  "video_id": "7513548348084669736",
+  "user_label": "认可",
+  "original_assistant_label": "认可",
+  "calibrated_assistant_label": "认可",
+  "calibration_status": "labels_match_reasons_uncalibrated",
+  "keep_items": [
+    {
+      "text": "观众首先看见的是想改善的外穿效果，不需要理解结构名词即可知道产品用途。前后姿势和整理衣服的差异会影响轮廓，应作为示范看；后接的对象玩笑没有增加产品理解，可压缩。",
+      "time_range_seconds": [
+        0,
+        5.57
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    },
+    {
+      "text": "从效果回到结构，再回到效果，解释路径清楚。“像双手托起”把内部弧形结构翻译成容易想象的受力感，实物和比喻没有分离。",
+      "time_range_seconds": [
+        5.57,
+        12.27
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    },
+    {
+      "text": "提拉之后接舒适与外穿平整很合理，揉折比静态拿着更能传达柔软，转身背部让紧身衣用途落地。不是每个卖点只用同一张漂亮成片替代。",
+      "time_range_seconds": [
+        12.27,
+        18.63
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    }
+  ],
+  "redo_or_reject_items": [],
+  "withdrawn_reasons": [],
+  "remaining_disagreement": "无整体标签差异；理由确认范围和证据缺口仍保留。",
+  "evidence_status": {
+    "current_pass": "existing_material_consolidation_only",
+    "new_playback": false,
+    "new_audio_listen": false,
+    "new_model_call": false,
+    "source_visual_basis": "sampled_frames_ASR_OCR",
+    "independent_audio_evidence": "not_available",
+    "feedback_audio": null,
+    "source_boundary": "No detailed user reason calibration",
+    "attached_image_count": 0,
+    "performance": "not_verified",
+    "product_facts": "source_claims_not_verified"
+  },
+  "unresolved": [
+    "未听原音，不判断节拍、语气或读稿感；采样画面只能确认动作节点，不能确认全程动态连续性。",
+    "ASR与画面关键转折基本吻合；“我提、我收、提拉、束缚、尴尬印、跑杯移位”等已根据字幕校正。",
+    "没有同条件穿着测试、价格规则和投放结果；本文认可内容表达及演示逻辑，不等于确认所有体型都有相同效果。",
+    "用户只有整体标签，未逐项确认原分析理由；不得把旧理由升级为已校准标准。"
+  ],
+  "rule_ids": [],
+  "obsolete_reason_candidates": [
+    "固定站姿机位、补齐价格只能按比较或交易任务使用，不是普遍认可门槛。",
+    "对象玩笑是否应删未获具体反馈，不因未直接说明功能就自动删除。"
+  ],
+  "source_review": "<ARCHIVE_ROOT>/2026-10-30/20条视频标准校准/reviews/7513548348084669736.json",
+  "source_review_sha256": "e5d99cbc287bda576207900d1503e03733192fcc728775df7a875e1fefd3e931",
+  "source_calibration": null,
+  "source_calibration_sha256": null,
+  "suggested_rule_meanings": [],
+  "original_review_record_status": "historical_source_only_not_current_confirmed_reason",
+  "original_summary": "内容机制推断，未经投放数据验证。认可“外穿效果先看—拆开结构解释—穿着顾虑逐个演示”的主体。短片没有停在身材展示，而是把侧翼、加固、无钢圈、杯垫和面料逐个拿到镜头前，说明外观从何而来，也回应提拉是否勒、紧身衣是否显痕、活动是否移位等问题。对象不让出门的玩笑可以删掉，主体仍能完整成立。",
+  "original_unreviewed_reasons": [],
+  "original_unreviewed_reasons_status": "历史候选，须先排除 withdrawn_reasons 和 obsolete_reason_candidates，不等于现行结论或用户确认。",
+  "user_feedback_verbatim": null,
+  "original_script_status": "existing_ASR_OCR_with_gaps_preserved_at_source",
+  "candidate_excerpt_note": "列主要原分析候选；完整旧分段见 source_review，不表示全部理由已确认。",
+  "batch": "second20",
+  "specific_feedback": false
+}

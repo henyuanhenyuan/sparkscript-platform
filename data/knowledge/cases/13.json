@@ -1,0 +1,50 @@
+{
+  "case_sequence": 13,
+  "video_id": "7694184153903051449",
+  "title": "为魅颜淡纹紧致精华",
+  "source_url": "https://v.douyin.com/5Jf8N24PFks/",
+  "user_label": "部分认可",
+  "user_feedback_verbatim": "为魅颜淡纹紧致精华\n[图片]\n同上，模糊处理是为了规避卡审和明确拉踩竞品的风险",
+  "correction_type": "撤回因主动模糊处理而否定画面的理由，保留审核背景。",
+  "evidence_boundary": "本轮只有用户文字说明及图片占位，未取得新图片文件；读取既有首轮review用于定位，未重新播放或核听原片。审核与竞品风险的动机来自用户业务反馈，不作为已核实的通用平台规则。",
+  "report_corrections": [
+    {
+      "location": "summary及以模糊为理由的不认可项",
+      "action": "撤回因主动模糊就减分的推断；其余评价不在本轮重新确认。"
+    },
+    {
+      "location": "segments[2].reason，原报告14.6–25.8秒仅作定位",
+      "before_reason": "前半段却主动模糊疲态，无法看清松垮在哪里，容易成为先弱化再美化的印象；应保留清润演示，重拍问题区域。",
+      "after_reason": "模糊处理按用户说明用于规避卡审及明确拉踩竞品的风险，作为制作适配保留，不因模糊本身推断故意弱化后再美化，也不要求为此重拍成清晰的敏感画面。后段清润质地与涂抹演示的优点保留。"
+    },
+    {
+      "location": "segments[5]及相关迁移建议中依赖模糊对照的批评",
+      "action": "移除仅由模糊状态画面得出的否定及恢复清晰对照的要求；不将必要模糊与主体产品拍摄失焦混为一类。"
+    }
+  ],
+  "calibration_scope": "单项理由修正；保留原部分认可标签，不因撤回一个理由自动升级整体，也不将其余旧理由视为用户已再次确认。",
+  "generalization_boundary": "有目的的痛点/竞品遮蔽与无意失焦需区分。用户制作经验限定到相应品类、画面和任务，不宣称模糊后必然通过审核；本品的质地、成分或动作展示仍按镜头任务评价。",
+  "attachments": [],
+  "artifact_status": {
+    "original_review_and_report": "first_round_preserved",
+    "mcn_workspace_draft_updated": true,
+    "installed_skill_modified": false,
+    "local_model_called": false,
+    "new_video_review_performed": false
+  },
+  "recorded_at": "2026-10-30T15:52:38.742812+08:00",
+  "assistant_judgment_before": "部分认可",
+  "assistant_judgment_calibrated": "部分认可",
+  "original_summary": "内容机制推断，未经投放数据验证。认可“低知名度但日常常用”的选品立场和清润质地的近景展示；配方、报告、次日状态共同构成多层说服。主要减分在于中段反复返回25+价值宣言，模糊疲态镜头与精致状态镜头条件差异大，观众较难判断具体改善了什么。可学镜头任务分工，整条文案宜压缩重排。",
+  "provenance": {
+    "original_review": "<ARCHIVE_ROOT>/2026-10-30/20条视频标准校准/reviews/7694184153903051449.json",
+    "original_review_sha256": "50289f2c08eafa835fe4adb1b87905efa92b14aa2d125908cc854ead1d050b6e",
+    "user_feedback_source": "current_conversation",
+    "evaluation_mode": "labeled_calibration"
+  },
+  "integration": {
+    "skill": "mcn-creator-video-analysis",
+    "design_version": "draft-v0.3",
+    "installed": false
+  }
+}

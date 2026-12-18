@@ -1,0 +1,152 @@
+{
+  "blush-countdown": {
+    "note": "倒数时依次交代落刷位置，进正文后再从正面转到侧面看受光点。",
+    "frames": [
+      {
+        "paragraph": 9,
+        "filename": "d1-image01.jpg",
+        "caption": "倒数开场，颧骨落刷"
+      },
+      {
+        "paragraph": 21,
+        "filename": "d1-image10.jpg",
+        "caption": "转侧脸，留出高光位置"
+      }
+    ]
+  },
+  "blush-side-by-side": {
+    "note": "开头先对比两种腮红画法。正文换成一侧上腮红、一侧留素底，转回正面看差异。",
+    "frames": [
+      {
+        "paragraph": 38,
+        "filename": "d1-image13.jpg",
+        "caption": "开头对照两种腮红画法"
+      },
+      {
+        "paragraph": 44,
+        "filename": "d1-image08.jpg",
+        "caption": "正文回到正面，比较两侧"
+      }
+    ]
+  },
+  "dual-two-ends": {
+    "note": "先用半边脸交代腮红端的范围，再切高光端的落点和拍开动作。",
+    "frames": [
+      {
+        "paragraph": 18,
+        "filename": "d2-image08.jpg",
+        "caption": "腮红端贴近面颊入镜"
+      },
+      {
+        "paragraph": 27,
+        "filename": "d2-image11.jpg",
+        "caption": "换高光端，指腹拍开"
+      }
+    ]
+  },
+  "dual-face-map": {
+    "note": "跟着口播报部位，先走完腮红端的一组位置，再用另一组近景交代高光端。",
+    "frames": [
+      {
+        "paragraph": 38,
+        "filename": "d2-image12.jpg",
+        "caption": "第一组部位，从眼部起拍"
+      },
+      {
+        "paragraph": 42,
+        "filename": "d2-image16.jpg",
+        "caption": "第二组部位，拍颧骨落点"
+      }
+    ]
+  },
+  "highlight-pair": {
+    "note": "“涂了，没涂”后连续放两帧，再单拍鼻头、眼头或眉骨的落刷位置。",
+    "frames": [
+      {
+        "paragraph": 11,
+        "filename": "d3-image05.jpg",
+        "caption": "“涂了，没涂”后的第一帧"
+      },
+      {
+        "paragraph": 11,
+        "filename": "d3-image06.jpg",
+        "caption": "同一句后的第二帧，接续对照"
+      }
+    ]
+  },
+  "highlight-finish": {
+    "note": "先让粉盘与妆面同场，讲到粉质时切近手部色样，再回脸部细节。",
+    "frames": [
+      {
+        "paragraph": 47,
+        "filename": "d3-image15.jpg",
+        "caption": "手背近摄，交代色样纹理"
+      },
+      {
+        "paragraph": 50,
+        "filename": "d3-image16.jpg",
+        "caption": "镜头切近颧骨，指明上妆处"
+      }
+    ]
+  },
+  "mask-trial": {
+    "note": "讲试正装的顾虑时先看套组全貌。几种面膜分别展示后，用多格上脸画面收回到选择问题。",
+    "frames": [
+      {
+        "paragraph": 10,
+        "filename": "d4-image02.jpg",
+        "caption": "组合装空镜，先认清套组"
+      },
+      {
+        "paragraph": 36,
+        "filename": "d4-image08.jpg",
+        "caption": "用多格画面串起使用场景"
+      }
+    ]
+  },
+  "mask-unpack": {
+    "note": "人和套组一起入画，接各款单独展示。需要比较质地时，切到对应的取料或上脸动作。",
+    "frames": [
+      {
+        "paragraph": 46,
+        "filename": "d4-image09.jpg",
+        "caption": "整组面膜随人物入画"
+      },
+      {
+        "paragraph": 57,
+        "filename": "d4-image13.jpg",
+        "caption": "切近脸部，展示一款上脸状态"
+      }
+    ]
+  },
+  "eye-mask-areas": {
+    "note": "开头两句各说一个眼周部位。两帧用相近景别呈现不同落点，方便拍摄时和口播对齐。",
+    "frames": [
+      {
+        "paragraph": 7,
+        "filename": "d5-image01.jpg",
+        "caption": "上眼部的落点"
+      },
+      {
+        "paragraph": 9,
+        "filename": "d5-image02.jpg",
+        "caption": "下眼部的落点"
+      }
+    ]
+  },
+  "eye-mask-routine": {
+    "note": "讲完眼周需求后，镜头回到罐体和取料，再切到使用后的眼周近景。后续状态需有该次实拍支撑。",
+    "frames": [
+      {
+        "paragraph": 47,
+        "filename": "d5-image07.jpg",
+        "caption": "开盖取料，认清质地"
+      },
+      {
+        "paragraph": 60,
+        "filename": "d5-image14.jpg",
+        "caption": "回到眼周近景，展示状态"
+      }
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "case_id": "B18",
+  "source_sequence": 18,
+  "title": "眼膜贴｜干纹细纹",
+  "source_url": "https://v.douyin.com/mQETC1Ema0U/",
+  "video_id": "7676824489447468898",
+  "user_label": "不认可",
+  "original_assistant_label": "不认可",
+  "calibrated_assistant_label": "不认可",
+  "calibration_status": "labels_match_reasons_uncalibrated",
+  "keep_items": [
+    {
+      "text": "开盖让观众看到内容物，环形贴法使产品从普通圆罐中脱颖而出，是有用局部。但60贴只给数目，早晚各贴两次又较匆促，未解释用法重点，最值得看的环形覆盖很快被切走。",
+      "time_range_seconds": [
+        5.4,
+        11.8
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    }
+  ],
+  "redo_or_reject_items": [
+    {
+      "text": "前三秒能识别干纹与熬夜人群，开头持续到5秒左右才完成罗列。但裂纹是通用符号，无法帮观众认出自己的纹路，画面中心一直是光滑妆面和罐子，痛点联系停留在文字。",
+      "time_range_seconds": [
+        0,
+        5.4
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    },
+    {
+      "text": "包装特写让成分名有物件可依附，但“肉眼可见”本应让镜头靠近贴后眼周，实际仍在展示贴法。两层字幕一层讲结果、一层讲冰凉，观众同时接收两种论点，核心细嫩没有被看清。",
+      "time_range_seconds": [
+        11.8,
+        16.6
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    },
+    {
+      "text": "动作指向眼周，购买位置也明确，但卡粉直到链接提示之后才提出，未接底妆近景或使用后妆面。这个更具体的需求本可做主线，放在末尾只形成第二次口头召唤。",
+      "time_range_seconds": [
+        16.6,
+        22.6
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    }
+  ],
+  "withdrawn_reasons": [],
+  "remaining_disagreement": "无整体标签差异；理由确认范围和证据缺口仍保留。",
+  "evidence_status": {
+    "current_pass": "existing_material_consolidation_only",
+    "new_playback": false,
+    "new_audio_listen": false,
+    "new_model_call": false,
+    "source_visual_basis": "sampled_frames_ASR_OCR",
+    "independent_audio_evidence": "not_available",
+    "feedback_audio": null,
+    "source_boundary": "No detailed user reason calibration",
+    "attached_image_count": 0,
+    "performance": "not_verified",
+    "product_facts": "source_claims_not_verified"
+  },
+  "unresolved": [
+    "已逐页看2页contact sheets，并放大6、12.5、19秒原帧；未听原音，不对语气、音乐和口播自然度作判断。",
+    "ASR中的“细能”“链接无缝的视频转角”“配合”等已按清晰字幕校正；早晚各贴两次按原片保留，不代表推荐用法。",
+    "外包装特写与主镜头有镜像和清晰度差异，精确品牌版本未核验；无投放数据，不能由此判断真实销量。",
+    "用户只有整体标签，未逐项确认原分析理由；不得把旧理由升级为已校准标准。"
+  ],
+  "rule_ids": [],
+  "obsolete_reason_candidates": [
+    "先放链接再说卡粉不能单凭顺序否决，应看语义和视听是否承接。"
+  ],
+  "source_review": "<ARCHIVE_ROOT>/2026-10-30/20条视频标准校准/reviews/7676824489447468898.json",
+  "source_review_sha256": "3e2319bdf668e2c25d165475290ac3f62d6e2adc7386a88fc5d716a30a95b3fb",
+  "source_calibration": null,
+  "source_calibration_sha256": null,
+  "suggested_rule_meanings": [],
+  "original_review_record_status": "historical_source_only_not_current_confirmed_reason",
+  "original_summary": "内容机制推断，未经投放数据验证。不认可整条作为主要创意对标：短片很快报完人群、规格、成分和购买提示，但核心“眼周细嫩、不卡粉”没有获得相应近景，主要靠持罐推荐推进。可保留环形眼膜的上脸展示；问题在于观众尚未看见为什么值得换这一款，就已进入购买邀请，而非它没有检测报告。",
+  "original_unreviewed_reasons": [],
+  "original_unreviewed_reasons_status": "历史候选，须先排除 withdrawn_reasons 和 obsolete_reason_candidates，不等于现行结论或用户确认。",
+  "user_feedback_verbatim": null,
+  "original_script_status": "existing_ASR_OCR_with_gaps_preserved_at_source",
+  "candidate_excerpt_note": "列主要原分析候选；完整旧分段见 source_review，不表示全部理由已确认。",
+  "batch": "second20",
+  "specific_feedback": false
+}

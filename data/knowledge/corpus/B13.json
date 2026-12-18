@@ -1,0 +1,79 @@
+{
+  "case_id": "B13",
+  "source_sequence": 13,
+  "title": "为魅颜淡纹紧致精华",
+  "source_url": "https://v.douyin.com/5Jf8N24PFks/",
+  "video_id": "7694184153903051449",
+  "user_label": "部分认可",
+  "original_assistant_label": "部分认可",
+  "calibrated_assistant_label": "部分认可",
+  "calibration_status": "explicit_feedback_label_maintained",
+  "keep_items": [
+    {
+      "text": "按用户说明保留痛点及竞品模糊处理，区分有目的遮蔽与拍摄失焦。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "calibrated_for_this_case"
+    }
+  ],
+  "redo_or_reject_items": [],
+  "withdrawn_reasons": [
+    {
+      "text": "模糊疲态就是先弱化再美化，应重拍清楚问题区域。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "withdrawn_for_this_case"
+    },
+    {
+      "text": "因模糊状态与清晰结果不一致，要求恢复敏感画面清晰对照。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "withdrawn_for_this_case"
+    }
+  ],
+  "remaining_disagreement": "无整体标签差异；理由确认范围和证据缺口仍保留。",
+  "evidence_status": {
+    "current_pass": "existing_material_consolidation_only",
+    "new_playback": false,
+    "new_audio_listen": false,
+    "new_model_call": false,
+    "source_visual_basis": "sampled_frames_ASR_OCR",
+    "independent_audio_evidence": "not_available",
+    "feedback_audio": null,
+    "source_boundary": "本轮只有用户文字说明及图片占位，未取得新图片文件；读取既有首轮review用于定位，未重新播放或核听原片。审核与竞品风险的动机来自用户业务反馈，不作为已核实的通用平台规则。",
+    "attached_image_count": 0,
+    "performance": "not_verified",
+    "product_facts": "source_claims_not_verified"
+  },
+  "unresolved": [
+    "已查看全部4页contact sheets，另放大30、32、38、49秒原图；未听原音，声音节奏与自然度待核验。",
+    "ASR首句从0秒起计，但画面字幕约3.4秒才出现；分段按画面转折标注。29.7—33.2秒缺可读字幕，其中一处原词保留不清标记。",
+    "报告可见时间和百分比但没有完整实验条件，肤质适用、原料名称商品定义、活动有效期仍需核验；这不等同否定其内容展示价值。",
+    "单项理由修正，保留原部分认可；其他旧理由未获用户再次确认。"
+  ],
+  "rule_ids": [
+    "R09",
+    "R10"
+  ],
+  "obsolete_reason_candidates": [
+    "旧要求问题与结果同光线同景别、报告必须圈出指标，不宜继承为通用规则。",
+    "旧开头要求独特产品问题，需要检查是否强套问题钩子。"
+  ],
+  "source_review": "<ARCHIVE_ROOT>/2026-10-30/20条视频标准校准/reviews/7694184153903051449.json",
+  "source_review_sha256": "50289f2c08eafa835fe4adb1b87905efa92b14aa2d125908cc854ead1d050b6e",
+  "source_calibration": "<ARCHIVE_ROOT>/2026-10-30/MCN达人内容体系/skills/mcn-creator-video-analysis/references/cases/13.json",
+  "source_calibration_sha256": "febd21669d3c2b7edf5e885001498352bd6fd0c4d1d1f87aa59a49df720acbb6",
+  "suggested_rule_meanings": [
+    "必要遮蔽与失焦区分",
+    "单项修正不自动改整体"
+  ],
+  "original_review_record_status": "historical_source_only_not_current_confirmed_reason",
+  "original_summary": "内容机制推断，未经投放数据验证。认可“低知名度但日常常用”的选品立场和清润质地的近景展示；配方、报告、次日状态共同构成多层说服。主要减分在于中段反复返回25+价值宣言，模糊疲态镜头与精致状态镜头条件差异大，观众较难判断具体改善了什么。可学镜头任务分工，整条文案宜压缩重排。",
+  "original_unreviewed_reasons": [
+    "多次使用的四宫格强化日常感，但重复“25+、不是贵才好”已在前文建立；“护到点子上”仍未点出具体哪一点。宜压缩口号，让使用记录直接进入温和淡纹的双重需求。",
+    "使用后能出门的生活画面让好状态有用途，但车内、户外与此前模糊疲态的光线妆造不一致；报告刚讲完又折回个人效果再回报告，理解路径来回。可保留生活结果，明确它是主观状态展示并减少往返。"
+  ],
+  "original_unreviewed_reasons_status": "历史候选，须先排除 withdrawn_reasons 和 obsolete_reason_candidates，不等于现行结论或用户确认。",
+  "user_feedback_verbatim": "为魅颜淡纹紧致精华\n[图片]\n同上，模糊处理是为了规避卡审和明确拉踩竞品的风险",
+  "original_script_status": "existing_ASR_OCR_with_gaps_preserved_at_source",
+  "batch": "second20",
+  "specific_feedback": true,
+  "feedback_file": "references/cases/13.json"
+}

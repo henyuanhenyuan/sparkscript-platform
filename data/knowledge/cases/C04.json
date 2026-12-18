@@ -1,0 +1,14 @@
+{
+  "case_id": "C04",
+  "video_id": "7691640436318775027",
+  "title": "家庭囤货纸巾",
+  "user_label": "部分认可",
+  "original_judgment": "部分认可",
+  "calibrated_judgment": "部分认可",
+  "feedback_type": "specific",
+  "feedback": "认可的部分我觉得没有问题，不认可的部分还需要补充一些：1、这个视频整体场景偏素净，虽然很日常但是非常单一，可以修改在客厅沙发前，就是生活场景需要丰富一点意思。2、文案上只是在输出卖点没有自己的个人感受，就会有很强烈的广告感。",
+  "updated_at": "2026-10-31T14:37:25.951835+08:00",
+  "corpus_file": "references/corpus/C04.json",
+  "image": null,
+  "new_audio_listen": false
+}

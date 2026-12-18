@@ -1,0 +1,45 @@
+{
+  "recorded_at": "2026-10-30T14:21:28.281951+08:00",
+  "scope": "带货创意的整体及局部借鉴价值",
+  "user_label": "认可",
+  "evidence_boundary": "内容机制分析；不将心理作用写成商品事实或已验证投放效果。音乐/音效信息来源于用户听审反馈，本轮未重新核听原音。",
+  "case_sequence": 1,
+  "video_id": "7697155561344078696",
+  "title": "酵色缎光腮红｜30+简单贵气",
+  "source_url": "https://v.douyin.com/_ne9PkFqjV8/",
+  "user_feedback_verbatim": "认可的第一条：最后结尾这里判断依据不对，断货催促是再次证明这个色号这个产品的稀缺性和火爆程度，也就意味是大众认可的，这句话既起到了产品背书的作用又起到了刺激下单的作用，很有必要保留学习",
+  "feedback_id": "53de94d7110663bacf9acec7ecf3aaeeebd0fa2aeb3a306559f32a7541b022ba",
+  "assistant_judgment_before": "认可",
+  "assistant_judgment_calibrated": "认可",
+  "correction_type": "标签维持认可，修正结尾理由与保留建议",
+  "revision_basis": "原判断把不影响产品功能说明误作可删除的依据，忽略结尾断货话术传递的受欢迎感、稀缺感与立即行动理由。",
+  "report_corrections": [
+    {
+      "location": "01:08.3—01:17.8 结尾段及相关舍弃建议",
+      "remove": "断货催促不是前面说服链成立的必要部分，可以删除而不损失主体。",
+      "replace": "再次点明色号与成妆结果后，以经常断货的说法传递热销和稀缺感，形成社会认同，再用有货赶紧冲推动当下行动。该段同时补充信任与下单理由，应保留其表达机制。"
+    },
+    {
+      "location": "选择理由",
+      "add": "结尾通过色号识别、热销稀缺感和催单连用，完成从产品认同到行动的承接。"
+    },
+    {
+      "location": "舍弃/迁移",
+      "replace": "取消把库存话术作为默认舍弃项；学习热销与稀缺信息接催单的机制，迁移时依据目标商品的实际情况表述。"
+    }
+  ],
+  "generalization_boundary": "话术可产生受欢迎感，不等于仅凭一句话证明实际销量或库存；保留借鉴机制，不虚构目标商品断货事实。",
+  "attachments": [
+    {
+      "path": "assets/calibration-images/01_酵色腮红_结尾批注.jpg",
+      "sha256": "bc43fa7d74bc3ee2676f6949b346f328c248a8ae033f07c7403f7acdab537243",
+      "path_base": "skill_root",
+      "source_path": "<ARCHIVE_ROOT>/2026-10-30/20条视频标准校准/_过程文件/标准校准/用户反馈截图/01_酵色腮红_结尾批注.jpg"
+    }
+  ],
+  "provenance": {
+    "source_calibration": "<ARCHIVE_ROOT>/2026-10-30/20条视频标准校准/_过程文件/标准校准/01_酵色腮红_结尾催单校准.json",
+    "source_sha256": "c6d8f520467bd3d3a441700430e3aa65e8b8717a19c1eb90c0342fd031b737c2",
+    "copied_at": "2026-10-30T15:45:45.856835+08:00"
+  }
+}

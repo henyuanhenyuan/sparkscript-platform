@@ -1,0 +1,34 @@
+.douyin-cli-connection > p + p {
+  margin-top: 8px;
+}
+.douyin-cli-connection > .actions {
+  margin-block: 20px 12px;
+}
+.douyin-cli-scan {
+  display: grid;
+  grid-template-columns: minmax(200px, 280px) minmax(0, 1fr);
+  gap: 28px;
+  align-items: center;
+  margin-top: 24px;
+}
+.douyin-cli-scan img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #fff;
+}
+.douyin-cli-scan-copy {
+  display: grid;
+  gap: 12px;
+  max-width: 44ch;
+}
+@media (max-width: 600px) {
+  .douyin-cli-scan {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .douyin-cli-scan img {
+    width: min(100%, 280px);
+    justify-self: center;
+  }
+}

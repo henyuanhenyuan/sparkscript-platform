@@ -1,0 +1,48 @@
+{
+  "recorded_at": "2026-10-30T15:26:21.460428+08:00",
+  "case_sequence": 8,
+  "video_id": "7685218392891250356",
+  "title": "橘朵好气色面综盘",
+  "source_url": "https://v.douyin.com/GN9tMwfcWII/",
+  "user_label": "认可",
+  "user_feedback_verbatim": "开头爆点原因这里不对，没晕开的色块不是形成待解决的问题，而是结合产品增加视觉效果，同时也暗示了上妆手法简单",
+  "assistant_judgment_before": "认可",
+  "assistant_judgment_calibrated": "认可",
+  "evidence_boundary": "依据用户反馈及附图校准；0—9.77秒沿用原报告，附图显示约9.8秒。本轮未重新核听或播放原片，未调用本地模型。",
+  "report_corrections": [
+    {
+      "location": "opening_heading",
+      "before": "大色块能否拍匀的结果预告",
+      "after": "产品大色块强化视觉，简单拍开展示妆效"
+    },
+    {
+      "location": "opening_reason",
+      "before": "未晕开的大片颜色形成待解决的问题，马上给成妆回报，视觉吸引与产品功能相连。“收骨头”是夸张表达，迁移应明确是视觉修容；开头刷色法与后文逐格教学略有差异，可统一工具和用量。",
+      "replace_mechanism_with": "大面积粉色与浅色色块结合产品颜色和上妆动作，形成醒目的视觉效果；随后拍开并呈现妆效，传达上妆手法简单、容易操作的感觉。主要借鉴点是产品相关的视觉吸引与低门槛暗示，不是制造“能否拍匀”的待解决问题。"
+    },
+    {
+      "location": "summary",
+      "before_phrase": "开头用大面积色块制造“能否拍匀”的悬念，迅速给成妆",
+      "after_phrase": "开头用产品大色块增强视觉吸引，拍开与成妆展示暗示上妆手法简单"
+    },
+    {
+      "location": "selection_reasons[0]",
+      "after": "0—3秒的大块色膏结合产品增加视觉吸引，拍开与妆效展示传达手法简单；完整开头约9.77秒再衔接干皮入秋与具体产品。"
+    }
+  ],
+  "scope_note": "只修正开头机制及相应总结、选择理由；首次报告与原始review保留，其他迁移提醒未重新评价。",
+  "generalization_boundary": "未晕开色块、夸张动作或未完成状态本身不决定钩子类型；结合文案、动作和前后画面判断是在增强产品视觉、传达易上手，还是确实设置问题，不强套问题—解决。",
+  "attachments": [
+    {
+      "path": "assets/calibration-images/08_橘朵面综盘_开头视觉机制批注.jpg",
+      "sha256": "adf57a91156d6d74b8489b3e2977afba95403d7fbe2415def9560420cb1f220f",
+      "path_base": "skill_root",
+      "source_path": "<ARCHIVE_ROOT>/2026-10-30/20条视频标准校准/_过程文件/标准校准/用户反馈截图/08_橘朵面综盘_开头视觉机制批注.jpg"
+    }
+  ],
+  "provenance": {
+    "source_calibration": "<ARCHIVE_ROOT>/2026-10-30/20条视频标准校准/_过程文件/标准校准/08_橘朵面综盘_开头机制校准.json",
+    "source_sha256": "dda92834a4b730422c5c950bac4a455e93c304ba6b0dc7f83b0ff9c2bc70fada",
+    "copied_at": "2026-10-30T15:45:45.860589+08:00"
+  }
+}

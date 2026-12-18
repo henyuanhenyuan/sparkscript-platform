@@ -1,0 +1,14 @@
+{
+  "case_id": "C06",
+  "video_id": "7641480362389127616",
+  "title": "气血红茶色唇妆",
+  "user_label": "认可",
+  "original_judgment": "部分认可",
+  "calibrated_judgment": "认可",
+  "feedback_type": "specific",
+  "feedback": "我认为这条视频是个很优秀的视频，完全可以认可。首先我们需要共识一个观点，美妆品尤其是唇部产品，不需要太多的镜头切换，人美，光透亮，产品效果明显就可以，最重要的是打光。其次美妆品偏向一镜到底的输出，更多的是感叹表达自己使用的感受，被使用效果的震撼到当下反应，就会出现很多重复的词，比如“水润”“漂亮”“显白”都是很合理的。",
+  "updated_at": "2026-10-31T14:37:25.951835+08:00",
+  "corpus_file": "references/corpus/C06.json",
+  "image": null,
+  "new_audio_listen": false
+}

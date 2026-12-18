@@ -1,0 +1,102 @@
+{
+  "case_id": "B16",
+  "source_sequence": 16,
+  "title": "乳霜眼膜",
+  "source_url": "https://v.douyin.com/dz5-6cplftw/",
+  "video_id": "7700881031062157449",
+  "user_label": "不认可",
+  "original_assistant_label": "部分认可",
+  "calibrated_assistant_label": "部分认可",
+  "calibration_status": "unresolved_label_disagreement",
+  "keep_items": [
+    {
+      "text": "先看见覆盖差别，再听普通款的使用麻烦，比较对象很具体，注意力没有绕去无关噱头。但静帧只能确认贴片位置与覆盖，不能证明所有普通款都会滑落。",
+      "time_range_seconds": [
+        0,
+        7.2
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    },
+    {
+      "text": "眼周包裹和额头小片把抽象“哪里都可贴”做成可执行动作；与前段易滑问题形成答案。坐站躺均可的说法有在脸展示支持，未见长时间姿态测试，迁移应保留演示而收窄承诺。",
+      "time_range_seconds": [
+        7.2,
+        15.7
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    },
+    {
+      "text": "消费者能跟着手指找到变化，版本升级可信度来自实物而非只喊升级。前置“仿品”缺具体比较，宜提炼成如何辨识版本，不延续笼统指控。",
+      "time_range_seconds": [
+        23.2,
+        31.5
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    }
+  ],
+  "redo_or_reject_items": [
+    {
+      "text": "小图帮助识别术语，但数张皮肤图片遮住正在演示的区域，且问题范围从贴合扩大到纹路、泪沟、松弛，没有说明这些不同困扰与产品能力的边界。可保留一种清晰困扰，舍弃并列放大焦虑。",
+      "time_range_seconds": [
+        15.7,
+        23.2
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    },
+    {
+      "text": "成分图为升级提供可见名称，但没有把配方变化翻译成能感知的使用差异；“高端才用”“难被复刻”由列名直接推出，镜头本身不支持。专业资料适合挑一项说清，不保留长段名词叠加。",
+      "time_range_seconds": [
+        31.5,
+        48.2
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    }
+  ],
+  "withdrawn_reasons": [],
+  "remaining_disagreement": "用户不认可，原助手部分认可；形态演示存在不等于整片可对标，具体视觉或口播分歧仍待核。",
+  "evidence_status": {
+    "current_pass": "existing_material_consolidation_only",
+    "new_playback": false,
+    "new_audio_listen": false,
+    "new_model_call": false,
+    "source_visual_basis": "sampled_frames_ASR_OCR",
+    "independent_audio_evidence": "not_available",
+    "feedback_audio": null,
+    "source_boundary": "No detailed user reason calibration",
+    "attached_image_count": 0,
+    "performance": "not_verified",
+    "product_facts": "source_claims_not_verified"
+  },
+  "unresolved": [
+    "已逐页查看2页contact sheet及ASR/OCR；未听原音，语气、音乐和口播自然度待核验。",
+    "半乳糖酵母、随心贴、6D重组胶原、价格不变和4片面膜已依据画面字幕校正ASR；画面配方及专利真伪、活动有效期未核验。",
+    "未提供投放与成交数据，不能据此认定销售效果；贴合展示不等于抗皱功效证实。",
+    "用户只有整体标签，未逐项确认原分析理由；不得把旧理由升级为已校准标准。"
+  ],
+  "rule_ids": [
+    "R10"
+  ],
+  "obsolete_reason_candidates": [
+    "进链接查看价格是正常路径，缺少明确价格不单独扣分。",
+    "挑一项资料解释可作方案，不是全部证书背书的硬门槛。"
+  ],
+  "source_review": "<ARCHIVE_ROOT>/2026-10-30/20条视频标准校准/reviews/7700881031062157449.json",
+  "source_review_sha256": "b8e19c8df209438851788016b0157a80b72b1d5dfa6f33876117d73f103c1da4",
+  "source_calibration": null,
+  "source_calibration_sha256": null,
+  "suggested_rule_meanings": [],
+  "original_review_record_status": "historical_source_only_not_current_confirmed_reason",
+  "original_summary": "内容机制推断，未经投放数据验证。前半条用同脸不同眼膜和实际贴法，把“普通眼膜易滑、覆盖不足”变成看得懂的选择理由；后半条转向防仿与成分背书，产品辨识有用，但成分堆叠没有继续解释眼部困扰如何被解决。认可形态比较与升级实物，不照搬整段权威化推论。",
+  "original_unreviewed_reasons": [],
+  "original_unreviewed_reasons_status": "历史候选，须先排除 withdrawn_reasons 和 obsolete_reason_candidates，不等于现行结论或用户确认。",
+  "user_feedback_verbatim": null,
+  "original_script_status": "existing_ASR_OCR_with_gaps_preserved_at_source",
+  "candidate_excerpt_note": "列主要原分析候选；完整旧分段见 source_review，不表示全部理由已确认。",
+  "batch": "second20",
+  "specific_feedback": false
+}

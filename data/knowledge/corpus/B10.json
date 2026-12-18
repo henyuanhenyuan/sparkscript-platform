@@ -1,0 +1,106 @@
+{
+  "case_id": "B10",
+  "source_sequence": 10,
+  "title": "痘痘贴｜韩女种草",
+  "source_url": "https://v.douyin.com/57cqJG-KwRU/",
+  "video_id": "7693835878419163493",
+  "user_label": "部分认可",
+  "original_assistant_label": "认可",
+  "calibrated_assistant_label": "部分认可",
+  "calibration_status": "explicit_feedback_label_changed",
+  "keep_items": [
+    {
+      "text": "完整脚本与口播无明显硬伤，口播自然度来源于用户反馈。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "calibrated_for_this_case"
+    },
+    {
+      "text": "达人妆造适配可爱图案和装饰外观，能够展示颜值卖点。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "calibrated_for_this_case"
+    }
+  ],
+  "redo_or_reject_items": [
+    {
+      "text": "空镜过近过满，手指和产品挤占画面，调整距离、留白、手位。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "calibrated_for_this_case"
+    },
+    {
+      "text": "包装成分镜头偏虚，未完成目标信息展示，应合焦重拍。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "calibrated_for_this_case"
+    },
+    {
+      "text": "胶很粘的口播未由清晰揭起动作承接，可补手背贴合再揭起特写。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "calibrated_for_this_case"
+    }
+  ],
+  "withdrawn_reasons": [
+    {
+      "text": "包装特写至少让成分可读。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "withdrawn_for_this_case"
+    },
+    {
+      "text": "贴到脸上就充分展示了粘性。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "withdrawn_for_this_case"
+    },
+    {
+      "text": "脚本完整、有近景即可整体认可。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "withdrawn_for_this_case"
+    }
+  ],
+  "remaining_disagreement": "无整体标签差异；理由确认范围和证据缺口仍保留。",
+  "evidence_status": {
+    "current_pass": "existing_material_consolidation_only",
+    "new_playback": false,
+    "new_audio_listen": false,
+    "new_model_call": false,
+    "source_visual_basis": "sampled_frames_ASR_OCR",
+    "independent_audio_evidence": "not_available",
+    "feedback_audio": "user_listening_feedback",
+    "source_boundary": "用户反馈和三张附件图，加首轮review定位。截图未带原片时间码，不为截图绑定推测时间；原报告片段范围仅作检索线索。本轮未重新播放或核听原片；口播评价来自用户反馈。截图能确认构图拥挤及包装偏虚，距离过近导致失焦为用户说明，未独立核查拍摄参数。",
+    "attached_image_count": 3,
+    "performance": "not_verified",
+    "product_facts": "source_claims_not_verified"
+  },
+  "unresolved": [
+    "已逐页查看3页contact sheets并对照完整ASR/OCR；未听原音，不评价音色、音乐或口播自然度。",
+    "原字幕使用“小韩”，整理稿保留原说法；其流行程度与韩女爱用标签未核验。",
+    "包装可见成分仅为片中来源信息；全天贴附及祛痘表现未由当前静帧证实，价格活动是否仍有效未知。",
+    "手背揭起是待拍方案，不能据此证明长时粘附；不把其他商品事实缺口升为用户主要否定理由。"
+  ],
+  "rule_ids": [
+    "R02",
+    "R03",
+    "R04",
+    "R09",
+    "R10"
+  ],
+  "obsolete_reason_candidates": [],
+  "source_review": "<ARCHIVE_ROOT>/2026-10-30/20条视频标准校准/reviews/7693835878419163493.json",
+  "source_review_sha256": "252aecaae0edc5a87449d9615f5c83c428dac8ff60b89272e313650376711d37",
+  "source_calibration": "<ARCHIVE_ROOT>/2026-10-30/MCN达人内容体系/skills/mcn-creator-video-analysis/references/cases/10.json",
+  "source_calibration_sha256": "0e3e7a997656f6e7e2983dab300a22c631cd859088f5cf9705fadbe595ab7ec2",
+  "suggested_rule_meanings": [
+    "景别与镜头任务",
+    "必要遮蔽与失焦区分",
+    "动作与主张对应",
+    "妆造服务卖点"
+  ],
+  "original_review_record_status": "historical_source_only_not_current_confirmed_reason",
+  "original_summary": "内容机制推断，未经投放数据验证。认可这条围绕“日用品也可以好看”的完整呈现：先用装饰欲望抓人，再给到花样、上脸、两包价格和收纳细节，结尾回到母女都想用的个人购买场景。认可的是颜值差异与低门槛购买的组织方式；气味浓不能证明祛痘有效，相关因果句须重做。",
+  "original_unreviewed_reasons": [
+    "抓到消费者对花哨痘痘贴的顾虑，包装特写至少让成分说法可读。但“闻到浓味—有用料—不是智商税”把感官印象推成有效性答案，没有展示吸收、覆盖或使用结果，逻辑需改写。"
+  ],
+  "original_unreviewed_reasons_status": "历史候选，须先排除 withdrawn_reasons 和 obsolete_reason_candidates，不等于现行结论或用户确认。",
+  "user_feedback_verbatim": "痘痘贴｜韩女种草（有判断分歧）\n我的判断：部分认可\n认可部分：整条视频很完整，在脚本和达人口播上没有明显的硬伤，达人妆造和产品也很适配，能够展示出产品的颜值外观卖点\n不认可部分：产品空镜\n例如：\n1.过大过近距离的展示会导致画面压迫感很强，缺失画面美观\n2.画面变虚，这也是拍摄距离过近的问题，这个素材的目的就是展示包装的成分，但现在就是看不清\n3.这里的文案是胶很粘，现在画面中几乎看不出撕下来的粘性到底如何，完全可以替换成从手背上撕下来的粘性特写",
+  "original_script_status": "existing_ASR_OCR_with_gaps_preserved_at_source",
+  "batch": "second20",
+  "specific_feedback": true,
+  "feedback_file": "references/cases/10.json"
+}

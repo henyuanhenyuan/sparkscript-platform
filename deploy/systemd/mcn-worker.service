@@ -1,0 +1,27 @@
+[Unit]
+Description=MCN Rewrite Worker (LangGraph + local model)
+Documentation=file:///opt/mcn-workbench/services/worker/README.md
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=mcn
+Group=mcn
+WorkingDirectory=/opt/mcn-workbench
+EnvironmentFile=/etc/mcn-workbench/worker.env
+Environment=PYTHONUNBUFFERED=1
+Environment=WORKER_RUNS_DIR=/var/lib/mcn-worker
+ExecStart=/opt/mcn-workbench/.venv/bin/python services/worker/python/mcn_worker.py
+Restart=always
+RestartSec=5
+TimeoutStopSec=30
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+StateDirectory=mcn-worker
+ReadWritePaths=/var/lib/mcn-worker
+
+[Install]
+WantedBy=multi-user.target

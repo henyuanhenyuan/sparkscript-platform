@@ -1,0 +1,46 @@
+.buyin-authorization-dialog {
+  width: min(34rem, calc(100% - 2rem));
+  max-height: calc(100dvh - 2rem);
+  margin: auto;
+  padding: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--stroke);
+  border-radius: 16px;
+  background: #fafbf7;
+  color: var(--ink);
+  box-shadow: 0 18px 60px #0c28174d;
+}
+.buyin-authorization-dialog::backdrop { background: #0b251e68; }
+.buyin-authorization-dialog header,
+.buyin-authorization-content,
+.buyin-authorization-dialog footer {
+  padding: 16px clamp(14px, 4vw, 24px);
+}
+.buyin-authorization-dialog header h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+.buyin-authorization-dialog header svg { color: var(--green); }
+.buyin-authorization-dialog footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 9px;
+  border-top: 1px solid var(--stroke);
+}
+.buyin-authorization-content .problem { margin-bottom: 0; }
+.buyin-authorization-preview {
+  display: block;
+  min-height: 0;
+  width: 100%;
+  margin-inline: auto;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 8px;
+  background: white;
+}
+.buyin-authorization-preview img { display: block; width: 100%; height: auto; }

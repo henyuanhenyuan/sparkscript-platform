@@ -1,0 +1,78 @@
+{
+  "case_id": "B06",
+  "source_sequence": 6,
+  "title": "艾遇软膜",
+  "source_url": "https://v.douyin.com/zoicktNMYpk/",
+  "video_id": "7700956559429340466",
+  "user_label": "认可",
+  "original_assistant_label": "认可",
+  "calibrated_assistant_label": "认可",
+  "calibration_status": "labels_match_reasons_uncalibrated",
+  "keep_items": [
+    {
+      "text": "悬念在“为什么被误会”，答案就是想要的素颜状态；产品动作在悬念里出现，没有长铺垫。",
+      "time_range_seconds": [
+        0,
+        4.9
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    },
+    {
+      "text": "把使用地点从美容院转成家，开盒对应尝鲜套装；这是体验与购买入口，不应误写为具体价格优惠，原片未给数字。",
+      "time_range_seconds": [
+        4.9,
+        10.8
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    },
+    {
+      "text": "动作可复现，紫色质地与厚度是画面焦点；冰凉、丝滑的体验词有动作承接，比独立列成分更容易想象。",
+      "time_range_seconds": [
+        10.8,
+        16.3
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    }
+  ],
+  "redo_or_reject_items": [],
+  "withdrawn_reasons": [],
+  "remaining_disagreement": "无整体标签差异；理由确认范围和证据缺口仍保留。",
+  "evidence_status": {
+    "current_pass": "existing_material_consolidation_only",
+    "new_playback": false,
+    "new_audio_listen": false,
+    "new_model_call": false,
+    "source_visual_basis": "sampled_frames_ASR_OCR",
+    "independent_audio_evidence": "not_available",
+    "feedback_audio": null,
+    "source_boundary": "No detailed user reason calibration",
+    "attached_image_count": 0,
+    "performance": "not_verified",
+    "product_facts": "source_claims_not_verified"
+  },
+  "unresolved": [
+    "约5—7秒原句无法通过当前字幕确认，保留待核，不把ASR猜词当原文。",
+    "未核验功效、倍数及背书真实性；前后光线与滤镜不可仅凭截图完全排除。",
+    "音乐与口播语气未作逐秒听审。",
+    "用户只有整体标签，未逐项确认原分析理由；不得把旧理由升级为已校准标准。"
+  ],
+  "rule_ids": [],
+  "obsolete_reason_candidates": [],
+  "source_review": "<ARCHIVE_ROOT>/2026-10-30/20条视频标准校准/reviews/7700956559429340466.json",
+  "source_review_sha256": "7a6554cb9f1c821da13ec2d8144d12750f9efd7c3081b61c4d364f697216b8e8",
+  "source_calibration": null,
+  "source_calibration_sha256": null,
+  "suggested_rule_meanings": [],
+  "original_review_record_status": "historical_source_only_not_current_confirmed_reason",
+  "original_summary": "关系型反差开头很快落到紫色软膜的涂、揭和肤面展示；开盒、搅拌、厚敷、揭膜持续提供新的动作，产品体验与结果想象连接完整。",
+  "original_unreviewed_reasons": [],
+  "original_unreviewed_reasons_status": "历史候选，须先排除 withdrawn_reasons 和 obsolete_reason_candidates，不等于现行结论或用户确认。",
+  "user_feedback_verbatim": null,
+  "original_script_status": "existing_ASR_OCR_with_gaps_preserved_at_source",
+  "candidate_excerpt_note": "列主要原分析候选；完整旧分段见 source_review，不表示全部理由已确认。",
+  "batch": "second20",
+  "specific_feedback": false
+}

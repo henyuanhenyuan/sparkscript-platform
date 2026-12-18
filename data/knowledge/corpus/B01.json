@@ -1,0 +1,74 @@
+{
+  "case_id": "B01",
+  "source_sequence": 1,
+  "title": "酵色缎光腮红｜30+简单贵气",
+  "source_url": "https://v.douyin.com/_ne9PkFqjV8/",
+  "video_id": "7697155561344078696",
+  "user_label": "认可",
+  "original_assistant_label": "认可",
+  "calibrated_assistant_label": "认可",
+  "calibration_status": "explicit_feedback_label_maintained",
+  "keep_items": [
+    {
+      "text": "结尾色号与成妆后接断货话术，传递受欢迎感、稀缺感并催动行动，保留这一机制。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "calibrated_for_this_case"
+    }
+  ],
+  "redo_or_reject_items": [],
+  "withdrawn_reasons": [
+    {
+      "text": "断货催促不是说服链必要部分，可以删除而不损失主体。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "withdrawn_for_this_case"
+    },
+    {
+      "text": "仅因库存未独立验证，就默认舍弃稀缺表达。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "withdrawn_for_this_case"
+    }
+  ],
+  "remaining_disagreement": "无整体标签差异；理由确认范围和证据缺口仍保留。",
+  "evidence_status": {
+    "current_pass": "existing_material_consolidation_only",
+    "new_playback": false,
+    "new_audio_listen": false,
+    "new_model_call": false,
+    "source_visual_basis": "sampled_frames_ASR_OCR",
+    "independent_audio_evidence": "not_available",
+    "feedback_audio": null,
+    "source_boundary": "内容机制分析；不将心理作用写成商品事实或已验证投放效果。音乐/音效信息来源于用户听审反馈，本轮未重新核听原音。",
+    "attached_image_count": 1,
+    "performance": "not_verified",
+    "product_facts": "source_claims_not_verified"
+  },
+  "unresolved": [
+    "未听原音，不评价声音自然度、停顿或音乐卡点；信息推进判断来自字幕顺序与画面。",
+    "ASR时间与关键字幕转折基本一致，分段采用可见切换点；酵色、欧若、裸米杏、缎光据原大图校正。",
+    "没有投放和库存数据；底妆、灯光、滤镜与上粉用量未完全控制，分析不等于效果测试。",
+    "仅结尾理由修正；其他原理由未在该反馈中重新评价。"
+  ],
+  "rule_ids": [
+    "R08"
+  ],
+  "obsolete_reason_candidates": [
+    "固定光线和机位仅用于需要条件对照的镜头任务，不能扩成所有达人分享的门槛。"
+  ],
+  "source_review": "<ARCHIVE_ROOT>/2026-10-30/20条视频标准校准/reviews/7697155561344078696.json",
+  "source_review_sha256": "e6fc85cc8049b13256bbe6cadb187360ae5a7571203b30fbef68b445cde29ec0",
+  "source_calibration": "<ARCHIVE_ROOT>/2026-10-30/MCN达人内容体系/skills/mcn-creator-video-analysis/references/cases/01.json",
+  "source_calibration_sha256": "a1b2d3ee2d7c138a802b1609a57c42f7a1a063ad767ca5cf715127f7f44e96a4",
+  "suggested_rule_meanings": [
+    "稀缺与社会认同",
+    "表达机制与商品事实分开"
+  ],
+  "original_review_record_status": "historical_source_only_not_current_confirmed_reason",
+  "original_summary": "内容机制推断，未经投放数据验证。认可整体选色纠偏与上脸教学结构：先用同一张脸的两侧让“颜色太突兀”变得可见，再介绍低饱和色与光泽，随后逐步演示使用位置，最后用叠加和换光线回应怕脏、怕夸张的顾虑。主要价值是每一段都在解决上一步留下的问题；开头夸张对照和结尾断货催促不影响主体成立，但不宜直接照搬。",
+  "original_unreviewed_reasons": [],
+  "original_unreviewed_reasons_status": "历史候选，须先排除 withdrawn_reasons 和 obsolete_reason_candidates，不等于现行结论或用户确认。",
+  "user_feedback_verbatim": "认可的第一条：最后结尾这里判断依据不对，断货催促是再次证明这个色号这个产品的稀缺性和火爆程度，也就意味是大众认可的，这句话既起到了产品背书的作用又起到了刺激下单的作用，很有必要保留学习",
+  "original_script_status": "existing_ASR_OCR_with_gaps_preserved_at_source",
+  "batch": "second20",
+  "specific_feedback": true,
+  "feedback_file": "references/cases/01.json"
+}

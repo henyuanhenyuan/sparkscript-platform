@@ -1,0 +1,90 @@
+{
+  "case_id": "B19",
+  "source_sequence": 19,
+  "title": "眼部护理｜好好爱自己",
+  "source_url": "https://v.douyin.com/souol-EYjDM/",
+  "video_id": "7681634647697417610",
+  "user_label": "不认可",
+  "original_assistant_label": "不认可",
+  "calibrated_assistant_label": "不认可",
+  "calibration_status": "labels_match_reasons_uncalibrated",
+  "keep_items": [
+    {
+      "text": "开盒和步骤顺序明确，可保留局部做法；但两个产品为什么需要一起用尚未说服。",
+      "time_range_seconds": [
+        17.7,
+        24.6
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    }
+  ],
+  "redo_or_reject_items": [
+    {
+      "text": "时间标签制造了连续记录的期待，但没有在相同角度、同一眼周位置展示各阶段变化；观众难以从打卡获得明确结论。",
+      "time_range_seconds": [
+        0,
+        4.6
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    },
+    {
+      "text": "黑眼圈、浮肿、眼袋被口播并列提出，画面却主要是完成脸与取膜；多个痛点都提到，但没有优先抓住一个可见问题。",
+      "time_range_seconds": [
+        4.6,
+        17.7
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    },
+    {
+      "text": "成分名接循环、保湿等利益，但没有把“精华笔先做什么、膜再解决什么”讲成一套互补过程，组合价值仍停留在名称。",
+      "time_range_seconds": [
+        24.6,
+        35.4
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    }
+  ],
+  "withdrawn_reasons": [],
+  "remaining_disagreement": "无整体标签差异；理由确认范围和证据缺口仍保留。",
+  "evidence_status": {
+    "current_pass": "existing_material_consolidation_only",
+    "new_playback": false,
+    "new_audio_listen": false,
+    "new_model_call": false,
+    "source_visual_basis": "sampled_frames_ASR_OCR",
+    "independent_audio_evidence": "not_available",
+    "feedback_audio": null,
+    "source_boundary": "No detailed user reason calibration",
+    "attached_image_count": 0,
+    "performance": "not_verified",
+    "product_facts": "source_claims_not_verified"
+  },
+  "unresolved": [
+    "打卡天数主要来自ASR，画面未清楚标出每段对应日期；因此不确认真实连续使用记录。",
+    "不推断达人是否实际使用或是否故意夸大，仅评价片内表达是否支撑。",
+    "用户只有整体标签，未逐项确认原分析理由；不得把旧理由升级为已校准标准。"
+  ],
+  "rule_ids": [],
+  "obsolete_reason_candidates": [
+    "同角度阶段对照、结尾明确价格不能作为普遍门槛。",
+    "打卡日期主要来自ASR，需可靠原声/字幕确认它是否承诺阶段变化。"
+  ],
+  "source_review": "<ARCHIVE_ROOT>/2026-10-30/20条视频标准校准/reviews/7681634647697417610.json",
+  "source_review_sha256": "f7d7f7518239e835193110f1b23600eae925a69155a6d76e0ad512bcaffdc495",
+  "source_calibration": null,
+  "source_calibration_sha256": null,
+  "suggested_rule_meanings": [],
+  "original_review_record_status": "historical_source_only_not_current_confirmed_reason",
+  "original_summary": "作为整条对标，打卡时间线没有兑现清楚的阶段变化，眼膜与精华笔组合也没有形成比单用更好的具体理由。镜头素材齐全，但主线从打卡转成一般成分介绍，最后缺少结果回收。",
+  "original_unreviewed_reasons": [],
+  "original_unreviewed_reasons_status": "历史候选，须先排除 withdrawn_reasons 和 obsolete_reason_candidates，不等于现行结论或用户确认。",
+  "user_feedback_verbatim": null,
+  "original_script_status": "existing_ASR_OCR_with_gaps_preserved_at_source",
+  "candidate_excerpt_note": "列主要原分析候选；完整旧分段见 source_review，不表示全部理由已确认。",
+  "batch": "second20",
+  "specific_feedback": false
+}

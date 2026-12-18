@@ -1,0 +1,93 @@
+{
+  "case_id": "B12",
+  "source_sequence": 12,
+  "title": "C咖山茶花油敷棉片",
+  "source_url": "https://v.douyin.com/6GW6_TTr-ko/",
+  "video_id": "7701274003378435962",
+  "user_label": "部分认可",
+  "original_assistant_label": "认可",
+  "calibrated_assistant_label": "认可",
+  "calibration_status": "unresolved_label_disagreement",
+  "keep_items": [
+    {
+      "text": "前三秒通过物态、动作和脸部结果制造观看理由，与产品高度相关。模糊疲态只是辅助指代，不能当可靠对比；真正值得借鉴的是把之后会展开的关键动作先给一眼。",
+      "time_range_seconds": [
+        0,
+        5.8
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    },
+    {
+      "text": "抽象护肤方法变成随手取的一片，便利性不靠额外说明就能理解；近景把浸润状态和量感拍足。液体丰富是可见物性，不自动代表皮肤吸收或抗皱结果。",
+      "time_range_seconds": [
+        5.8,
+        13.3
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    },
+    {
+      "text": "从油多转到不黏很顺，能回应观众担心的使用感；富婆故事和“亲油不亲水”提供记忆点却没有具体经历细节，片长可让给手背推开或贴后触碰。保留顾虑回应，压缩泛化论述。",
+      "time_range_seconds": [
+        13.3,
+        21.7
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    }
+  ],
+  "redo_or_reject_items": [
+    {
+      "text": "手臂使用画面比静态成分卡更能持续观察质地，但“贵妇才舍得”把价值简化成昂贵，未说明两种成分分别回答什么需求。这个段落可缩为一项已核验且有用途解释的配方。",
+      "time_range_seconds": [
+        21.7,
+        28.5
+      ],
+      "source": "original_review_candidate",
+      "status": "not_specifically_confirmed_by_user"
+    }
+  ],
+  "withdrawn_reasons": [],
+  "remaining_disagreement": "用户部分认可，原助手认可；缺少具体分歧理由，保留原值待按新MCN视听标准复核。",
+  "evidence_status": {
+    "current_pass": "existing_material_consolidation_only",
+    "new_playback": false,
+    "new_audio_listen": false,
+    "new_model_call": false,
+    "source_visual_basis": "sampled_frames_ASR_OCR",
+    "independent_audio_evidence": "not_available",
+    "feedback_audio": null,
+    "source_boundary": "No detailed user reason calibration",
+    "attached_image_count": 0,
+    "performance": "not_verified",
+    "product_facts": "source_claims_not_verified"
+  },
+  "unresolved": [
+    "已逐页查看4页contact sheets，并放大6、29、40秒原帧；未听原音，不评价音乐、音调或动态卡点。",
+    "ASR从2.06秒开始，0—2秒有可见动作但无可读口播字幕；品牌短句、28.5秒部位词、39.5秒乳液形容词缺可靠校正，完整稿保留不清标记。",
+    "ASR出现“抗皱保湿棉片”，画面字幕只保留“保湿棉片”；相关原词及配方、肤理论、活动库存未核验。光泽与贴法展示不等于抗皱功效证实。",
+    "用户只有整体标签，未逐项确认原分析理由；不得把旧理由升级为已校准标准。"
+  ],
+  "rule_ids": [
+    "R10"
+  ],
+  "obsolete_reason_candidates": [
+    "库存结尾被认为未增加收益可舍弃，与B01稀缺兼具社会认同和催单作用的校准冲突；不能机械弱化。",
+    "贵价联想和场景变化的价值不能只按新增功能信息否决。"
+  ],
+  "source_review": "<ARCHIVE_ROOT>/2026-10-30/20条视频标准校准/reviews/7701274003378435962.json",
+  "source_review_sha256": "31d873f8d4fe9b38b7c8c6b5d95ae17f41b8b5239ece609789d130fcc2d9f79f",
+  "source_calibration": null,
+  "source_calibration_sha256": null,
+  "suggested_rule_meanings": [],
+  "original_review_record_status": "historical_source_only_not_current_confirmed_reason",
+  "original_summary": "内容机制推断，未经投放数据验证。认可把油敷变成棉片、再用具体部位贴法说明便利性的整体表达。开盒、挤液和贴脸让“油很多、用起来简单”都有可见动作；后半条把油敷与乳敷区分为早晚用法，双品推荐尚有连接。贵妇叙述与泛化肤理论可压缩，主链仍靠实物与动作成立。",
+  "original_unreviewed_reasons": [],
+  "original_unreviewed_reasons_status": "历史候选，须先排除 withdrawn_reasons 和 obsolete_reason_candidates，不等于现行结论或用户确认。",
+  "user_feedback_verbatim": null,
+  "original_script_status": "existing_ASR_OCR_with_gaps_preserved_at_source",
+  "candidate_excerpt_note": "列主要原分析候选；完整旧分段见 source_review，不表示全部理由已确认。",
+  "batch": "second20",
+  "specific_feedback": false
+}

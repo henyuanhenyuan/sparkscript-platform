@@ -1,0 +1,14 @@
+{
+  "case_id": "C02",
+  "video_id": "7637711137312995827",
+  "title": "花西子小冰罐面膜",
+  "user_label": "部分认可",
+  "original_judgment": "认可",
+  "calibrated_judgment": "部分认可",
+  "feedback_type": "specific",
+  "feedback": "我的意见是部分认可。认可理由：和你的认可意见相同，视频内容和画面匹配度都是没有明显缺陷的。不认可理由：视频画面缺失美感。1.达人美颜磨皮开的过大，对比前面胡芸芸视频里皮肤质感来说差距很大，包括产品上脸的画面都会不够明显。2.产品构图的精致度也需要注意，产品构图可以参考前面胡芸芸的C咖透光水。",
+  "updated_at": "2026-10-31T14:37:25.951835+08:00",
+  "corpus_file": "references/corpus/C02.json",
+  "image": "<ARCHIVE_ROOT>/2026-10-30/MCN达人内容体系/source-materials/feedback-20261031/C02-用户构图截图.jpg",
+  "new_audio_listen": false
+}

@@ -1,0 +1,67 @@
+{
+  "case_id": "B02",
+  "source_sequence": 2,
+  "title": "转色液｜底妆干净轻薄",
+  "source_url": "https://v.douyin.com/zQVJA8w7XAs/",
+  "video_id": "7693102933592023386",
+  "user_label": "认可",
+  "original_assistant_label": "认可",
+  "calibrated_assistant_label": "认可",
+  "calibration_status": "explicit_feedback_label_maintained",
+  "keep_items": [
+    {
+      "text": "据用户听审，00:00—00:18以音乐歌词和画面演绎完成第一个问题，再接真人口播；形式创新应作为主要借鉴点，不限于前三秒。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "calibrated_for_this_case"
+    }
+  ],
+  "redo_or_reject_items": [],
+  "withdrawn_reasons": [
+    {
+      "text": "将前18秒统一当作常规口播，遗漏歌词叙述和切换。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "withdrawn_for_this_case"
+    }
+  ],
+  "remaining_disagreement": "无整体标签差异；理由确认范围和证据缺口仍保留。",
+  "evidence_status": {
+    "current_pass": "existing_material_consolidation_only",
+    "new_playback": false,
+    "new_audio_listen": false,
+    "new_model_call": false,
+    "source_visual_basis": "sampled_frames_ASR_OCR",
+    "independent_audio_evidence": "not_available",
+    "feedback_audio": "user_listening_feedback",
+    "source_boundary": "内容机制分析；不将心理作用写成商品事实或已验证投放效果。音乐/音效信息来源于用户听审反馈，本轮未重新核听原音。",
+    "attached_image_count": 1,
+    "performance": "not_verified",
+    "product_facts": "source_claims_not_verified"
+  },
+  "unresolved": [
+    "原ASR明显漏转开头并有时间漂移，本稿以烧录字幕和截图顺序校正；分段为约时。",
+    "质地词在ASR与字幕间有少量不清，已用概括表达；实际持妆表现未测试。",
+    "未逐秒听审原音，不判断背景音乐或口播音色。",
+    "AI音乐来源、热度、精确切换点依据用户反馈，未独立核听查证。"
+  ],
+  "rule_ids": [
+    "R06"
+  ],
+  "obsolete_reason_candidates": [],
+  "source_review": "<ARCHIVE_ROOT>/2026-10-30/20条视频标准校准/reviews/7693102933592023386.json",
+  "source_review_sha256": "d5c7c5c698e48ee2e99c865ddeca5e82883bf66a5f537fed77f5ff50697ea60d",
+  "source_calibration": "<ARCHIVE_ROOT>/2026-10-30/MCN达人内容体系/skills/mcn-creator-video-analysis/references/cases/02.json",
+  "source_calibration_sha256": "e848ab5fd3b8a37a5b3ae4a5aa9dee905d1c9f0ceaedfe3f7b4ce9ac4b2e4c16",
+  "suggested_rule_meanings": [
+    "完整信息段的形式创新",
+    "声音证据来源标注"
+  ],
+  "original_review_record_status": "historical_source_only_not_current_confirmed_reason",
+  "original_summary": "用两种颜色的选择困惑抓住需求，再把原理讲解接在上脸结果之后。近景操作、质地和不同妆效始终围绕同一个购买问题推进，适合作为教程型带货的整条参考。",
+  "original_unreviewed_reasons": [],
+  "original_unreviewed_reasons_status": "历史候选，须先排除 withdrawn_reasons 和 obsolete_reason_candidates，不等于现行结论或用户确认。",
+  "user_feedback_verbatim": "认可第二条：选择理由还需要增加一个内容形式新颖（包括开头但不局限于开头），00:00—00:18都不是传统的口播+画面的形式，而是用很有热度的ai音乐歌词+画面演绎的形式，解决完第一个问题自然的接过人声口播，这一点也很重要，形式新颖有时候比内容更难得更值得借鉴",
+  "original_script_status": "existing_ASR_OCR_with_gaps_preserved_at_source",
+  "batch": "second20",
+  "specific_feedback": true,
+  "feedback_file": "references/cases/02.json"
+}

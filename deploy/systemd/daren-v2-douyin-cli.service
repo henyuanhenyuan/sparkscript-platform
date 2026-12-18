@@ -1,0 +1,24 @@
+[Unit]
+Description=Daren V2 official Douyin CLI MCP adapter
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=daren-svc
+Group=daren-svc
+WorkingDirectory=/var/lib/daren-v2
+Environment=HOME=/var/lib/daren-v2
+Environment=PATH=/var/lib/daren-v2/.local/bin:/usr/local/bin:/usr/bin:/bin
+EnvironmentFile=/opt/daren-v2/douyin-cli.env
+ExecStart=/opt/daren-v2/venv/bin/python /opt/daren-v2/integrations/douyin-open-cli/services/mcp/douyin_open_cli_mcp.py
+Restart=on-failure
+RestartSec=3
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target

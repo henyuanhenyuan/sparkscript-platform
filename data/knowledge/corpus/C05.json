@@ -1,0 +1,235 @@
+{
+  "case_id": "C05",
+  "batch": "third6",
+  "title": "白绷带面膜",
+  "creator": "能省能花准准妈",
+  "source_url": "https://v.douyin.com/84TZGsnlzIs/",
+  "user_label": "不认可",
+  "original_assistant_label": "认可",
+  "calibrated_assistant_label": "不认可",
+  "calibration_status": "specific_feedback_calibrated",
+  "rule_ids": [
+    "R01",
+    "R06",
+    "R11"
+  ],
+  "case_file": "references/corpus/C05.json",
+  "video_id": "7702366909022631158",
+  "specific_feedback": true,
+  "feedback_file": "references/cases/C05.json",
+  "user_feedback": "我的意见是不认可。不认可的理由：1.同样是画面缺失美感，非常的素（这个素的意思就是，背景光线不讲究，没有根据产品进行设计，可以在偏白的背景上加一些暖光来烘托氛围感）。2.字幕增加太多卡通花字，第一会吸引眼球，第二会让整个视频的质感降低。",
+  "original_summary": "整条具备可借鉴价值：前三秒将产品、使用与揭膜状态串成三态开场；产品空镜、开袋取膜、配方资料、生活场景与上脸细节较丰富，能够承接文案。价格悬念与结尾稀缺引导各有作用，未因为价格提前或痛点模糊而机械扣分。判断基于字幕、ASR和全时段抽帧证据，声音仍待核听。",
+  "calibrated_summary": "不认可作为整条拍摄对标。此前过于重视内容与镜头是否对应，遗漏整体审美执行：背景及光线未结合产品设计，画面偏素；过多卡通花字分散主体注意并降低质感。此前三态开场、开袋等结构仅保留为局部候选，不据此维持整条认可。",
+  "keep_items": [
+    "本条不作为整条拍摄对标；原有结构观察保留为局部候选，优先重做背景打光及字幕视觉风格。"
+  ],
+  "redo_or_reject_items": [
+    {
+      "start": 0,
+      "end": 52.2,
+      "heading": "背景与打光缺少产品氛围",
+      "copy_summary": "整条制作/表达的用户校准，不代表定位了单一发生时刻。",
+      "quote": "",
+      "frame_times": [],
+      "visual": "依据用户对原片的反馈；本轮未重新完整播放。",
+      "reason": "画面偏素，背景及光线未围绕商品设计。偏白背景配暖光是用户给出的一个方向，应以肤质、产品效果及整体协调为准。",
+      "keep": false,
+      "source": "user_feedback_20261031",
+      "temporal_scope": "whole_video_feedback"
+    },
+    {
+      "start": 0,
+      "end": 52.2,
+      "heading": "卡通花字过多，抢走商品注意",
+      "copy_summary": "整条制作/表达的用户校准，不代表定位了单一发生时刻。",
+      "quote": "",
+      "frame_times": [],
+      "visual": "依据用户对原片的反馈；本轮未重新完整播放。",
+      "reason": "本条字幕装饰吸引眼球却降低质感。应削减与商品呈现不匹配的花字，保留必要强调；不是所有花字都不能用。",
+      "keep": false,
+      "source": "user_feedback_20261031",
+      "temporal_scope": "whole_video_feedback"
+    }
+  ],
+  "withdrawn_reasons": [],
+  "source_review": "<ARCHIVE_ROOT>/2026-10-30/6条新视频独立判断/reviews/7702366909022631158.json",
+  "source_review_sha256": "07d821acf50a65e8300a082435efa6933ff73ee8981942f2174518e8695cbba4",
+  "first_judgment_source": "<ARCHIVE_ROOT>/2026-10-30/MCN达人内容体系/_process/feedback-20261031-six/backups/Documents/Codex/2026-10-30/6条新视频独立判断/reviews/7702366909022631158.json",
+  "evidence_status": {
+    "current_pass": "user_feedback_calibration",
+    "new_playback": false,
+    "new_audio_listen": false,
+    "new_model_call": false,
+    "source_boundary": "用户明确反馈与既有拆解；C02补充商品截图。其余没有问题不等于确认此前待核听项。",
+    "attached_image": null,
+    "performance": "not_verified"
+  },
+  "local_structure_candidates": [
+    {
+      "start": 0,
+      "end": 2.97,
+      "heading": "用三种态度完成开场变化",
+      "copy_summary": "以质疑、理解、成为韩女的递进表达，引出产品、敷膜及揭膜后的状态。",
+      "quote": "成为韩女",
+      "frame_times": [
+        0,
+        1,
+        2
+      ],
+      "visual": "先双手举包装看向商品，随后按压脸上的面膜，再揭下面膜并露出脸部；字幕分别标注三种态度。",
+      "reason": "前三秒的三种状态都围绕面膜使用展开，文字态度与具体动作有对应，能够在短时间内展示商品和使用结果。此处可借鉴的是表达形式与产品动作结合，实际音效和卡点尚未核听。",
+      "keep": true,
+      "audio_evidence": {
+        "status": "not_listened",
+        "description": "依据ASR、字幕及静帧序列分析；未独立核听音效、人声或声画同步。",
+        "scope": "0-2.97s"
+      }
+    },
+    {
+      "start": 2.97,
+      "end": 9.96,
+      "heading": "产品近景接开袋取膜",
+      "copy_summary": "把开头的兴趣落到白绷带面膜本身，随后用开袋取出膜布的动作继续介绍。",
+      "quote": "白绷带",
+      "frame_times": [
+        3,
+        6.5,
+        9
+      ],
+      "visual": "桌面产品正面空镜、另一套服装下的揭膜近景、浴室中持品与撕袋取膜穿插。9秒附近能看清湿润的折叠膜布。",
+      "reason": "商品没有长时间退居达人身后，包装辨识和使用动作在前段已经出现；使用素材、产品空镜和不同状态的上脸画面互相补充，有真实使用分享的观感。",
+      "keep": true,
+      "audio_evidence": {
+        "status": "not_listened",
+        "description": "依据ASR、字幕及静帧序列分析；未独立核听音效、人声或声画同步。",
+        "scope": "2.97-9.96s"
+      }
+    },
+    {
+      "start": 9.96,
+      "end": 16.6,
+      "heading": "用包装与插图讲配方",
+      "copy_summary": "从精华基底讲到胶原相关配方，配合包装背面与成分示意图，再回到脸部状态。",
+      "quote": "代替水",
+      "frame_times": [
+        10,
+        12,
+        15.5
+      ],
+      "visual": "包装背面局部被框选放大，画面叠加成分名称和示意图；随后出现另一套服装下的脸部展示。",
+      "reason": "配方段有可识别的文字和视觉提示，不是持续持品背名词。局部遮蔽保留制作背景，不能仅据遮蔽否定内容；这些资料在视频里承担解释与背书作用，配方功效仍是来源主张。",
+      "keep": true,
+      "audio_evidence": {
+        "status": "not_listened",
+        "description": "依据ASR、字幕及静帧序列分析；未独立核听音效、人声或声画同步。",
+        "scope": "9.96-16.6s"
+      }
+    },
+    {
+      "start": 16.6,
+      "end": 23.6,
+      "heading": "代购价格印象接商品卡悬念",
+      "copy_summary": "建立此前购买成本的印象，转向当前链接的片数与试用安排，引导观众点开查看。",
+      "quote": "20片",
+      "frame_times": [
+        18,
+        21,
+        23
+      ],
+      "visual": "先持包装叠加商品信息截图，随后给出多袋多盒的桌面空镜；最后达人持品指向画面下方。",
+      "reason": "前面已经说明商品是什么和为什么关注，此处用数量、试用与购买入口承接兴趣。没有口播确定到手价并不影响引导点击的作用；镜头中的组合数量也使购买内容更直观。",
+      "keep": true,
+      "audio_evidence": {
+        "status": "not_listened",
+        "description": "依据ASR、字幕及静帧序列分析；未独立核听音效、人声或声画同步。",
+        "scope": "16.6-23.6s"
+      }
+    },
+    {
+      "start": 23.6,
+      "end": 29.72,
+      "heading": "生活习惯与肤况承接目标人群",
+      "copy_summary": "提到年龄、熬夜、甜食和换季困扰，说明哪些人会关注这款面膜。",
+      "quote": "熬夜",
+      "frame_times": [
+        24,
+        27,
+        28.5
+      ],
+      "visual": "模糊处理的肤况素材、躺在沙发上看手机、手持饮品，以及另一段模糊肤况素材依次出现。",
+      "reason": "把抽象的人群和使用场景变成能识别的生活行为，价格入口之后重新补足使用动机。痛点素材的有意模糊不作为否定理由，也无需为拆解而要求恢复。",
+      "keep": true,
+      "audio_evidence": {
+        "status": "not_listened",
+        "description": "依据ASR、字幕及静帧序列分析；未独立核听音效、人声或声画同步。",
+        "scope": "23.6-29.72s"
+      }
+    },
+    {
+      "start": 29.72,
+      "end": 37.92,
+      "heading": "贴合、揭膜与膜布展示兑现使用感",
+      "copy_summary": "用上脸和揭膜后的展示延续护理价值，再突出膜布柔软、贴脸舒服的体验。",
+      "quote": "软软的",
+      "frame_times": [
+        30,
+        33,
+        36
+      ],
+      "visual": "按压脸侧膜布，手指揭起边缘，揭膜后指向脸颊；随后双手把整张膜布展开，孔位与薄湿状态可见。",
+      "reason": "口播所讲的柔软贴合有对应的使用动作与膜布形态，脸部近景和展开实物互相补充。它展示的是质地与使用体验，不需要把所有价值都交给同一个指脸镜头。",
+      "keep": true,
+      "audio_evidence": {
+        "status": "not_listened",
+        "description": "依据ASR、字幕及静帧序列分析；未独立核听音效、人声或声画同步。",
+        "scope": "29.72-37.92s"
+      }
+    },
+    {
+      "start": 37.92,
+      "end": 46.24,
+      "heading": "资料空镜与上脸动作交替",
+      "copy_summary": "回到配方信息，随后继续用贴膜、按压、揭膜和脸部状态展示强化护理感受。",
+      "quote": "自己看",
+      "frame_times": [
+        39,
+        41,
+        44
+      ],
+      "visual": "包装背面的成分区被局部框选，紧接重新上脸、按压脸颊与揭下面膜的动作。",
+      "reason": "资料与体验来回对应，既有产品内容，也有实际使用画面。此段并未因再次谈成分就中断整条逻辑；镜头持续回到产品在脸上的应用。",
+      "keep": true,
+      "audio_evidence": {
+        "status": "not_listened",
+        "description": "依据ASR、字幕及静帧序列分析；未独立核听音效、人声或声画同步。",
+        "scope": "37.92-46.24s"
+      }
+    },
+    {
+      "start": 46.24,
+      "end": 52.2,
+      "heading": "把缺点转成热门稀缺与囤货行动",
+      "copy_summary": "以容易断货的说法转为点击提示，最后展示多盒组合并引导囤货。",
+      "quote": "断货",
+      "frame_times": [
+        46.5,
+        48,
+        51
+      ],
+      "visual": "暗角画面承接转折，随后持品面对镜头，最后桌面多盒多袋陈列收尾。",
+      "reason": "反转式缺点说法强调受欢迎感和稀缺感，接商品卡入口和组合展示，兼顾热销背书与行动引导，值得保留其作用。不能因此把真实库存状态或最优购买数量视为已经验证。",
+      "keep": true,
+      "audio_evidence": {
+        "status": "not_listened",
+        "description": "依据ASR、字幕及静帧序列分析；未独立核听音效、人声或声画同步。",
+        "scope": "46.24-52.2s"
+      }
+    }
+  ],
+  "unresolved": [
+    "实际检查4页联系表共覆盖0—51.5秒及若干原始关键帧；这是静帧序列核对，不是原速完整动态观看。",
+    "未独立核听音轨，不能确认开头音乐、音效、口播自然度或声画卡点；ASR只用于辅助理解话语。",
+    "ASR有明显误字，主要语义结合OCR与原帧校正；对声音不清的原句未编造逐字引文。",
+    "商品成分、护理结果、韩女使用热度、代购价格及断货说法均是视频表达；未核验真实成交或产品功效。"
+  ]
+}

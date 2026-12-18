@@ -1,0 +1,120 @@
+{
+  "case_id": "A04",
+  "batch": "first10",
+  "source_label": "认可",
+  "product_title": "贝德美蓝甘菊精华霜（源文档商品栏写‘贝德玛精华霜’，待核）",
+  "creator": "胡芸芸",
+  "source_reason_summary": "源文档认可热梗/音乐与沉浸式效果展示、使用后皮肤质感、多场景薄涂厚敷、通俗价值联想及闺蜜式分享收尾。要学的是具体视听和使用表达，不能把婴童/天然/大牌同源等联想直接升级为安全或等效结论。",
+  "keep_items": [
+    {
+      "item": "玩梗、音乐与效果一镜到底的开头形式",
+      "source_lines": [
+        337,
+        357
+      ],
+      "source_time_range": null,
+      "why": "源文档同时评价语言、音乐和可视化演示，而非只有脚本文案。"
+    },
+    {
+      "item": "日常薄涂、状态变化时厚涂等场景化用法",
+      "source_lines": [
+        385,
+        397
+      ],
+      "source_time_range": null,
+      "why": "不同使用情境与方式承接产品价值和使用门槛。"
+    },
+    {
+      "item": "吸收、底妆衔接与使用后状态展示",
+      "source_lines": [
+        415,
+        423
+      ],
+      "source_time_range": null,
+      "why": "通过后续使用场景让产品利益有可理解的落点。"
+    },
+    {
+      "item": "价格与个人使用心得式收尾",
+      "source_lines": [
+        425,
+        433
+      ],
+      "source_time_range": null,
+      "why": "源文档强调降低尝试成本且保留自然分享语气。"
+    }
+  ],
+  "redo_or_reject_items": [
+    {
+      "item": "商品命名不一致需要核对",
+      "source_lines": [
+        331,
+        373
+      ],
+      "why": "标题/口播为贝德美，商品字段为贝德玛；不能将两者当作同一品牌直接合并。",
+      "kind": "identity_gap"
+    },
+    {
+      "item": "源文档中的安全与同源类比不可作事实规则",
+      "source_lines": [
+        359,
+        413
+      ],
+      "why": "婴童定位、天然成分和大牌同源是信任表达来源，不自动证明成人使用更安全、功效等效或所有数字成立。",
+      "kind": "claim_boundary_not_creative_downgrade"
+    }
+  ],
+  "rule_candidates": [
+    {
+      "id": "immersive_result_form",
+      "rule": "玩梗、音乐、连续效果展示与后续使用场景可以共同构成创意价值。",
+      "scope": "以实际声画和产品相关结果为依据；不将‘热门’或效果数据当作已验证事实。",
+      "source_lines": [
+        337,
+        357
+      ]
+    },
+    {
+      "id": "trust_expression_separate_facts",
+      "rule": "拆解婴童、天然、专业和同源联想如何建立信任，同时将适用性、数字和真实功效留在事实层核验。",
+      "scope": "含此类主张的达人表达；事实缺口不自动抹去可借鉴的拍摄/场景方式。",
+      "source_lines": [
+        359,
+        443
+      ]
+    }
+  ],
+  "unresolved": [
+    "品牌命名明确冲突：分享文案和口播为贝德美，商品栏为贝德玛。",
+    "10%、60秒、382.7%、九成等数字及功效主张未核验，不作为MCN认可依据。",
+    "本轮未核看远程图片或核听音乐。"
+  ],
+  "source_url": "https://v.douyin.com/r3sKKXN4hSw/",
+  "source_lines": {
+    "start": 329,
+    "end": 446
+  },
+  "source_document": "<ARCHIVE_DOWNLOADS>/达人带货视频拆解首批.md",
+  "source_sha256": "d63711396bc4c61254a18e1686632e511e1d62204a3e0f1b55981241084c5edc",
+  "source_image_reference_count": 20,
+  "evidence_status": {
+    "mode": "document_based",
+    "new_video_review": false,
+    "new_audio_review": false,
+    "new_image_review": false,
+    "source_evaluation_preserved": true,
+    "video_id_resolved": false
+  },
+  "title": "贝德美蓝甘菊精华霜（源文档商品栏写‘贝德玛精华霜’，待核）",
+  "user_label": "认可",
+  "original_assistant_label": null,
+  "calibrated_assistant_label": null,
+  "calibration_status": "user_source_document",
+  "withdrawn_reasons": [],
+  "obsolete_reason_candidates": [],
+  "specific_feedback": false,
+  "rule_ids": [
+    "R05",
+    "R06",
+    "R10"
+  ]
+}

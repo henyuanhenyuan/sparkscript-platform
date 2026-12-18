@@ -1,0 +1,103 @@
+{
+  "case_id": "A07",
+  "batch": "first10",
+  "source_label": "部分认可",
+  "product_title": "达尔肤抛光水",
+  "creator": "韩七七",
+  "source_reason_summary": "源文档充分认可光线、肤质、丰富场景、上脸和产品空镜的拍摄；同时不认可脚本由信息流金句拼接、语气生硬、缺少KOC真实分享感。画面优秀不能自动补偿表达方式失配。",
+  "keep_items": [
+    {
+      "item": "明亮有质感的光线和达人皮肤呈现",
+      "source_lines": [
+        559,
+        575
+      ],
+      "source_time_range": null,
+      "why": "源文档认为这些视觉条件能服务商品的结果表达。"
+    },
+    {
+      "item": "丰富的场景化素材",
+      "source_lines": [
+        565,
+        571
+      ],
+      "source_time_range": null,
+      "why": "用不同使用画面增加体验内容。"
+    },
+    {
+      "item": "上脸与产品空镜的拍摄方式",
+      "source_lines": [
+        579,
+        587
+      ],
+      "source_time_range": null,
+      "why": "源文档将其列为标准拍摄参考。"
+    }
+  ],
+  "redo_or_reject_items": [
+    {
+      "item": "信息流金句来回拼接、缺少自然分享",
+      "source_lines": [
+        589,
+        597
+      ],
+      "why": "如泛化‘会用酸的女人’和连续强势建议，语言像广告套句，缺少个人使用经验的连接。",
+      "kind": "script_creator_fit"
+    }
+  ],
+  "rule_candidates": [
+    {
+      "id": "visual_priority_not_visual_only",
+      "rule": "画面好与脚本/达人表达好是不同结论；光线、肤质、空镜可学，信息流金句拼接仍可使整体只部分认可。",
+      "scope": "以KOC体验分享为目标的达人内容，不自动适用于全部强促销片型。",
+      "source_lines": [
+        559,
+        597
+      ]
+    },
+    {
+      "id": "specific_experience_over_slogans",
+      "rule": "用具体使用经历、动作和感受形成分享语气，不能仅靠流行广告句堆出可信体验。",
+      "scope": "日常分享型MCN视频；保留适配风格，不把所有强表达都视为硬伤。",
+      "source_lines": [
+        591,
+        597
+      ]
+    }
+  ],
+  "unresolved": [
+    "商品栏写达尔肤，正文亦出现达尔夫，为来源转写差异，正式商品名称待核。",
+    "关于用酸频次、用途和成分效果的原话是素材内容，不作为护理建议或已验证事实。",
+    "本轮未新核看图片或听口播；自然感评价沿用源文档。"
+  ],
+  "source_url": "https://v.douyin.com/9CtN5Qhkv-0/",
+  "source_lines": {
+    "start": 531,
+    "end": 604
+  },
+  "source_document": "<ARCHIVE_DOWNLOADS>/达人带货视频拆解首批.md",
+  "source_sha256": "d63711396bc4c61254a18e1686632e511e1d62204a3e0f1b55981241084c5edc",
+  "source_image_reference_count": 10,
+  "evidence_status": {
+    "mode": "document_based",
+    "new_video_review": false,
+    "new_audio_review": false,
+    "new_image_review": false,
+    "source_evaluation_preserved": true,
+    "video_id_resolved": false
+  },
+  "title": "达尔肤抛光水",
+  "user_label": "部分认可",
+  "original_assistant_label": null,
+  "calibrated_assistant_label": null,
+  "calibration_status": "user_source_document",
+  "withdrawn_reasons": [],
+  "obsolete_reason_candidates": [],
+  "specific_feedback": false,
+  "rule_ids": [
+    "R01",
+    "R04",
+    "R05",
+    "R10"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "C05",
+  "video_id": "7702366909022631158",
+  "title": "白绷带面膜",
+  "user_label": "不认可",
+  "original_judgment": "认可",
+  "calibrated_judgment": "不认可",
+  "feedback_type": "specific",
+  "feedback": "我的意见是不认可。不认可的理由：1.同样是画面缺失美感，非常的素（这个素的意思就是，背景光线不讲究，没有根据产品进行设计，可以在偏白的背景上加一些暖光来烘托氛围感）。2.字幕增加太多卡通花字，第一会吸引眼球，第二会让整个视频的质感降低。",
+  "updated_at": "2026-10-31T14:37:25.951835+08:00",
+  "corpus_file": "references/corpus/C05.json",
+  "image": null,
+  "new_audio_listen": false
+}

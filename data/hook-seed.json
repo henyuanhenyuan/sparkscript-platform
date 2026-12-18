@@ -1,0 +1,267 @@
+{
+  "version": "initial_hooks_v1",
+  "hooks": [
+    {
+      "id": "historical-hook-a01",
+      "title": "数到四，让效果先出现",
+      "sourceUrl": "https://v.douyin.com/7-T40aFdaIk/",
+      "sourceProduct": "嵘盛天创加热高颅顶蓬松夹发器",
+      "creator": "单良不是善良",
+      "category": "美发工具",
+      "openingText": "（卡点音乐）One two three four！",
+      "openingTimeRange": "00:00–00:06（历史记录）",
+      "visualNotes": "历史拆解描述发根蓬松和头顶高度变化、明亮光线，动作顺序待回看。",
+      "audioNotes": "历史拆解为音乐卡点与英文数数；本次未核听。",
+      "whyItWorks": "短倒数让观众带着期待看变化，吸引力依赖结果与音乐共同成立。",
+      "needs": [
+        "快速看到变化",
+        "省事"
+      ],
+      "emotions": [
+        "期待",
+        "惊讶"
+      ],
+      "forms": [
+        "音乐卡点",
+        "效果前置"
+      ],
+      "suitableFor": "能用短动作清楚展示结果的产品，先验证目标产品能否兑现。",
+      "unsuitableFor": "长期积累或无法看见的效果；不可用倒数暗示未经验证的见效时间。",
+      "evidenceNote": "历史校准案例 A01；依据既有拆解和反馈，本次无新增播放、核听、表现核验。发布日期与数据未记录；历史认可不代替本轮认可。",
+      "publishedOn": "",
+      "videoReviewed": false,
+      "audioReviewed": false,
+      "metrics": {
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "salesAmount": null,
+        "observedOn": "",
+        "evidenceUrl": ""
+      },
+      "status": "pending",
+      "revision": 1,
+      "createdBy": "历史案例导入",
+      "updatedBy": "历史案例导入"
+    },
+    {
+      "id": "historical-hook-a02",
+      "title": "惊讶发现同款，再带出使用理由",
+      "sourceUrl": "https://v.douyin.com/RErc13k04Cc/",
+      "sourceProduct": "毕生之研唇膜（口述名称待核）",
+      "creator": "小八睡醒了",
+      "category": "唇部护理",
+      "openingText": "天呐！我是真没想到我居然跟天后用的是同一款唇膏，就毕生之研他们家这个唇釉膜啊，我真的是从去年就在用",
+      "openingTimeRange": "00:00–00:07（历史记录）",
+      "visualNotes": "旧文档有开头图片；持品、面部状态和镜头顺序待回看，不补写未观察的镜头。",
+      "audioNotes": "文案来自历史拆解；本次未核听语速、停顿或音乐。",
+      "whyItWorks": "意外发现先引起好奇，再接产品与使用经历，让福利和季节痛点有承接。",
+      "needs": [
+        "选到适合自己的产品",
+        "好用且划算"
+      ],
+      "emotions": [
+        "意外",
+        "认同"
+      ],
+      "forms": [
+        "惊讶引入",
+        "发现同款"
+      ],
+      "suitableFor": "有真实可核的发现或对比，能自然接需求；借惊讶表达与推进。",
+      "unsuitableFor": "没有证据的明星同款、长期使用、价格和活动不可跨产品沿用。",
+      "evidenceNote": "历史校准案例 A02；依据既有拆解和反馈，本次无新增播放、核听、表现核验。发布日期与数据未记录；历史认可不代替本轮认可。",
+      "publishedOn": "",
+      "videoReviewed": false,
+      "audioReviewed": false,
+      "metrics": {
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "salesAmount": null,
+        "observedOn": "",
+        "evidenceUrl": ""
+      },
+      "status": "pending",
+      "revision": 1,
+      "createdBy": "历史案例导入",
+      "updatedBy": "历史案例导入"
+    },
+    {
+      "id": "historical-hook-a03",
+      "title": "一个外观误会，引出产品答案",
+      "sourceUrl": "https://v.douyin.com/abhk2EX8CsA/",
+      "sourceProduct": "BUFSOU厚脸皮霜",
+      "creator": "是菠萝",
+      "category": "面部护理",
+      "openingText": "笑死！我男朋友以为我为了他每天涂粉底睡觉",
+      "openingTimeRange": "",
+      "visualNotes": "旧资料以外观误会引入；人物动作、表情和肤感展示待回看。",
+      "audioNotes": "开头来自历史文字记录；口吻、停顿与音效本次未核听。",
+      "whyItWorks": "日常关系里的误会制造反差，让观众好奇看起来像底妆的状态来自什么，再用产品回答。",
+      "needs": [
+        "自然好气色",
+        "改善外观状态"
+      ],
+      "emotions": [
+        "好奇",
+        "好笑"
+      ],
+      "forms": [
+        "轻剧情误会",
+        "反差揭晓"
+      ],
+      "suitableFor": "结果容易被误认成另一种状态，并有真实画面解释；结合达人真实语境。",
+      "unsuitableFor": "硬编恋爱关系或亲身经历；产品无法呈现对应变化时不能只换名字。",
+      "evidenceNote": "历史校准案例 A03；依据既有拆解和反馈，本次无新增播放、核听、表现核验。发布日期与数据未记录；历史认可不代替本轮认可。",
+      "publishedOn": "",
+      "videoReviewed": false,
+      "audioReviewed": false,
+      "metrics": {
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "salesAmount": null,
+        "observedOn": "",
+        "evidenceUrl": ""
+      },
+      "status": "pending",
+      "revision": 1,
+      "createdBy": "历史案例导入",
+      "updatedBy": "历史案例导入"
+    },
+    {
+      "id": "historical-hook-a04",
+      "title": "向品牌交买家秀，用结果接住喊话",
+      "sourceUrl": "https://v.douyin.com/r3sKKXN4hSw/",
+      "sourceProduct": "贝德美蓝甘菊精华霜（名称待核）",
+      "creator": "胡芸芸",
+      "category": "面部护理",
+      "openingText": "贝德美，你要我买家秀不？【沉浸式使用效果展示】",
+      "openingTimeRange": "",
+      "visualNotes": "历史拆解：喊话后接连续使用效果，画面承担主要表达；完整动作连续性待回看。",
+      "audioNotes": "旧记录有背景音乐；具体音乐、口播边界及声画配合未核听。",
+      "whyItWorks": "网络化喊话把推荐变成交作业，再让结果回应，观众先看效果再听解释。",
+      "needs": [
+        "看清实际效果",
+        "降低试用顾虑"
+      ],
+      "emotions": [
+        "自信",
+        "惊喜"
+      ],
+      "forms": [
+        "品牌喊话",
+        "买家秀",
+        "连续效果展示"
+      ],
+      "suitableFor": "能拍清楚使用结果的产品，动作和表情共同完成开头。",
+      "unsuitableFor": "只有包装没有结果；原片人群适用、配方等效和功效数字不能迁移。",
+      "evidenceNote": "历史校准案例 A04；依据既有拆解和反馈，本次无新增播放、核听、表现核验。发布日期与数据未记录；历史认可不代替本轮认可。旧文档有贝德美/贝德玛名称差异，待核。方括号是动作标记，并非口播。",
+      "publishedOn": "",
+      "videoReviewed": false,
+      "audioReviewed": false,
+      "metrics": {
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "salesAmount": null,
+        "observedOn": "",
+        "evidenceUrl": ""
+      },
+      "status": "pending",
+      "revision": 1,
+      "createdBy": "历史案例导入",
+      "updatedBy": "历史案例导入"
+    },
+    {
+      "id": "historical-hook-c03",
+      "title": "通勤、约会、睡前三场景快切",
+      "sourceUrl": "https://v.douyin.com/zEys3T1Eqbc/",
+      "sourceProduct": "VT痘痘贴",
+      "creator": "小嘟娜donna",
+      "category": "面部护理",
+      "openingText": "",
+      "openingTimeRange": "00:00–00:04.30（历史记录）",
+      "visualNotes": "旧关键帧：整妆状态在下巴附近贴片、镊子指向脸颊，再切家居服揭贴；三种用途配动作。",
+      "audioNotes": "原分析未核听。完整开头逐字稿、节拍与同步待核；场景摘要不是原口播。",
+      "whyItWorks": "连续回答什么时候用，让观众快速对号入座，每种场景由动作承接。",
+      "needs": [
+        "日常便利",
+        "社交外观",
+        "多场景使用"
+      ],
+      "emotions": [
+        "认同",
+        "好奇"
+      ],
+      "forms": [
+        "多场景快切",
+        "用途前置"
+      ],
+      "suitableFor": "有多种真实使用场景且能拍出具体用法的产品。",
+      "unsuitableFor": "同一卖点换背景重复；不可迁移未验证的治疗、绝对隐形等结论。",
+      "evidenceNote": "历史校准案例 C03；依据既有拆解和反馈，本次无新增播放、核听、表现核验。发布日期与数据未记录；历史认可不代替本轮认可。完整开头原文尚缺，留空待补。",
+      "publishedOn": "",
+      "videoReviewed": false,
+      "audioReviewed": false,
+      "metrics": {
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "salesAmount": null,
+        "observedOn": "",
+        "evidenceUrl": ""
+      },
+      "status": "pending",
+      "revision": 1,
+      "createdBy": "历史案例导入",
+      "updatedBy": "历史案例导入"
+    },
+    {
+      "id": "historical-hook-c06",
+      "title": "先点人群和色号，立刻上嘴给结果",
+      "sourceUrl": "https://v.douyin.com/c3ReuFAcqAE/",
+      "sourceProduct": "气血红茶色唇妆（品牌型号待核）",
+      "creator": "女字旁🧚‍♂️",
+      "category": "彩妆",
+      "openingText": "",
+      "openingTimeRange": "00:00–00:05.76（历史记录）",
+      "visualNotes": "旧关键帧：正面近景把产品伸向镜头，随后沿嘴唇涂抹；字幕给色号，唇色可见。",
+      "audioNotes": "原分析基于ASR、字幕和静帧，未独立核听；完整开头原话未确认。",
+      "whyItWorks": "人群、具体选择与效果同时出现，观众马上判断是否适合自己；感叹紧跟可见妆效。",
+      "needs": [
+        "选对颜色",
+        "改善气色",
+        "看清上脸效果"
+      ],
+      "emotions": [
+        "期待",
+        "惊喜"
+      ],
+      "forms": [
+        "人群点名",
+        "边用边讲",
+        "结果前置"
+      ],
+      "suitableFor": "目标人群和规格清楚、能直接演示选择效果的产品。",
+      "unsuitableFor": "不可未经验证套用所有肤色适用或绝对显白，也不应强制打断自然效果展示。",
+      "evidenceNote": "历史校准案例 C06；依据既有拆解和反馈，本次无新增播放、核听、表现核验。发布日期与数据未记录；历史认可不代替本轮认可。完整开头原文尚缺，留空待补。",
+      "publishedOn": "",
+      "videoReviewed": false,
+      "audioReviewed": false,
+      "metrics": {
+        "likes": null,
+        "comments": null,
+        "shares": null,
+        "salesAmount": null,
+        "observedOn": "",
+        "evidenceUrl": ""
+      },
+      "status": "pending",
+      "revision": 1,
+      "createdBy": "历史案例导入",
+      "updatedBy": "历史案例导入"
+    }
+  ]
+}

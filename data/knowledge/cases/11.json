@@ -1,0 +1,104 @@
+{
+  "case_sequence": 11,
+  "video_id": "7687114069720375931",
+  "title": "熬夜党｜越往下越服帖",
+  "source_url": "https://v.douyin.com/iv8-6weKEfg/",
+  "user_label": "部分认可",
+  "assistant_judgment_calibrated": "部分认可",
+  "scope": "MCN达人带货视频的整体及局部借鉴价值",
+  "correction_type": "认可改为部分认可：保留连贯实操与自然文案，补足产品主体可读性及精华特写的判断。",
+  "evidence_boundary": "本轮依据用户文字反馈和既有首轮review校准，无新截图，未重新播放或核听全片。构图偏远、产品空镜不足的评价标注为用户反馈；原报告记录有产品及操作画面，不能据此改写成独立确认全片从未出现产品镜头。",
+  "corrected_summary": "部分认可。开包、展膜到上脸连贯推进，能逐步讲清包装、膜布及用法；用户认可文案结构合理、无明显广告感。画面主要问题是景别偏远，面膜主体及所讲卖点的细节展示不足，缺少充分有效的产品空镜。保留演示顺序，在精华等卖点处补清晰产品特写。",
+  "approved_scope": [
+    "开包到上脸一气呵成，包装、膜布与贴法靠动作逐步交代",
+    "整篇文案结构合理，无明显广告感（用户评价）"
+  ],
+  "rejected_scope": [
+    {
+      "issue": "构图离镜头较远，面膜主体及相应卖点不够清楚。",
+      "revision": "按包装、膜布、上脸贴合等不同任务调整景别，让当前要讲的产品部位与细节可读；不要求全片固定近景。"
+    },
+    {
+      "issue": "缺少充分承接卖点的产品空镜，尤其精华表现不足。",
+      "revision": "讲精华卖点时插入后置拍摄的产品镜头，或凑近捏出精华的清晰特写；保留连续演示的推进，后置和凑近为可选方案。"
+    }
+  ],
+  "report_corrections": [
+    {
+      "location": "整体判断",
+      "before": "认可",
+      "after": "部分认可"
+    },
+    {
+      "location": "summary / selection_reasons",
+      "action": "保留实操顺序的优点，补充画面景别偏远和精华特写不足；不把动作存在升级为产品细节展示充分。"
+    },
+    {
+      "location": "approved_points 的开包到上脸段落；原报告7–23.7秒仅作定位",
+      "action": "保留结构与动作借鉴，增加拍摄调整条件；不把原镜头直接当成可照拍范例。"
+    },
+    {
+      "location": "产品画面与迁移建议",
+      "action": "按卖点补有效景别和空镜；精华量/质地可用近距离挤捏等动作展示，具体位置与景别待实拍安排。"
+    }
+  ],
+  "generalization_boundary": "case10的过近过满与case11的过远共同说明：景别按产品和镜头任务选择。观众能跟上操作，不代表看清了商品；连续演示与细节插镜可以并存。后置设备、捏精华或近景均非统一硬性要求。",
+  "attachments": [],
+  "artifact_status": {
+    "original_review_and_report": "first_round_preserved",
+    "mcn_workspace_draft_updated": true,
+    "installed_skill_modified": false,
+    "local_model_called": false,
+    "new_video_review_performed": false
+  },
+  "recorded_at": "2026-10-30T15:49:48.063473+08:00",
+  "user_feedback_verbatim": "11:熬夜党｜越往下越服帖\n我的判断：部分认可\n认可原因：开包到上脸一气呵成，逐步回答包装新在哪、膜布是什么样、实际如何贴，主张靠动作推进。整篇文案结构合理无明显广告感\n不认可部分：这个产品是个面膜，整条视频的构图都是离镜头太远了，无法看出所讲述的产品主体，其二缺少产品空镜，例如讲述精华部分的卖点可以切后置拍摄镜头，或者凑近捏出精华特写，",
+  "assistant_judgment_before": "认可",
+  "original_summary": "内容机制推断，未经投放数据验证。认可这条以膜布与贴合为中心的实操说服：先预告特殊形态，再拆管、展膜、贴脸、显示不滴液及颈部贴法，观众一路能看见产品怎么用、与普通片膜哪里不同。局部模糊对比和夸张比喻可以删，核心无需依赖它们仍成立。",
+  "original_approved_points": [
+    {
+      "start": 7,
+      "end": 23.7,
+      "quote": "满满的都是精华……你瞅瞅它这个贴合度。",
+      "frame_times": [
+        10.5,
+        15,
+        18
+      ],
+      "reason": "开包到上脸逐步回答包装新在哪、膜布是什么样、实际如何贴，主张靠动作推进。"
+    },
+    {
+      "start": 31.8,
+      "end": 38.5,
+      "quote": "你看一点不带滴液的。",
+      "frame_times": [
+        33,
+        35,
+        36.5
+      ],
+      "reason": "精华量之后紧接不滴液，回应真实顾虑，画面留出下沿可看。"
+    },
+    {
+      "start": 38.5,
+      "end": 45.8,
+      "quote": "你可以敷在你的脖子上边。",
+      "frame_times": [
+        39,
+        42,
+        44.5
+      ],
+      "reason": "说“别扔”同时完成另一部位贴法，扩大用途的过程可见。"
+    }
+  ],
+  "provenance": {
+    "original_review": "<ARCHIVE_ROOT>/2026-10-30/20条视频标准校准/reviews/7687114069720375931.json",
+    "original_review_sha256": "017eaa4d947bf507f9506fa262ae96f5d6cf28c70649731aeef188362ae1a2bc",
+    "user_feedback_source": "current_conversation",
+    "evaluation_mode": "labeled_calibration"
+  },
+  "integration": {
+    "skill": "mcn-creator-video-analysis",
+    "design_version": "draft-v0.2",
+    "installed": false
+  }
+}

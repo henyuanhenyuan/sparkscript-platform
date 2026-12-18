@@ -1,0 +1,50 @@
+{
+  "case_id": "C03",
+  "batch": "third6",
+  "title": "VT痘痘贴",
+  "creator": "小嘟娜donna",
+  "source_url": "https://v.douyin.com/zEys3T1Eqbc/",
+  "user_label": "认可",
+  "original_assistant_label": "认可",
+  "calibrated_assistant_label": "认可",
+  "calibration_status": "general_confirmation_this_batch",
+  "rule_ids": [
+    "R02",
+    "R03",
+    "R05",
+    "R09"
+  ],
+  "case_file": "references/corpus/C03.json",
+  "video_id": "7697192481889074085",
+  "specific_feedback": false,
+  "feedback_file": "references/cases/C03.json",
+  "user_feedback": "其余的没有问题",
+  "original_summary": "这条值得整体参考：先用通勤、约会、睡前三个场景给出使用价值，再通过贴敷、上底妆、薄边特写、包装成分和两种尺寸把卖点逐步拍清。不同妆造和使用状态穿插，画面主体与产品用途对应。对痛点及清洁结果的模糊处理保留其制作背景，不作为扣分原因。",
+  "calibrated_summary": "这条值得整体参考：先用通勤、约会、睡前三个场景给出使用价值，再通过贴敷、上底妆、薄边特写、包装成分和两种尺寸把卖点逐步拍清。不同妆造和使用状态穿插，画面主体与产品用途对应。对痛点及清洁结果的模糊处理保留其制作背景，不作为扣分原因。",
+  "keep_items": [
+    "开头将通勤隐形、约会遮痘、睡前使用分成短场景，每个场景都有贴、遮或揭的动作，先给消费者可理解的用途。",
+    "达人整妆与日常素颜使用镜头交替，既展示社交状态下的外观，也呈现实际贴敷过程；脸是产品效果承载处，构图能聚焦使用位置。",
+    "薄边由镊子夹起的侧面特写解释，成分段用包装和划线定位，尺寸段给出两种贴片，产品素材各自完成不同任务。",
+    "遮挡敏感结果的处理不破坏贴敷—揭取—状态展示的使用过程；末尾人群与活动提示能接住前面的用途。"
+  ],
+  "redo_or_reject_items": [],
+  "withdrawn_reasons": [],
+  "source_review": "<ARCHIVE_ROOT>/2026-10-30/6条新视频独立判断/reviews/7697192481889074085.json",
+  "source_review_sha256": "ae1af6144802445eeb287ba955ad3ba187a2dd8215fb9d6dfc47202a6073858c",
+  "first_judgment_source": "<ARCHIVE_ROOT>/2026-10-30/MCN达人内容体系/_process/feedback-20261031-six/backups/Documents/Codex/2026-10-30/6条新视频独立判断/reviews/7697192481889074085.json",
+  "evidence_status": {
+    "current_pass": "user_feedback_calibration",
+    "new_playback": false,
+    "new_audio_listen": false,
+    "new_model_call": false,
+    "source_boundary": "用户明确反馈与既有拆解；C02补充商品截图。其余没有问题不等于确认此前待核听项。",
+    "attached_image": null,
+    "performance": "not_verified"
+  },
+  "local_structure_candidates": [],
+  "unresolved": [
+    "已核看全部3页联系表及30.5、35.5、38.5、42.5秒原帧；基于2fps与场景抽帧，未原速连续观看。",
+    "没有独立核听音轨；ASR中的数字口令不等于已验证卡点、BGM或音效。",
+    "文案结合ASR与可见字幕校正；片中功效、薄度、无磨皮、库存和活动均非本次核验事实。"
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "case_id": "A05",
+  "batch": "first10",
+  "source_label": "部分认可",
+  "product_title": "毛戈平黑霜",
+  "creator": "宋柳超乖（暴富版）",
+  "source_reason_summary": "源文档保留正装与小样的价格衔接、试错成本表达和秋冬底妆痛点；不认可单调价格开头、质地—用法—底妆—成分—用法反复跳转，以及口播镜头太远、缺少重点。",
+  "keep_items": [
+    {
+      "item": "正装与小样价格/试错成本衔接",
+      "source_lines": [
+        477,
+        481
+      ],
+      "source_time_range": null,
+      "why": "说明买到的规格和为什么适合先试。"
+    },
+    {
+      "item": "秋冬干燥与底妆卡粉人群",
+      "source_lines": [
+        483,
+        485
+      ],
+      "source_time_range": null,
+      "why": "痛点与使用节点相连，帮助圈定需求。"
+    }
+  ],
+  "redo_or_reject_items": [
+    {
+      "item": "开头仅以‘居然才19块9’惊叹，表现平淡",
+      "source_lines": [
+        487,
+        491
+      ],
+      "why": "源文档判定该具体开头缺少吸引力；不泛化成所有价格开头都不合格。",
+      "kind": "creative"
+    },
+    {
+      "item": "塑品顺序缺少清楚推进",
+      "source_lines": [
+        493,
+        495
+      ],
+      "why": "多个质地、用法、成分和人群信息交替出现，却没有清楚的段落贡献。",
+      "kind": "creative"
+    },
+    {
+      "item": "口播景别太远，缺少重点",
+      "source_lines": [
+        497,
+        499
+      ],
+      "why": "需要按展示任务让产品与效果细节可读。",
+      "kind": "visual"
+    }
+  ],
+  "rule_candidates": [
+    {
+      "id": "price_position_not_quality_proxy",
+      "rule": "价格有助于解释规格与试错成本，但报低价本身不等于有效开头；仍看具体表现与产品画面。",
+      "scope": "价格型带货内容；不禁止价格前置。",
+      "source_lines": [
+        477,
+        491
+      ]
+    },
+    {
+      "id": "progression_not_repeated_categories",
+      "rule": "多次返回用法、成分或人群是否有新增作用，需按实际衔接判断；没有推进的往返需要调整。",
+      "scope": "段落重复而未增添信息的具体案例；不规定卖点或价格只能出现一次。",
+      "source_lines": [
+        493,
+        495
+      ]
+    }
+  ],
+  "unresolved": [
+    "原文无明确段落时间码，不能为各问题补时码。",
+    "源图未新核看，景别与镜头评价来自用户源文档。",
+    "小样/正装成分一致及价格库存为来源说法，未核验。"
+  ],
+  "source_url": "https://v.douyin.com/hP8fCF1TXWQ/",
+  "source_lines": {
+    "start": 449,
+    "end": 500
+  },
+  "source_document": "<ARCHIVE_DOWNLOADS>/达人带货视频拆解首批.md",
+  "source_sha256": "d63711396bc4c61254a18e1686632e511e1d62204a3e0f1b55981241084c5edc",
+  "source_image_reference_count": 1,
+  "evidence_status": {
+    "mode": "document_based",
+    "new_video_review": false,
+    "new_audio_review": false,
+    "new_image_review": false,
+    "source_evaluation_preserved": true,
+    "video_id_resolved": false
+  },
+  "title": "毛戈平黑霜",
+  "user_label": "部分认可",
+  "original_assistant_label": null,
+  "calibrated_assistant_label": null,
+  "calibration_status": "user_source_document",
+  "withdrawn_reasons": [],
+  "obsolete_reason_candidates": [],
+  "specific_feedback": false,
+  "rule_ids": [
+    "R02",
+    "R07"
+  ]
+}

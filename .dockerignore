@@ -1,0 +1,12 @@
+.git
+.env*
+.claude
+.venv
+var
+**/node_modules
+**/dist
+**/target
+**/__pycache__
+**/*.tsbuildinfo
+**/*.log
+.local-debug

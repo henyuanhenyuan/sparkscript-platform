@@ -1,0 +1,98 @@
+{
+  "case_id": "B05",
+  "source_sequence": 5,
+  "title": "C咖透光水｜油糙暗沉皮",
+  "source_url": "https://v.douyin.com/JuCbEQF_bTE/",
+  "video_id": "7695766753389975283",
+  "user_label": "认可",
+  "original_assistant_label": "部分认可",
+  "calibrated_assistant_label": "认可",
+  "calibration_status": "explicit_feedback_label_changed",
+  "keep_items": [
+    {
+      "text": "拉扯湿敷棉、倒水、揭巾与皮肤状态构成视觉钩子；对应动作音效据用户听审补记。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "calibrated_for_this_case"
+    },
+    {
+      "text": "光线、皮肤状态、配合口播的空镜丰富，支撑质地与用法呈现。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "calibrated_for_this_case"
+    },
+    {
+      "text": "效果前置→购买悬念→隐藏链接及套装→熬夜人群、成分与使用→点车促单，具有因果关系。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "calibrated_for_this_case"
+    },
+    {
+      "text": "不明报即时价格和截止时间可引导点车查看及保留活动时效感，不单独扣分。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "calibrated_for_this_case"
+    }
+  ],
+  "redo_or_reject_items": [],
+  "withdrawn_reasons": [
+    {
+      "text": "价格进入过早再回塑品，价值与价格切换本身就是硬伤。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "withdrawn_for_this_case"
+    },
+    {
+      "text": "无明确到手价或截止时间，应降级或重写结尾。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "withdrawn_for_this_case"
+    }
+  ],
+  "remaining_disagreement": "无整体标签差异；理由确认范围和证据缺口仍保留。",
+  "evidence_status": {
+    "current_pass": "existing_material_consolidation_only",
+    "new_playback": false,
+    "new_audio_listen": false,
+    "new_model_call": false,
+    "source_visual_basis": "sampled_frames_ASR_OCR",
+    "independent_audio_evidence": "not_available",
+    "feedback_audio": "user_listening_feedback",
+    "source_boundary": "内容机制分析；不将心理作用写成商品事实或已验证投放效果。音乐/音效信息来源于用户听审反馈，本轮未重新核听原音。",
+    "attached_image_count": 1,
+    "performance": "not_verified",
+    "product_facts": "source_claims_not_verified"
+  },
+  "unresolved": [
+    "未听原音，不判断语气自然度、音乐或剪辑卡点；动态流畅性仍待原片播放核验。",
+    "12.36—13.48秒湿敷巾后的短句未能由字幕校正，已在完整稿标注；其余明显ASR错字依据可见字幕修正。",
+    "未提供投放数据、效果测试或本轮活动规则；片中价格、功效与赠品仅为来源记录。",
+    "12.36—13.48秒原句仍不可靠；未独立听审音效，未验证点击、成交或活动。"
+  ],
+  "rule_ids": [
+    "R05",
+    "R06",
+    "R07",
+    "R08"
+  ],
+  "obsolete_reason_candidates": [
+    "旧稿仍残留价格进入过早、结尾必须明确价格时限、固定条件对照等要求；以本条校准为准。"
+  ],
+  "source_review": "<ARCHIVE_ROOT>/2026-10-30/20条视频标准校准/reviews/7695766753389975283.json",
+  "source_review_sha256": "acd852e6b7461845a8d2e38c03390bfaa2cfc7385ce7562477f5d6830fbc54ca",
+  "source_calibration": "<ARCHIVE_ROOT>/2026-10-30/MCN达人内容体系/skills/mcn-creator-video-analysis/references/cases/05.json",
+  "source_calibration_sha256": "5ebeb1168798d17d362c53bf581cbfdf8cdb8cbc5f92b8ad9ae04fd21d361ca8",
+  "suggested_rule_meanings": [
+    "声音与动作配合",
+    "点车价格路径",
+    "按内容理解说服顺序",
+    "视觉承接卖点"
+  ],
+  "original_review_record_status": "historical_source_only_not_current_confirmed_reason",
+  "original_summary": "内容机制推断，未经投放数据验证。认可“湿敷动作—脸部近景—喷头用途”的直观表达，能把一瓶水怎样使用讲清；整片作为主要对标只部分认可。开头已有较完整的肤感演示，随后过早转进隐藏链接，再回到熬夜痛点与成分，价值和价格来回切换。反复的透亮脸部镜头强化了结果印象，却不足以接住几分钟消除暗黄、预防熬夜暗沉等更强承诺。",
+  "original_unreviewed_reasons": [
+    "逐件拿出套装使赠品清楚，也能解释接下来两种用法。但新链接实际售价没有交代，原价锚点不能自动完成省钱比较；开头结果尚未展开就催购买，衔接较硬。",
+    "实拍包装比空口报成分更可追溯，液体也让水状质地可见；但“打扫角质—暗黄一锅端—贵价舒缓”连续罗列，把多个功效压在短段里，成分存在不等于所有效果已在成片验证。",
+    "重提熬夜呼应前文，但“预防着”比已展示的湿敷体验走得更远；活动期限不明也未补齐售价。结尾主要重复结果与紧迫感，适合重写成真实规格、价格与适用条件。"
+  ],
+  "original_unreviewed_reasons_status": "历史候选，须先排除 withdrawn_reasons 和 obsolete_reason_candidates，不等于现行结论或用户确认。",
+  "user_feedback_verbatim": "C咖透光水：\n一、认可原因\n1.黄金三秒钩子：画面上近距离拉扯湿敷棉+产品夸张从脸上倒下来+达人皮肤质感展示，配合上拉扯、倒水、撕拉等音效，在视听上都有很强的冲击力，这也是护肤类产品常用的音效和画面\n[图片]\n2.画面质感光线、达人皮肤状态、配合口播展示的空镜素材都很完整丰富，足够支撑脚本文案输出的内容\n二、不认可原因反驳\n1.你认为“开头已有较完整的肤感演示，随后过早转进隐藏链接，再回到熬夜痛点与成分，价值和价格来回切换\n首先我认为开头效果前置，紧接劝告大家不要着急去买留悬念，然后转入隐藏链接是有完整的因果逻辑的；切回熬夜痛点与成分是回归到塑品部分，否则根据开头效果和价格优惠并不能让人有下单冲动\n2.你认为“价格只有原价式截图和隐藏链接说法，没有清晰到手价，末尾限时催促又没有具体截止条件”\n不明说隐藏价格，通过达人“你看看我这里....”的类似话术和用手指小黄车的动作来引导用户点击自行查看价格是一种引导点击率的方式，在带货短视频中很常见；没有明确的具体时间节点也是促单话术的一种，给人未知的紧迫感，注意我建议你吸取一下这种模糊话术，如果在话术中给出明确的时间节点恢复原价或者是具体的价格，但合作商家方修改了价格时间的话，卡审风险会由达人承担",
+  "original_script_status": "existing_ASR_OCR_with_gaps_preserved_at_source",
+  "batch": "second20",
+  "specific_feedback": true,
+  "feedback_file": "references/cases/05.json"
+}

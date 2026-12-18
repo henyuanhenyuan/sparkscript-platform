@@ -1,0 +1,110 @@
+{
+  "case_id": "A02",
+  "batch": "first10",
+  "source_label": "认可",
+  "product_title": "毕生之研唇膜",
+  "creator": "小八睡醒了",
+  "source_reason_summary": "源文档认可明星同款/长期自用引入、价格对比与商品卡悬念、入秋唇部痛点、夜间厚敷流程、口红后续效果和容量收尾的衔接。价值在消费语境与使用场景，不要求价格只能放结尾。",
+  "keep_items": [
+    {
+      "item": "明星同款与长期自用叙述引入",
+      "source_lines": [
+        139,
+        159
+      ],
+      "source_time_range": "00:00–00:07",
+      "why": "源文档将关注理由、产品价值感及熟悉使用的叙述放在开头。"
+    },
+    {
+      "item": "先价格对比，再引导点击商品卡",
+      "source_lines": [
+        161,
+        167
+      ],
+      "source_time_range": "00:07–00:14",
+      "why": "不说当下具体价格也可通过对比和链接提示形成点击动机。"
+    },
+    {
+      "item": "季节痛点与睡前厚敷流程",
+      "source_lines": [
+        169,
+        189
+      ],
+      "source_time_range": "00:14–00:29",
+      "why": "让人知道何时用、如何用以及预期看到什么。"
+    },
+    {
+      "item": "把滋润价值落到哑光口红不显唇纹等使用结果",
+      "source_lines": [
+        191,
+        217
+      ],
+      "source_time_range": null,
+      "why": "借消费者熟悉的妆效解释产品利益。"
+    },
+    {
+      "item": "容量与痛点人群收尾",
+      "source_lines": [
+        219,
+        233
+      ],
+      "source_time_range": null,
+      "why": "把耐用、试用成本和购买理由衔接起来。"
+    }
+  ],
+  "redo_or_reject_items": [],
+  "rule_candidates": [
+    {
+      "id": "price_suspense_click_path",
+      "rule": "价格对比和商品卡悬念可在前段承接关注，后续再塑品；按实际衔接判断，不强制明报价格或固定出现位置。",
+      "scope": "带货视频的点击引导；当前活动和目标商品价格另行核验。",
+      "source_lines": [
+        161,
+        177
+      ]
+    },
+    {
+      "id": "social_and_experience_trust",
+      "rule": "明星/流行联想及长期自用叙述可以承担信任表达，拆解其作用，不因曲奇默认明星资格规则排除MCN案例。",
+      "scope": "创意机制分析；同款、长期使用、适用人群和检测说法不因此成为已核实事实。",
+      "source_lines": [
+        147,
+        159
+      ]
+    }
+  ],
+  "unresolved": [
+    "原文中‘唇膏/唇釉膜/唇油膜’混用，商品正式名称及版本需要商品来源核对。",
+    "源文档关于天然油脂、敏感唇及检测报告的表达只能作为原片说法，不能推导普遍安全性。",
+    "没有本轮音视频核验或投放效果数据。"
+  ],
+  "source_url": "https://v.douyin.com/RErc13k04Cc/",
+  "source_lines": {
+    "start": 131,
+    "end": 244
+  },
+  "source_document": "<ARCHIVE_DOWNLOADS>/达人带货视频拆解首批.md",
+  "source_sha256": "d63711396bc4c61254a18e1686632e511e1d62204a3e0f1b55981241084c5edc",
+  "source_image_reference_count": 14,
+  "evidence_status": {
+    "mode": "document_based",
+    "new_video_review": false,
+    "new_audio_review": false,
+    "new_image_review": false,
+    "source_evaluation_preserved": true,
+    "video_id_resolved": false
+  },
+  "title": "毕生之研唇膜",
+  "user_label": "认可",
+  "original_assistant_label": null,
+  "calibrated_assistant_label": null,
+  "calibration_status": "user_source_document",
+  "withdrawn_reasons": [],
+  "obsolete_reason_candidates": [],
+  "specific_feedback": false,
+  "rule_ids": [
+    "R04",
+    "R07",
+    "R08"
+  ]
+}

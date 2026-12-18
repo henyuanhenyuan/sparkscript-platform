@@ -1,0 +1,112 @@
+{
+  "case_id": "C06",
+  "batch": "third6",
+  "title": "气血红茶色唇妆",
+  "creator": "女字旁🧚‍♂️",
+  "source_url": "https://v.douyin.com/c3ReuFAcqAE/",
+  "user_label": "认可",
+  "original_assistant_label": "部分认可",
+  "calibrated_assistant_label": "认可",
+  "calibration_status": "specific_feedback_calibrated",
+  "rule_ids": [
+    "R01",
+    "R04",
+    "R05",
+    "R11"
+  ],
+  "case_file": "references/corpus/C06.json",
+  "video_id": "7641480362389127616",
+  "specific_feedback": true,
+  "feedback_file": "references/cases/C06.json",
+  "user_feedback": "我认为这条视频是个很优秀的视频，完全可以认可。首先我们需要共识一个观点，美妆品尤其是唇部产品，不需要太多的镜头切换，人美，光透亮，产品效果明显就可以，最重要的是打光。其次美妆品偏向一镜到底的输出，更多的是感叹表达自己使用的感受，被使用效果的震撼到当下反应，就会出现很多重复的词，比如“水润”“漂亮”“显白”都是很合理的。",
+  "original_summary": "认可黄皮定位、直接上嘴和指腹刷展示，唇色与镜面光泽能看见；但不建议整条照搬。57秒里多段在同一景别重复显白、显嫩、水润和再次涂抹，尤其32—40秒与前段重复，新的选择信息较少。鼻梁及手部强高亮也分散了对唇部的注意，建议保留产品演示段，压缩重复赞美并优化唇部展示。",
+  "calibrated_summary": "认可。依据用户本轮校准，达人妆造与状态、透亮光线及明显的唇色和水润效果，已支撑连续近景的呈现。水润、漂亮、显白等重复感叹是对当下妆效的体验表达，可承担情绪与重点强化；撤回因镜头变化少、赞美重复或高亮本身而要求压缩重拍的意见。声音细节与精确卡点仍未新增核听。",
+  "keep_items": [
+    "达人妆造与产品适配，透亮打光让唇色和水润光泽明显，画面自身有持续吸引力。",
+    "持续近景与直接上嘴能够完成唇妆展示，不要求靠频繁切镜、换景增加信息。",
+    "水润、漂亮、显白等感叹与当下可见妆效相呼应，可以保留即时体验与情绪强化。",
+    "黄皮定位、色号、刷头和实际涂抹对应，结尾再次指明选择。"
+  ],
+  "redo_or_reject_items": [],
+  "withdrawn_reasons": [
+    {
+      "start": 5.76,
+      "end": 19.5,
+      "heading": "成妆展示与适配范围赞美",
+      "copy_summary": "持续展示镜面唇妆，表达显年轻、提气质和适合多种妆容的感受。",
+      "quote": "镜面",
+      "frame_times": [
+        6,
+        12,
+        18
+      ],
+      "visual": "仍以同一正面景别为主，涂抹、持品和手指指脸交替；鼻梁与手部有较强高亮，头发从脸侧垂落。",
+      "reason": "前半段已经能看见颜色和光泽，但这一段较多表达停留在整体赞美，镜头没有明显转换去补充不同厚薄、角度或妆容搭配。作为整段复用可压缩，把位置留给更具体的唇色与质地展示。",
+      "keep": false,
+      "audio_evidence": {
+        "status": "not_listened",
+        "description": "依据ASR、字幕及静帧序列分析；未独立核听音效、人声或声画同步。",
+        "scope": "5.76-19.5s"
+      }
+    },
+    {
+      "start": 31.96,
+      "end": 40,
+      "heading": "再次重复显白显嫩与水润",
+      "copy_summary": "重复显年轻、显白和水润的感受，并继续补涂与指向嘴唇。",
+      "quote": "显嫩",
+      "frame_times": [
+        33,
+        36,
+        39
+      ],
+      "visual": "同一背景和正面构图继续出现，主要变化是手部动作、表情与再次涂抹。",
+      "reason": "这一轮与5.76—19.5秒的成妆赞美、19.5—31.96秒的润感展示重复较多。问题在于重复的内容和镜头没有提供足够新的选择依据，而非单场景本身。建议压缩或替换为不同薄厚上色、侧面唇部光泽等有明确任务的镜头。",
+      "keep": false,
+      "audio_evidence": {
+        "status": "not_listened",
+        "description": "依据ASR、字幕及静帧序列分析；未独立核听音效、人声或声画同步。",
+        "scope": "31.96-40s"
+      }
+    },
+    {
+      "start": 0,
+      "end": 57.17,
+      "heading": "光线焦点可更集中在唇部",
+      "copy_summary": "整条需要展示颜色和水光质地，画面中的强高亮与唇部细节竞争注意。",
+      "quote": "",
+      "frame_times": [
+        0,
+        24,
+        42
+      ],
+      "visual": "鼻梁、鼻尖和部分手部的高亮明显；唇部虽有光泽，但面部与唇部细节呈较平滑观感，整片以近似正面角度持续展示。",
+      "reason": "不是判定使用了某种滤镜，也不否定当前唇色可见；重拍时可让光线更均匀、降低鼻梁与手部过亮区域，并补一段唇部局部或轻微侧面展示，使颜色与质地成为更稳定的视觉中心。",
+      "keep": false,
+      "audio_evidence": {
+        "status": "not_listened",
+        "description": "依据ASR、字幕及静帧序列分析；未独立核听音效、人声或声画同步。",
+        "scope": "0-57.17s"
+      }
+    }
+  ],
+  "source_review": "<ARCHIVE_ROOT>/2026-10-30/6条新视频独立判断/reviews/7641480362389127616.json",
+  "source_review_sha256": "205b952eb6e5ef3b3ff09655d25e87008f79e698b6fcbfd288a1bc3672fe1a14",
+  "first_judgment_source": "<ARCHIVE_ROOT>/2026-10-30/MCN达人内容体系/_process/feedback-20261031-six/backups/Documents/Codex/2026-10-30/6条新视频独立判断/reviews/7641480362389127616.json",
+  "evidence_status": {
+    "current_pass": "user_feedback_calibration",
+    "new_playback": false,
+    "new_audio_listen": false,
+    "new_model_call": false,
+    "source_boundary": "用户明确反馈与既有拆解；C02补充商品截图。其余没有问题不等于确认此前待核听项。",
+    "attached_image": null,
+    "performance": "not_verified"
+  },
+  "local_structure_candidates": [],
+  "unresolved": [
+    "检查2页联系表与0、24、27、42秒4张清晰原帧；联系表覆盖0—57秒，但不是原速完整动态观看。",
+    "画面可见强高亮和平滑观感，未核实拍摄灯光或滤镜设置，未据此断言技术原因。",
+    "显白、适合所有肤色年龄、抚平唇纹、不粘及护唇效果是视频中的表达；未进行实际产品测试或成交验证。",
+    "即时感叹的合理性和整条表现依据用户本轮确认；本轮未新增独立核听，具体语气、音效和精确卡点仍不升级为已确认。"
+  ]
+}

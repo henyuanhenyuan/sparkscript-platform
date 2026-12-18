@@ -1,0 +1,81 @@
+{
+  "case_id": "A08",
+  "batch": "first10",
+  "source_label": "不认可",
+  "product_title": "毛戈平黑霜",
+  "creator": "@小乔",
+  "source_reason_summary": "源文档不认可通用脚本、缺少个人体验；场景、角度、妆造服饰、面部结果及产品呈现均未服务产品调性，场景单一；口播生硬、与产品几乎无互动，整体不适合作为主要对标。",
+  "keep_items": [],
+  "redo_or_reject_items": [
+    {
+      "item": "脚本通用、个人体验不足",
+      "source_lines": [
+        633,
+        635
+      ],
+      "why": "不能因为具备常见卖点和价格信息就整条照搬。",
+      "kind": "script"
+    },
+    {
+      "item": "整体视觉与商品调性不匹配",
+      "source_lines": [
+        637,
+        637
+      ],
+      "why": "源文档同时指出场景、角度、妆造、服饰、面部效果和产品展示问题，不是单一镜头缺陷。",
+      "kind": "visual_creator_fit"
+    },
+    {
+      "item": "口播生硬、缺少产品互动",
+      "source_lines": [
+        639,
+        639
+      ],
+      "why": "达人表现与实物演示不能支持真实分享感。",
+      "kind": "creator"
+    }
+  ],
+  "rule_candidates": [
+    {
+      "id": "whole_reference_failure",
+      "rule": "脚本、商品画面和达人表现同时存在核心问题时，可不认可整条作为主要对标；不因形式上有价格/用法模块就判结构完整可借鉴。",
+      "scope": "源文档所述多维核心表达失败的案例，不是按固定扣分项数量判档。",
+      "source_lines": [
+        633,
+        639
+      ]
+    }
+  ],
+  "unresolved": [
+    "源文档本例未附具体截图，结论来自文字评价；本轮未新看视频。",
+    "同商品价格、规格和用法不能与A05/A06/A10互相替代。"
+  ],
+  "source_url": "https://v.douyin.com/UwZgYRUE000/",
+  "source_lines": {
+    "start": 607,
+    "end": 640
+  },
+  "source_document": "<ARCHIVE_DOWNLOADS>/达人带货视频拆解首批.md",
+  "source_sha256": "d63711396bc4c61254a18e1686632e511e1d62204a3e0f1b55981241084c5edc",
+  "source_image_reference_count": 0,
+  "evidence_status": {
+    "mode": "document_based",
+    "new_video_review": false,
+    "new_audio_review": false,
+    "new_image_review": false,
+    "source_evaluation_preserved": true,
+    "video_id_resolved": false
+  },
+  "title": "毛戈平黑霜",
+  "user_label": "不认可",
+  "original_assistant_label": null,
+  "calibrated_assistant_label": null,
+  "calibration_status": "user_source_document",
+  "withdrawn_reasons": [],
+  "obsolete_reason_candidates": [],
+  "specific_feedback": false,
+  "rule_ids": [
+    "R01",
+    "R04"
+  ]
+}

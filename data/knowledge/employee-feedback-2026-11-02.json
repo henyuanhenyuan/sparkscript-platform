@@ -1,0 +1,396 @@
+{
+  "group_name": "内容评审组",
+  "captured_at": "2026-11-02T12:34:47.780296+08:00",
+  "feedback_cutoff": "2026-11-02 11:52 +08:00",
+  "source_method": "native_feishu_ui_read_only",
+  "feedback_case_count": 18,
+  "comparison_counts": {
+    "changed": 13,
+    "reason_changed": 1,
+    "agreed": 4
+  },
+  "entries": [
+    {
+      "case_id": "D02",
+      "product_name": "三资堂唇部精华蜜 03气血红茶",
+      "original_judgment": "认可",
+      "employee": "评审员A",
+      "employee_judgment": "不认可",
+      "comparison": "changed",
+      "feedback_summary": "全景离镜头太远，重点在整张脸而不是嘴唇；刷头卖点没有清晰细节；亮度不等于画面氛围和唇色清晰。",
+      "source_kind": "employee_group_feedback",
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R11"
+      ],
+      "original_review": "<ARCHIVE_ROOT>/2026-10-31/MCN三品类50条拆解/reviews/D02.json",
+      "revised_assistant_judgment": null,
+      "feedback_application": "reason_and_form_calibration; employee_label_retained_as_attributed_feedback; not_independent_rewatch"
+    },
+    {
+      "case_id": "D03",
+      "product_name": "三资堂唇部精华 03红茶色 使用分享",
+      "original_judgment": "认可",
+      "employee": "评审员A",
+      "employee_judgment": "部分认可",
+      "comparison": "changed",
+      "feedback_summary": "认可原分析优点；唇部占比不足，长时间持品动作生硬，广告感强；光线偏灰绿，唇色展示不足。",
+      "source_kind": "employee_group_feedback",
+      "rule_ids": [
+        "R01",
+        "R02",
+        "R04",
+        "R11"
+      ],
+      "original_review": "<ARCHIVE_ROOT>/2026-10-31/MCN三品类50条拆解/reviews/D03.json",
+      "revised_assistant_judgment": null,
+      "feedback_application": "reason_and_form_calibration; employee_label_retained_as_attributed_feedback; not_independent_rewatch"
+    },
+    {
+      "case_id": "D04",
+      "product_name": "三资堂唇部精华 03号色 成妆分享",
+      "original_judgment": "认可",
+      "employee": "评审员A",
+      "employee_judgment": "认可",
+      "comparison": "agreed",
+      "feedback_summary": "员工原话：没问题。按确认原结论记录。",
+      "source_kind": "employee_group_feedback",
+      "rule_ids": [
+        "R10"
+      ],
+      "original_review": "<ARCHIVE_ROOT>/2026-10-31/MCN三品类50条拆解/reviews/D04.json",
+      "revised_assistant_judgment": null,
+      "feedback_application": "reason_and_form_calibration; employee_label_retained_as_attributed_feedback; not_independent_rewatch"
+    },
+    {
+      "case_id": "D05",
+      "product_name": "水光玻璃唇 分步唇妆教程",
+      "original_judgment": "认可",
+      "employee": "评审员A",
+      "employee_judgment": "不认可",
+      "comparison": "changed",
+      "feedback_summary": "教程不适合作为本轮带货对标；员工认为缺少清晰钩子、塑品和转化设计。",
+      "source_kind": "employee_group_feedback",
+      "rule_ids": [
+        "R12",
+        "R13",
+        "R14"
+      ],
+      "original_review": "<ARCHIVE_ROOT>/2026-10-31/MCN三品类50条拆解/reviews/D05.json",
+      "revised_assistant_judgment": null,
+      "feedback_application": "reason_and_form_calibration; employee_label_retained_as_attributed_feedback; not_independent_rewatch"
+    },
+    {
+      "case_id": "D06",
+      "product_name": "四支口红 手臂试色合集",
+      "original_judgment": "部分认可",
+      "employee": "评审员A",
+      "employee_judgment": "不认可",
+      "comparison": "changed",
+      "feedback_summary": "纯试色，账号偏测评打卡，不适合作为本轮对标；转化效果未经验证。对点赞来源的解释属于员工推测。",
+      "source_kind": "employee_group_feedback",
+      "rule_ids": [
+        "R12",
+        "R13",
+        "R14"
+      ],
+      "original_review": "<ARCHIVE_ROOT>/2026-10-31/MCN三品类50条拆解/reviews/D06.json",
+      "revised_assistant_judgment": null,
+      "feedback_application": "reason_and_form_calibration; employee_label_retained_as_attributed_feedback; not_independent_rewatch"
+    },
+    {
+      "case_id": "D07",
+      "product_name": "Uptou唇釉 网红妆效实测",
+      "original_judgment": "部分认可",
+      "employee": "评审员A",
+      "employee_judgment": "部分认可",
+      "comparison": "agreed",
+      "feedback_summary": "员工原话：没问题。原结论为部分认可。",
+      "source_kind": "employee_group_feedback",
+      "rule_ids": [
+        "R10"
+      ],
+      "original_review": "<ARCHIVE_ROOT>/2026-10-31/MCN三品类50条拆解/reviews/D07.json",
+      "revised_assistant_judgment": null,
+      "feedback_application": "reason_and_form_calibration; employee_label_retained_as_attributed_feedback; not_independent_rewatch"
+    },
+    {
+      "case_id": "D08",
+      "product_name": "ELL唇部精华油 商品空镜",
+      "original_judgment": "部分认可",
+      "employee": "评审员A",
+      "employee_judgment": "认可",
+      "comparison": "changed",
+      "feedback_summary": "标准桌拍形式，画面美观、文案逻辑合理即可借鉴；实际使用画面是否增加不是必要条件。",
+      "source_kind": "employee_group_feedback",
+      "rule_ids": [
+        "R01",
+        "R13"
+      ],
+      "original_review": "<ARCHIVE_ROOT>/2026-10-31/MCN三品类50条拆解/reviews/D08.json",
+      "revised_assistant_judgment": null,
+      "feedback_application": "reason_and_form_calibration; employee_label_retained_as_attributed_feedback; not_independent_rewatch"
+    },
+    {
+      "case_id": "D18",
+      "product_name": "绽妍蓝绷带面膜 × 米蓓尔蓝绷带面膜",
+      "original_judgment": "部分认可",
+      "employee": "评审员B",
+      "employee_judgment": "部分认可",
+      "comparison": "reason_changed",
+      "feedback_summary": "认可商品搭配卡通形象的日常感形式，也认可同功效对比。问题是专业成分解释较多；员工指出原视频未挂车且账号有粉丝基础，对普通KOC迁移有限。",
+      "source_kind": "employee_group_feedback",
+      "rule_ids": [
+        "R06",
+        "R12",
+        "R14"
+      ],
+      "original_review": "<ARCHIVE_ROOT>/2026-10-31/MCN三品类50条拆解/reviews/D18.json",
+      "revised_assistant_judgment": null,
+      "feedback_application": "reason_and_form_calibration; employee_label_retained_as_attributed_feedback; not_independent_rewatch"
+    },
+    {
+      "case_id": "D19",
+      "product_name": "理央涂抹面膜（含前后清洁/保湿步骤）",
+      "original_judgment": "部分认可",
+      "employee": "评审员B",
+      "employee_judgment": "不认可",
+      "comparison": "changed",
+      "feedback_summary": "不适合作为对标。员工指出未挂车、账号偏测评打卡；缺少钩子、塑品和转化设计，皮肤效果说服力不足。点赞来源解释仅为员工假设。",
+      "source_kind": "employee_group_feedback",
+      "rule_ids": [
+        "R12",
+        "R14"
+      ],
+      "original_review": "<ARCHIVE_ROOT>/2026-10-31/MCN三品类50条拆解/reviews/D19.json",
+      "revised_assistant_judgment": null,
+      "feedback_application": "reason_and_form_calibration; employee_label_retained_as_attributed_feedback; not_independent_rewatch"
+    },
+    {
+      "case_id": "D22",
+      "product_name": "米蓓尔蓝绷带 3.0 涂抹面膜",
+      "original_judgment": "认可",
+      "employee": "评审员B",
+      "employee_judgment": "认可",
+      "comparison": "agreed",
+      "feedback_summary": "员工原话：没问题。按确认原结论记录。",
+      "source_kind": "employee_group_feedback",
+      "rule_ids": [
+        "R10"
+      ],
+      "original_review": "<ARCHIVE_ROOT>/2026-10-31/MCN三品类50条拆解/reviews/D22.json",
+      "revised_assistant_judgment": null,
+      "feedback_application": "reason_and_form_calibration; employee_label_retained_as_attributed_feedback; not_independent_rewatch"
+    },
+    {
+      "case_id": "D24",
+      "product_name": "花西子小冰罐面膜",
+      "original_judgment": "认可",
+      "employee": "评审员B",
+      "employee_judgment": "部分认可",
+      "comparison": "changed",
+      "feedback_summary": "桌拍空镜有借鉴价值，不应因没有上脸扣分；文案生硬、只输出卖点，缺少个人感受，整条不足以作为优秀对标。",
+      "source_kind": "employee_group_feedback",
+      "rule_ids": [
+        "R04",
+        "R13",
+        "R14"
+      ],
+      "original_review": "<ARCHIVE_ROOT>/2026-10-31/MCN三品类50条拆解/reviews/D24.json",
+      "revised_assistant_judgment": null,
+      "feedback_application": "reason_and_form_calibration; employee_label_retained_as_attributed_feedback; not_independent_rewatch"
+    },
+    {
+      "case_id": "D26",
+      "product_name": "花西子小冰罐面膜",
+      "original_judgment": "认可",
+      "employee": "评审员B",
+      "employee_judgment": "部分认可",
+      "comparison": "changed",
+      "feedback_summary": "结构和内容画面匹配没有明显缺陷，但仅及格：产品空镜缺少爽感，皮肤展示缺少特写、效果不明显，画面特效辅助有限。",
+      "source_kind": "employee_group_feedback",
+      "rule_ids": [
+        "R02",
+        "R10",
+        "R11"
+      ],
+      "original_review": "<ARCHIVE_ROOT>/2026-10-31/MCN三品类50条拆解/reviews/D26.json",
+      "revised_assistant_judgment": null,
+      "feedback_application": "reason_and_form_calibration; employee_label_retained_as_attributed_feedback; not_independent_rewatch"
+    },
+    {
+      "case_id": "D27",
+      "product_name": "花西子小冰罐面膜",
+      "original_judgment": "认可",
+      "employee": "评审员B",
+      "employee_judgment": "部分认可",
+      "comparison": "changed",
+      "feedback_summary": "员工引用D24判断，指出这一组空镜拍得更好。已查看引用配图，确认指向D24。",
+      "source_kind": "employee_group_feedback",
+      "rule_ids": [
+        "R04",
+        "R13"
+      ],
+      "original_review": "<ARCHIVE_ROOT>/2026-10-31/MCN三品类50条拆解/reviews/D27.json",
+      "revised_assistant_judgment": null,
+      "feedback_application": "reason_and_form_calibration; employee_label_retained_as_attributed_feedback; not_independent_rewatch"
+    },
+    {
+      "case_id": "D29",
+      "product_name": "红茶类涂抹面膜（棕罐；品牌待核）",
+      "original_judgment": "部分认可",
+      "employee": "评审员B",
+      "employee_judgment": "不认可",
+      "comparison": "changed",
+      "feedback_summary": "员工认为语言与目标受众适配不足。原话使用“新疆话”；本次未独立核实具体语言，不扩展为地域或语言的通用排除标准。",
+      "source_kind": "employee_group_feedback",
+      "rule_ids": [
+        "R14"
+      ],
+      "original_review": "<ARCHIVE_ROOT>/2026-10-31/MCN三品类50条拆解/reviews/D29.json",
+      "revised_assistant_judgment": null,
+      "feedback_application": "reason_and_form_calibration; employee_label_retained_as_attributed_feedback; not_independent_rewatch"
+    },
+    {
+      "case_id": "D31",
+      "product_name": "花西子小冰罐面膜",
+      "original_judgment": "认可",
+      "employee": "评审员B",
+      "employee_judgment": "部分认可",
+      "comparison": "changed",
+      "feedback_summary": "员工引用D24判断。已查看引用配图，确认指向D24。",
+      "source_kind": "employee_group_feedback",
+      "rule_ids": [
+        "R04",
+        "R13"
+      ],
+      "original_review": "<ARCHIVE_ROOT>/2026-10-31/MCN三品类50条拆解/reviews/D31.json",
+      "revised_assistant_judgment": null,
+      "feedback_application": "reason_and_form_calibration; employee_label_retained_as_attributed_feedback; not_independent_rewatch"
+    },
+    {
+      "case_id": "D32",
+      "product_name": "花西子小冰罐面膜",
+      "original_judgment": "部分认可",
+      "employee": "评审员B",
+      "employee_judgment": "部分认可",
+      "comparison": "agreed",
+      "feedback_summary": "员工原话：没问题。原结论为部分认可。",
+      "source_kind": "employee_group_feedback",
+      "rule_ids": [
+        "R10"
+      ],
+      "original_review": "<ARCHIVE_ROOT>/2026-10-31/MCN三品类50条拆解/reviews/D32.json",
+      "revised_assistant_judgment": null,
+      "feedback_application": "reason_and_form_calibration; employee_label_retained_as_attributed_feedback; not_independent_rewatch"
+    },
+    {
+      "case_id": "D33",
+      "product_name": "N3+100 泡芙面膜（罐装涂抹面膜）",
+      "original_judgment": "不认可",
+      "employee": "评审员B",
+      "employee_judgment": "认可",
+      "comparison": "changed",
+      "feedback_summary": "员工指出这是Live图带货：一张或多张动图配产品文字，应识别独立形式，不能按口播视频的动作与镜头要求直接否定。",
+      "source_kind": "employee_group_feedback",
+      "rule_ids": [
+        "R01",
+        "R13"
+      ],
+      "original_review": "<ARCHIVE_ROOT>/2026-10-31/MCN三品类50条拆解/reviews/D33.json",
+      "revised_assistant_judgment": null,
+      "feedback_application": "reason_and_form_calibration; employee_label_retained_as_attributed_feedback; not_independent_rewatch"
+    },
+    {
+      "case_id": "D34",
+      "product_name": "五款涂抹面膜盘点：可复美、绽妍、菲洛嘉、毛戈平、伊菲丹",
+      "original_judgment": "认可",
+      "employee": "评审员B",
+      "employee_judgment": "部分认可",
+      "comparison": "changed",
+      "feedback_summary": "使用感受和场景表达真实，可借鉴部分文案；员工指出未挂车、账号有测评分享基础，对普通KOC迁移有限。",
+      "source_kind": "employee_group_feedback",
+      "rule_ids": [
+        "R04",
+        "R12",
+        "R14"
+      ],
+      "original_review": "<ARCHIVE_ROOT>/2026-10-31/MCN三品类50条拆解/reviews/D34.json",
+      "revised_assistant_judgment": null,
+      "feedback_application": "reason_and_form_calibration; employee_label_retained_as_attributed_feedback; not_independent_rewatch"
+    }
+  ],
+  "notes": [
+    "来源为飞书原生客户端的员工文字和相关配图；不是API读取。",
+    "本次读取到18条明确反馈，其余32条不推定同意。",
+    "反馈摘要为归纳；标明原话的片段才按原话保留。",
+    "员工意见与原AI判断分别保存，未改写原reviews、正式文档或Skill。",
+    "挂车状态、点赞来源、内容趋势等员工描述本次未独立核验；未重新听音或完整复看原片。",
+    "D27和D31引用配图已确认指向D24。",
+    "员工反馈用于后续校准，不代表每条意见已成为最终通用规则。"
+  ],
+  "candidate_calibration_principles": [
+    [
+      "对标资格",
+      "挂车证据、业务目标与账号属性需要单独核验，不能用电商字段或高赞代替。"
+    ],
+    [
+      "内容形式",
+      "先识别口播、桌拍、Live图、教程、测评，再用对应标准判断；没有露脸或镜头少不自动不合格。"
+    ],
+    [
+      "画面质量",
+      "素材齐全不等于拍得好；检查视觉焦点、效果可见性、光线肤质、构图和质地表现。"
+    ],
+    [
+      "借鉴范围",
+      "空镜好可以只借空镜，文案真实可以只借表达，不能因此把整条判成优秀对标。"
+    ],
+    [
+      "迁移条件",
+      "账号基础、语言受众、解释量与个人表达都影响普通KOC能否复用；互动量不能证明成交。"
+    ]
+  ],
+  "unmentioned_case_ids": [
+    "D01",
+    "D09",
+    "D10",
+    "D11",
+    "D12",
+    "D13",
+    "D14",
+    "D15",
+    "D16",
+    "D17",
+    "D20",
+    "D21",
+    "D23",
+    "D25",
+    "D28",
+    "D30",
+    "D35",
+    "D36",
+    "D37",
+    "D38",
+    "D39",
+    "D40",
+    "D41",
+    "D42",
+    "D43",
+    "D44",
+    "D45",
+    "D46",
+    "D47",
+    "D48",
+    "D49",
+    "D50"
+  ],
+  "independent_video_rewatch_this_pass": false,
+  "independent_audio_review_this_pass": false,
+  "shopping_attachment_independently_verified_this_pass": false,
+  "source_file": "<ARCHIVE_ROOT>/2026-10-31/MCN三品类50条拆解/feedback/2026-11-02_内容评审组_员工反馈对照.json",
+  "source_sha256": "4fc8766b69049d2a6486eae7aa9bc2e17bb2f98cb1714ac20cace167b5d03342",
+  "integration_version": "v1.2",
+  "integration_status": "feedback_rules_integrated_without_new_full_video_review"
+}

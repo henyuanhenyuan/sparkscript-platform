@@ -1,0 +1,89 @@
+{
+  "case_id": "B03",
+  "source_sequence": 3,
+  "title": "羽素黑头贴｜先打湿再贴",
+  "source_url": "https://v.douyin.com/x7E-4hgnga0/",
+  "video_id": "7625951470593026523",
+  "user_label": "认可",
+  "original_assistant_label": "部分认可",
+  "calibrated_assistant_label": "认可",
+  "calibration_status": "explicit_feedback_label_changed",
+  "keep_items": [
+    {
+      "text": "教程及效果前置→误区→竞品痛点→产品优势→美容院价值对标→低门槛及性价比→人群痛点与预期效果收口。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "calibrated_for_this_case"
+    },
+    {
+      "text": "不同场景与角度的具体使用动作，增强生活化使用感。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "calibrated_for_this_case"
+    },
+    {
+      "text": "清理物遮挡按用户提供的同类卡审经验保留，并交接为复拍提示。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "calibrated_for_this_case"
+    }
+  ],
+  "redo_or_reject_items": [],
+  "withdrawn_reasons": [
+    {
+      "text": "清理物遮挡，所以完整说服链必须重做并降级。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "withdrawn_for_this_case"
+    },
+    {
+      "text": "强制同角度同光线才算可信分享。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "withdrawn_for_this_case"
+    }
+  ],
+  "remaining_disagreement": "无整体标签差异；理由确认范围和证据缺口仍保留。",
+  "evidence_status": {
+    "current_pass": "existing_material_consolidation_only",
+    "new_playback": false,
+    "new_audio_listen": false,
+    "new_model_call": false,
+    "source_visual_basis": "sampled_frames_ASR_OCR",
+    "independent_audio_evidence": "not_available",
+    "feedback_audio": "user_listening_feedback",
+    "source_boundary": "遮挡下的清理物细节依然无法独立观察；创意认可不等于功效已验证。未重新听审原音，本轮快节奏评价来源于用户反馈，不能表述为助手新增听审结论。",
+    "attached_image_count": 0,
+    "performance": "not_verified",
+    "product_facts": "source_claims_not_verified"
+  },
+  "unresolved": [
+    "未听音频，不评价语气、疼痛声或音乐；皱眉和张口仅是可见表情，不能视为真实疼痛程度。",
+    "已核对字幕与ASR时间；“鼻贴、撕拉贴、一用一个不吱声、原相机”等依据画面修正。",
+    "白色遮挡下内容无法辨认，不能恢复清理物形态或数量；未提供投放数据及实际使用条件。",
+    "遮挡下细节仍不可见；创意认可不是功效或审核保证，快节奏评价来自用户。"
+  ],
+  "rule_ids": [
+    "R05",
+    "R07",
+    "R09"
+  ],
+  "obsolete_reason_candidates": [],
+  "source_review": "<ARCHIVE_ROOT>/2026-10-30/20条视频标准校准/reviews/7625951470593026523.json",
+  "source_review_sha256": "75c8332c67a6559356f04fab76f8d65081feeb33e50489161c6a20780fb8a2b9",
+  "source_calibration": "<ARCHIVE_ROOT>/2026-10-30/MCN达人内容体系/skills/mcn-creator-video-analysis/references/cases/03.json",
+  "source_calibration_sha256": "ce0f12167eddfbf34bf482cf9caee74525963ed9a11e6514359dbae26c905168",
+  "suggested_rule_meanings": [
+    "必要遮蔽与失焦区分",
+    "生活化使用素材",
+    "按内容理解说服顺序"
+  ],
+  "original_review_record_status": "historical_source_only_not_current_confirmed_reason",
+  "original_summary": "内容机制推断，未经投放数据验证。认可开头直接给操作和后段扩展下巴用途的方式，鼻贴形状、贴法和揭取动作都容易看懂；但这条最核心的“清得干净”展示被白色遮挡覆盖，旧状态也模糊，观众主要靠表情和话术想象结果。它可以作为使用教学片段参考，完整说服链需要重做结果展示，不能只继承遮挡悬念和成分替代解释。",
+  "original_unreviewed_reasons": [
+    "“干透”补上关键操作条件，揭取动作承接合理。但近拍理应回答清出什么，却被遮挡，再用平台不让放作解释，注意力有了，实际结果仍不可见。这是整片主要需要重做处。",
+    "对旧经验的演绎抓住怕撕痛的顾虑，承接了揭取动作；但随后只给成分图，缺少新鼻贴具体如何不同的体验说明。黑头、白头、一粒粒的罗列也仍靠遮挡画面承接，局部可借顾虑，解答要重写。",
+    "回到面部能够收束使用后的观感，但不是与旧状态同清晰度、同光线的对照。“原相机”是字幕主张而非画面可以自行验证的信息；更合适的是保留纹理、同条件结果近拍。"
+  ],
+  "original_unreviewed_reasons_status": "历史候选，须先排除 withdrawn_reasons 和 obsolete_reason_candidates，不等于现行结论或用户确认。",
+  "user_feedback_verbatim": "羽素黑头贴：\n一、认可原因\n1.整条视频的结构完整：快节奏教程配合效果前置—指出常见误区—竞品痛点对比—产品优势—对标美容院护理抬高价值—降低使用门槛，突出性价比—再次点出人群痛点，给出预期效果完成收割\n2.场景画面丰富：不同场景、角度下使用产品的画面更能突出达人真实使用过的感觉，反而你提出的同角度同光线的对比更容易有摆拍痕迹，降低信任度\n[图片]\n二、不认可原因反驳\n你不认可的原因是：\n这条最核心的“清得干净”展示被白色遮挡覆盖，旧状态也模糊，观众主要靠表情和话术想象结果\n因为本产品经常会出现涉及到画面引人不适的卡审提示，这是规避平台内容审核风险的措施，并不能作为不认可的原因，反而在涉及到同类卡画面不适的产品时，需要提醒达人注意规避",
+  "original_script_status": "existing_ASR_OCR_with_gaps_preserved_at_source",
+  "batch": "second20",
+  "specific_feedback": true,
+  "feedback_file": "references/cases/03.json"
+}

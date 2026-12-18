@@ -1,0 +1,111 @@
+{
+  "case_id": "A03",
+  "batch": "first10",
+  "source_label": "认可",
+  "product_title": "BUFSOU厚脸皮霜",
+  "creator": "是菠萝",
+  "source_reason_summary": "源文档认可情侣误会开头、院线联想、口语化上脸方法、熬夜与底妆场景，以及价格参照与库存提示。重点是降低广告感、用可理解体验塑品。原文将其称通用模板的迁移范围过宽，应收窄为选取适配机制。",
+  "keep_items": [
+    {
+      "item": "男朋友误会涂粉底睡觉的关系情境",
+      "source_lines": [
+        253,
+        267
+      ],
+      "source_time_range": null,
+      "why": "把产品相关外观反差放进个人情境，形成好奇并降低硬广感。"
+    },
+    {
+      "item": "日常话术说明哪里使用",
+      "source_lines": [
+        281,
+        303
+      ],
+      "source_time_range": null,
+      "why": "以部位、使用方法和主观感受替代堆专业术语。"
+    },
+    {
+      "item": "通过底妆服帖与鼻翼嘴角的表现说明价值",
+      "source_lines": [
+        305,
+        313
+      ],
+      "source_time_range": null,
+      "why": "把抽象护肤收益落到消费者熟悉的后续妆容场景。"
+    },
+    {
+      "item": "代购价格参照与库存提示",
+      "source_lines": [
+        315,
+        323
+      ],
+      "source_time_range": null,
+      "why": "源文档认为其以缺点口吻表达稀缺，延续分享语气并推动行动。"
+    }
+  ],
+  "redo_or_reject_items": [
+    {
+      "item": "‘可适用于大部分产品’的通用模板迁移结论需要收窄",
+      "source_lines": [
+        325,
+        327
+      ],
+      "why": "此为源文档建议范围，不是本轮已验证结论。关系情境、院线联想和肤感展示需要目标商品、达人和场景适配，不应作为所有MCN脚本的固定结构。",
+      "kind": "generalization_limit_not_source_video_rejection"
+    }
+  ],
+  "rule_candidates": [
+    {
+      "id": "personal_context_lowers_ad_feel",
+      "rule": "与商品结果相关的关系情境、具体部位和后续使用场景，可帮助表达更像个人分享。",
+      "scope": "达人风格和商品确实适合相应情境；不可虚构经历或照搬关系故事。",
+      "source_lines": [
+        259,
+        313
+      ]
+    },
+    {
+      "id": "scarcity_as_expression",
+      "rule": "库存与价格提示可同时承担稀缺、价值及行动作用，应看其与内容的衔接，不默认删为硬广。",
+      "scope": "目标商品有相应真实机制；源片说法不直接继承。",
+      "source_lines": [
+        317,
+        323
+      ]
+    }
+  ],
+  "unresolved": [
+    "植物配方、敏肌友好、院线使用、水光类比及库存均为原文表达，未独立核实。",
+    "原片时间码未在该案例正文提供，不补造。",
+    "源文档‘适用大部分产品’与当前按具体商品/达人适配迁移的边界需保留差别。"
+  ],
+  "source_url": "https://v.douyin.com/abhk2EX8CsA/",
+  "source_lines": {
+    "start": 245,
+    "end": 328
+  },
+  "source_document": "<ARCHIVE_DOWNLOADS>/达人带货视频拆解首批.md",
+  "source_sha256": "d63711396bc4c61254a18e1686632e511e1d62204a3e0f1b55981241084c5edc",
+  "source_image_reference_count": 10,
+  "evidence_status": {
+    "mode": "document_based",
+    "new_video_review": false,
+    "new_audio_review": false,
+    "new_image_review": false,
+    "source_evaluation_preserved": true,
+    "video_id_resolved": false
+  },
+  "title": "BUFSOU厚脸皮霜",
+  "user_label": "认可",
+  "original_assistant_label": null,
+  "calibrated_assistant_label": null,
+  "calibration_status": "user_source_document",
+  "withdrawn_reasons": [],
+  "obsolete_reason_candidates": [],
+  "specific_feedback": false,
+  "rule_ids": [
+    "R04",
+    "R07",
+    "R08"
+  ]
+}

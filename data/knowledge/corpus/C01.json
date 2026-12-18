@@ -1,0 +1,51 @@
+{
+  "case_id": "C01",
+  "batch": "third6",
+  "title": "老式大容量眼线膏",
+  "creator": "小狠很狠",
+  "source_url": "https://v.douyin.com/J__8yK0qA7I/",
+  "user_label": "认可",
+  "original_assistant_label": "认可",
+  "calibrated_assistant_label": "认可",
+  "calibration_status": "general_confirmation_this_batch",
+  "rule_ids": [
+    "R03",
+    "R04",
+    "R06"
+  ],
+  "case_file": "references/corpus/C01.json",
+  "video_id": "7697110547737282289",
+  "specific_feedback": false,
+  "feedback_file": "references/cases/C01.json",
+  "user_feedback": "其余的没有问题",
+  "original_summary": "认可整条的借鉴价值。开头3秒用数字与四个落笔位置迅速展示眼线效果，之后大容量、膏体、刷头和具体画法都有对应近景，完整妆容又给出了清楚的成妆参照。前段讲好画，中后段把好画拆成能看懂的步骤，再用眉毛等用途与价格容量收口，产品演示是主线。声音与原速节奏尚未核听，不把数字开头直接称为音乐卡点。",
+  "calibrated_summary": "认可整条的借鉴价值。开头3秒用数字与四个落笔位置迅速展示眼线效果，之后大容量、膏体、刷头和具体画法都有对应近景，完整妆容又给出了清楚的成妆参照。前段讲好画，中后段把好画拆成能看懂的步骤，再用眉毛等用途与价格容量收口，产品演示是主线。声音与原速节奏尚未核听，不把数字开头直接称为音乐卡点。",
+  "keep_items": [
+    "黄金3秒直接落笔：一下、两下、三下、四下与眼尾、填色、眼头、下眼区域的画面对应；观众先看见能画出什么，再听产品介绍。",
+    "完整妆面、眼部近景和手部演示适配眼线膏。眼线边缘、刷头形状和上色动作清楚，产品与结果都在视觉中心。",
+    "容量、配刷、顺滑上色、内外眼线画法和一膏多用持续得到实物或动作承接，不是只拿罐子念卖点。",
+    "结尾把具体色号、配刷、价格和用量放在已展示过的使用价值之后，购买信息与前文的大容量主张相连。"
+  ],
+  "redo_or_reject_items": [],
+  "withdrawn_reasons": [],
+  "source_review": "<ARCHIVE_ROOT>/2026-10-30/6条新视频独立判断/reviews/7697110547737282289.json",
+  "source_review_sha256": "db37973afd1d79e42c7b1c9abdf35d456e0173f93262c6452ccce32156934e06",
+  "first_judgment_source": "<ARCHIVE_ROOT>/2026-10-30/MCN达人内容体系/_process/feedback-20261031-six/backups/Documents/Codex/2026-10-30/6条新视频独立判断/reviews/7697110547737282289.json",
+  "evidence_status": {
+    "current_pass": "user_feedback_calibration",
+    "new_playback": false,
+    "new_audio_listen": false,
+    "new_model_call": false,
+    "source_boundary": "用户明确反馈与既有拆解；C02补充商品截图。其余没有问题不等于确认此前待核听项。",
+    "attached_image": null,
+    "performance": "not_verified"
+  },
+  "local_structure_candidates": [],
+  "unresolved": [
+    "本轮实际核看5张联系表，覆盖0—72秒的采样画面，并核看关键原帧；未按原速播放完整动态视频，不能由抽帧确认手部是否全程一笔完成。",
+    "未核听原音。数字与画面对应已见，音乐、音效、语气和精确卡点均未独立确认。",
+    "full_script以ASR和字幕校对；品牌、3克、刀锋刷、02号色等按可见字幕/包装更正，不视为逐字听审稿。",
+    "画面中的报告、成膜、防水、20倍容量与价格均未作商品事实核验；当前结论评价内容表达与借鉴方式。",
+    "完整妆效同时包含眼影、睫毛等造型，不能把成妆全部变化归因为眼线膏单一效果。"
+  ]
+}

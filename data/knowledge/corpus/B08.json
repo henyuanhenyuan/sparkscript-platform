@@ -1,0 +1,68 @@
+{
+  "case_id": "B08",
+  "source_sequence": 8,
+  "title": "橘朵好气色面综盘",
+  "source_url": "https://v.douyin.com/GN9tMwfcWII/",
+  "video_id": "7685218392891250356",
+  "user_label": "认可",
+  "original_assistant_label": "认可",
+  "calibrated_assistant_label": "认可",
+  "calibration_status": "explicit_feedback_label_maintained",
+  "keep_items": [
+    {
+      "text": "产品大色块增强视觉吸引，拍开与成妆展示暗示上妆手法简单。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "calibrated_for_this_case"
+    }
+  ],
+  "redo_or_reject_items": [],
+  "withdrawn_reasons": [
+    {
+      "text": "未晕开色块形成能否拍匀的待解决问题。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "withdrawn_for_this_case"
+    }
+  ],
+  "remaining_disagreement": "无整体标签差异；理由确认范围和证据缺口仍保留。",
+  "evidence_status": {
+    "current_pass": "existing_material_consolidation_only",
+    "new_playback": false,
+    "new_audio_listen": false,
+    "new_model_call": false,
+    "source_visual_basis": "sampled_frames_ASR_OCR",
+    "independent_audio_evidence": "not_available",
+    "feedback_audio": null,
+    "source_boundary": "依据用户反馈及附图校准；0—9.77秒沿用原报告，附图显示约9.8秒。本轮未重新核听或播放原片，未调用本地模型。",
+    "attached_image_count": 1,
+    "performance": "not_verified",
+    "product_facts": "source_claims_not_verified"
+  },
+  "unresolved": [
+    "未听原音，不判断夸张语气、语速、音乐与卡点；信息推进依据字幕、取膏动作和成妆镜头。",
+    "ASR漏掉约54.5—60.8秒，已用逐帧字幕及大图补回正面收窄、膏状延展和融肤度三句；不存在据猜测补写。",
+    "9.77—12.76秒瑕疵列举及约16秒短词无完整可读字幕，已在完整稿保留不确定标记。",
+    "未提供投放数据；实际肤质、底妆搭配、滤镜和持妆时长未独立验证。",
+    "仅开头机制修正；沿用原报告0—9.77秒定位，其他提醒未重判。"
+  ],
+  "rule_ids": [
+    "R07"
+  ],
+  "obsolete_reason_candidates": [],
+  "source_review": "<ARCHIVE_ROOT>/2026-10-30/20条视频标准校准/reviews/7685218392891250356.json",
+  "source_review_sha256": "11ccb95e73c6668cdc268727653667db058b78f1b58fd0e23d671b9efc63ebc4",
+  "source_calibration": "<ARCHIVE_ROOT>/2026-10-30/MCN达人内容体系/skills/mcn-creator-video-analysis/references/cases/08.json",
+  "source_calibration_sha256": "57ec8d8aebd5ab96bf009b3a7178b2e68672f325d3012335d7e5783eeb46fc29",
+  "suggested_rule_meanings": [
+    "不强套问题解决",
+    "产品相关视觉吸引"
+  ],
+  "original_review_record_status": "historical_source_only_not_current_confirmed_reason",
+  "original_summary": "内容机制推断，未经投放数据验证。认可按真实化妆顺序逐格兑现综合盘价值的主体。开头用大面积色块制造“能否拍匀”的悬念，迅速给成妆；随后回到有可见泛红与局部色差的面部，分别示范遮瑕、底妆叠加、提亮、腮红和修容，使一盘多用从口号变成过程。用词有夸张、对照有妆造差异，但不妨碍这条作为操作演示与说服顺序的参考。",
+  "original_unreviewed_reasons": [],
+  "original_unreviewed_reasons_status": "历史候选，须先排除 withdrawn_reasons 和 obsolete_reason_candidates，不等于现行结论或用户确认。",
+  "user_feedback_verbatim": "开头爆点原因这里不对，没晕开的色块不是形成待解决的问题，而是结合产品增加视觉效果，同时也暗示了上妆手法简单",
+  "original_script_status": "existing_ASR_OCR_with_gaps_preserved_at_source",
+  "batch": "second20",
+  "specific_feedback": true,
+  "feedback_file": "references/cases/08.json"
+}

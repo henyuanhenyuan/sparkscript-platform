@@ -1,0 +1,78 @@
+{
+  "case_id": "C02",
+  "batch": "third6",
+  "title": "花西子小冰罐面膜",
+  "creator": "VIVI 薇薇",
+  "source_url": "https://v.douyin.com/kI-WpBfqqPg/",
+  "user_label": "部分认可",
+  "original_assistant_label": "认可",
+  "calibrated_assistant_label": "部分认可",
+  "calibration_status": "specific_feedback_calibrated",
+  "rule_ids": [
+    "R01",
+    "R02",
+    "R09",
+    "R11"
+  ],
+  "case_file": "references/corpus/C02.json",
+  "video_id": "7637711137312995827",
+  "specific_feedback": true,
+  "feedback_file": "references/cases/C02.json",
+  "user_feedback": "我的意见是部分认可。认可理由：和你的认可意见相同，视频内容和画面匹配度都是没有明显缺陷的。不认可理由：视频画面缺失美感。1.达人美颜磨皮开的过大，对比前面胡芸芸视频里皮肤质感来说差距很大，包括产品上脸的画面都会不够明显。2.产品构图的精致度也需要注意，产品构图可以参考前面胡芸芸的C咖透光水。",
+  "original_summary": "主要借鉴价值在于把清凉肤感、冰沙质地、日晒使用场景和妆前用途都变成对应画面。产品空镜与脸部演示交替，后段用另一套妆造展示底妆结果，结尾福利入口与库存话术完成行动引导。当前画面与文字证据足以支持认可，声音表现另待核听。",
+  "calibrated_summary": "部分认可。保留原有内容结构和文案—画面的对应关系；用户指出美颜磨皮削弱肤质及产品上脸效果，商品空镜构图也缺少精致度。画面能承接文案，不代表其质感和美感已经达标；可对照B05胡芸芸C咖透光水学习肤质、打光和构图。",
+  "keep_items": [
+    "开头直接上脸并让罐体同时入镜，刷开面膜与露出质地让观众立刻知道产品和用法；反向表述吸引注意后接清凉感受。",
+    "16—24秒的开盖、搅动、倾倒和手背推开，具体呈现蓝色凝胶、流动感与量感，成分说明有产品素材承接。",
+    "晒后护理到日常补水、妆前使用有清楚的场景扩展；37—39秒补上底妆动作及另一套妆造下的脸部近景。",
+    "罐体、上脸、质地和完成状态都有展示，结尾指向福利链接与库存紧迫感有明确作用。没有报出价格本身不构成缺点。",
+    "上述理由确认内容与画面的对应价值；整体仍为部分认可，须补足肤质可辨性与商品构图美感。"
+  ],
+  "redo_or_reject_items": [
+    {
+      "start": 0,
+      "end": 51.43,
+      "heading": "肤质与上脸效果被美化处理弱化",
+      "copy_summary": "整条制作/表达的用户校准，不代表定位了单一发生时刻。",
+      "quote": "",
+      "frame_times": [],
+      "visual": "依据用户对原片的反馈；本轮未重新完整播放。",
+      "reason": "用户指出磨皮过大，皮肤质感及产品上脸的可见细节不足。应保留纹理与涂抹效果，不由单张商品图推断滤镜参数。",
+      "keep": false,
+      "source": "user_feedback_20261031",
+      "temporal_scope": "whole_video_feedback"
+    },
+    {
+      "start": 0,
+      "end": 51.43,
+      "heading": "商品构图需要更精致",
+      "copy_summary": "整条制作/表达的用户校准，不代表定位了单一发生时刻。",
+      "quote": "",
+      "frame_times": [],
+      "visual": "依据用户对原片的反馈；本轮未重新完整播放。",
+      "reason": "产品质地虽可见，仍需提高背景、光线、罐体与手部关系的协调性。参照B05的商品呈现思路，不复制固定机位或布景。",
+      "keep": false,
+      "source": "user_feedback_20261031",
+      "temporal_scope": "whole_video_feedback"
+    }
+  ],
+  "withdrawn_reasons": [],
+  "source_review": "<ARCHIVE_ROOT>/2026-10-30/6条新视频独立判断/reviews/7637711137312995827.json",
+  "source_review_sha256": "a8db41862a117f47ba20f7d19214ca810c06a8fa2ad6387a10d149269b2a9ff8",
+  "first_judgment_source": "<ARCHIVE_ROOT>/2026-10-30/MCN达人内容体系/_process/feedback-20261031-six/backups/Documents/Codex/2026-10-30/6条新视频独立判断/reviews/7637711137312995827.json",
+  "evidence_status": {
+    "current_pass": "user_feedback_calibration",
+    "new_playback": false,
+    "new_audio_listen": false,
+    "new_model_call": false,
+    "source_boundary": "用户明确反馈与既有拆解；C02补充商品截图。其余没有问题不等于确认此前待核听项。",
+    "attached_image": "<ARCHIVE_ROOT>/2026-10-30/MCN达人内容体系/source-materials/feedback-20261031/C02-用户构图截图.jpg",
+    "performance": "not_verified"
+  },
+  "local_structure_candidates": [],
+  "unresolved": [
+    "已核看全部4页联系表及17.5、23、38.5秒原帧；全时间轴为2fps与场景抽帧辅助观察，不是原速连续观看。",
+    "未直接核听音轨，不能判断语气、背景音乐、音效、音乐卡点或准确声画同步。",
+    "文案依据本地ASR与可见字幕校正，花西子、冰沙、天山雪莲等以画面可见文字为参照；品牌功效、配方、促销与库存未独立验证。"
+  ]
+}

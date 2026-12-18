@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
+  <defs>
+    <linearGradient id="archBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF9F6" />
+      <stop offset="50%" stop-color="#F6F5F1" />
+      <stop offset="100%" stop-color="#F1F4F8" />
+    </linearGradient>
+    <linearGradient id="corePanel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#FAF8F5" />
+    </linearGradient>
+    <linearGradient id="gatewayBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EFECE6" />
+      <stop offset="100%" stop-color="#EAEFF5" />
+    </linearGradient>
+    <filter id="softShadow" x="-4%" y="-6%" width="108%" height="118%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#18181B" flood-opacity="0.045" />
+    </filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8" fill="none" stroke="#A19A90" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    </marker>
+    <marker id="arrWarm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8" fill="none" stroke="#9A7B5C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    </marker>
+  </defs>
+
+  <!-- Outer soft artboard -->
+  <rect x="0.5" y="0.5" width="1199" height="659" rx="22" fill="url(#archBg)" stroke="#E5E0D7" stroke-width="1" />
+
+  <!-- Title bar -->
+  <text x="44" y="44" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" letter-spacing="1.5" fill="#8C7A6B">星火智稿 · 多服务解耦系统架构</text>
+  <text x="1156" y="44" text-anchor="end" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="12" fill="#8A8884">全链路私有化部署 · 数据与模型自主可控</text>
+  <line x1="44" y1="60" x2="1156" y2="60" stroke="#E8E3DA" stroke-width="1" />
+
+  <!-- ==================== LAYER 1: FRONTEND ==================== -->
+  <g filter="url(#softShadow)">
+    <rect x="44" y="80" width="1112" height="92" rx="16" fill="#FFFFFF" stroke="#E5E0D7" stroke-width="1" />
+  </g>
+  <text x="68" y="108" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" font-weight="600" fill="#27272A">前端交互层</text>
+  <text x="1132" y="108" text-anchor="end" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#8A8884">React 19 · TypeScript · Vite 8 · 实时事件流</text>
+
+  <!-- 5 clean UI feature pills -->
+  <rect x="68" y="122" width="198" height="34" rx="8" fill="#F7F5F0" stroke="#E8E2D9" stroke-width="1" />
+  <text x="167" y="143" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="#3F3F46">研究总览看板</text>
+
+  <rect x="282" y="122" width="204" height="34" rx="8" fill="#F7F5F0" stroke="#E8E2D9" stroke-width="1" />
+  <text x="384" y="143" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="#3F3F46">五步商品研究工作台</text>
+
+  <rect x="502" y="122" width="204" height="34" rx="8" fill="#F4EDE3" stroke="#DECDB8" stroke-width="1" />
+  <text x="604" y="143" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" font-weight="600" fill="#6E5741">多稿比选与定向重写</text>
+
+  <rect x="722" y="122" width="204" height="34" rx="8" fill="#F7F5F0" stroke="#E8E2D9" stroke-width="1" />
+  <text x="824" y="143" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="#3F3F46">脚本精修与版本对照</text>
+
+  <rect x="942" y="122" width="190" height="34" rx="8" fill="#F7F5F0" stroke="#E8E2D9" stroke-width="1" />
+  <text x="1037" y="143" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="#3F3F46">四库资产与接口设置</text>
+
+  <!-- Connector Layer 1 -> Layer 2 -->
+  <line x1="600" y1="172" x2="600" y2="194" stroke="#A19A90" stroke-width="1.5" marker-end="url(#arr)" />
+
+  <!-- ==================== LAYER 2: GATEWAY ==================== -->
+  <rect x="44" y="198" width="1112" height="48" rx="12" fill="url(#gatewayBar)" stroke="#DDD7CD" stroke-width="1" />
+  <text x="68" y="227" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" font-weight="600" fill="#27272A">Nginx 统一网关层</text>
+  <text x="230" y="227" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="#64748B">预压缩静态资源缓存 · 业务接口反向代理 · 持久化 SSE 长连接透传</text>
+
+  <!-- Connector Layer 2 -> Layer 3 -->
+  <line x1="414" y1="246" x2="414" y2="270" stroke="#A19A90" stroke-width="1.5" marker-end="url(#arr)" />
+
+  <!-- ==================== LAYER 3: CORE ENGINE + DATA ACQUISITION ==================== -->
+  <!-- Left panel: Core API & Agent Engine -->
+  <g filter="url(#softShadow)">
+    <rect x="44" y="274" width="722" height="214" rx="16" fill="url(#corePanel)" stroke="#DFD8CD" stroke-width="1" />
+  </g>
+  <text x="68" y="302" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" font-weight="600" fill="#27272A">核心业务与智能体引擎</text>
+  <text x="742" y="302" text-anchor="end" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#8A8884">FastAPI · Python 3.12 · Async SQLAlchemy</text>
+
+  <!-- 2x2 sub-cards inside Core Engine -->
+  <rect x="68" y="318" width="328" height="70" rx="10" fill="#FFFFFF" stroke="#EAE4DB" stroke-width="1" />
+  <text x="84" y="344" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" font-weight="600" fill="#27272A">核心接口与权限状态机</text>
+  <text x="84" y="367" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#71717A">40+ 业务路由 · Casbin 三级权限 · 乐观锁防冲突</text>
+
+  <rect x="414" y="318" width="328" height="70" rx="10" fill="#F8F3EC" stroke="#DECDB8" stroke-width="1" />
+  <text x="430" y="344" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" font-weight="600" fill="#5C4734">LangGraph 检索与脚本生成</text>
+  <text x="430" y="367" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#7C6957">多对标融合出稿 · 证据边界校验</text>
+
+  <rect x="68" y="402" width="328" height="70" rx="10" fill="#FFFFFF" stroke="#EAE4DB" stroke-width="1" />
+  <text x="84" y="428" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" font-weight="600" fill="#27272A">离线口播转写与参考抽帧</text>
+  <text x="84" y="451" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#71717A">SenseVoice 逐句转写 · PyAV 容错抽帧</text>
+
+  <rect x="414" y="402" width="328" height="70" rx="10" fill="#FFFFFF" stroke="#EAE4DB" stroke-width="1" />
+  <text x="430" y="428" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" font-weight="600" fill="#27272A">标准工具协议与后台任务</text>
+  <text x="430" y="451" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#71717A">MCP 服务 · 开放平台接入 · 异步改写与质检进程</text>
+
+  <!-- Connector between Core Engine and Acquisition -->
+  <line x1="766" y1="380" x2="796" y2="380" stroke="#A19A90" stroke-width="1.5" marker-end="url(#arr)" />
+
+  <!-- Right panel: Multi-source Acquisition -->
+  <g filter="url(#softShadow)">
+    <rect x="800" y="274" width="356" height="214" rx="16" fill="#FFFFFF" stroke="#DFD8CD" stroke-width="1" />
+  </g>
+  <text x="824" y="302" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" font-weight="600" fill="#27272A">多源采集与自动化层</text>
+  <text x="1132" y="302" text-anchor="end" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#8A8884">内网解耦通信</text>
+
+  <rect x="824" y="318" width="308" height="44" rx="9" fill="#F6F8FA" stroke="#E2E8F0" stroke-width="1" />
+  <text x="840" y="345" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" font-weight="600" fill="#334155">Java 21 多源采集桥接</text>
+  <text x="1116" y="345" text-anchor="end" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#64748B">采样 · 榜单 · 形式识别</text>
+
+  <rect x="824" y="372" width="308" height="44" rx="9" fill="#F6F8FA" stroke="#E2E8F0" stroke-width="1" />
+  <text x="840" y="399" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" font-weight="600" fill="#334155">SearXNG 自托管搜索</text>
+  <text x="1116" y="399" text-anchor="end" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#64748B">跨平台元搜索索引</text>
+
+  <rect x="824" y="426" width="308" height="44" rx="9" fill="#F6F8FA" stroke="#E2E8F0" stroke-width="1" />
+  <text x="840" y="453" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" font-weight="600" fill="#334155">自动化采集与外部协同</text>
+  <text x="1116" y="453" text-anchor="end" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="11" fill="#64748B">内置 RPA · 影刀 · 授权桥</text>
+
+  <!-- Connectors Layer 3 -> Layer 4 -->
+  <line x1="224" y1="488" x2="224" y2="520" stroke="#A19A90" stroke-width="1.5" marker-end="url(#arr)" />
+  <line x1="600" y1="488" x2="600" y2="520" stroke="#9A7B5C" stroke-width="1.5" marker-end="url(#arrWarm)" />
+
+  <!-- ==================== LAYER 4: DATA & MODEL FOUNDATION ==================== -->
+  <!-- Card 1: PostgreSQL + pgvector -->
+  <g filter="url(#softShadow)">
+    <rect x="44" y="524" width="356" height="104" rx="16" fill="#FFFFFF" stroke="#E2DCD2" stroke-width="1" />
+  </g>
+  <rect x="64" y="542" width="76" height="22" rx="6" fill="#EDF2F7" />
+  <text x="102" y="557" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="11" font-weight="600" fill="#475569">数据与向量库</text>
+  <text x="64" y="588" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" font-weight="600" fill="#27272A">PostgreSQL 16 + pgvector</text>
+  <text x="64" y="611" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="#71717A">24 次结构迁移 · 1024 维四库语义检索索引</text>
+
+  <!-- Card 2: Model Inference -->
+  <g filter="url(#softShadow)">
+    <rect x="422" y="524" width="356" height="104" rx="16" fill="#FFFFFF" stroke="#DECDB8" stroke-width="1" />
+  </g>
+  <rect x="442" y="542" width="76" height="22" rx="6" fill="#F4EDE3" />
+  <text x="480" y="557" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="11" font-weight="600" fill="#8C7A6B">双端模型推理</text>
+  <text x="442" y="588" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" font-weight="600" fill="#27272A">Ollama / vLLM · 云端兼容接口</text>
+  <text x="442" y="611" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="#71717A">后台零代码热切换 · 兼顾隐私安全与弹性算力</text>
+
+  <!-- Arrow Fine-Tuning -> Model Inference -->
+  <line x1="800" y1="576" x2="782" y2="576" stroke="#9A7B5C" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arrWarm)" />
+
+  <!-- Card 3: QLoRA Private Training -->
+  <g filter="url(#softShadow)">
+    <rect x="800" y="524" width="356" height="104" rx="16" fill="#2B2927" stroke="#3F3B37" stroke-width="1" />
+  </g>
+  <rect x="820" y="542" width="76" height="22" rx="6" fill="#443E38" />
+  <text x="858" y="557" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="11" font-weight="600" fill="#E6D5C1">私有模型微调</text>
+  <text x="820" y="588" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" font-weight="600" fill="#FAF8F5">QLoRA 轻量化微调套件</text>
+  <text x="820" y="611" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="#BDB6AC">兼容 8GB 显存显卡 · 审定金标稿反哺推理</text>
+</svg>

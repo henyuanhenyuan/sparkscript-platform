@@ -1,0 +1,100 @@
+{
+  "case_id": "B09",
+  "source_sequence": 9,
+  "title": "抗皱眼膜｜25+熬夜",
+  "source_url": "https://v.douyin.com/rTImpvEhvbU/",
+  "video_id": "7678701137541590949",
+  "user_label": "部分认可",
+  "original_assistant_label": "部分认可",
+  "calibrated_assistant_label": "部分认可",
+  "calibration_status": "explicit_feedback_label_maintained",
+  "keep_items": [
+    {
+      "text": "证书角落小图配合口播可承担辅助背书，不必占大幅画面或解释报告数值。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "calibrated_for_this_case"
+    },
+    {
+      "text": "按用户卡审经验保留痛点和竞品标识模糊。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "calibrated_for_this_case"
+    }
+  ],
+  "redo_or_reject_items": [
+    {
+      "text": "精华量、质地特写偏后，应在讲精华卖点时前移对应特写。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "calibrated_for_this_case"
+    },
+    {
+      "text": "同场地同角度反复怼脸，补不同场景与服装的使用素材，提升丰富度。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "calibrated_for_this_case"
+    }
+  ],
+  "withdrawn_reasons": [
+    {
+      "text": "证书快闪小字，必须展示数值或解释报告才成立。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "withdrawn_for_this_case"
+    },
+    {
+      "text": "痛点状态图和竞品模糊本身是不认可理由。",
+      "source": "explicit_user_feedback_or_existing_calibration",
+      "status": "withdrawn_for_this_case"
+    }
+  ],
+  "remaining_disagreement": "无整体标签差异；理由确认范围和证据缺口仍保留。",
+  "evidence_status": {
+    "current_pass": "existing_material_consolidation_only",
+    "new_playback": false,
+    "new_audio_listen": false,
+    "new_model_call": false,
+    "source_visual_basis": "sampled_frames_ASR_OCR",
+    "independent_audio_evidence": "not_available",
+    "feedback_audio": null,
+    "source_boundary": "本轮读取用户两张截图、反馈和首轮review。原报告的5.7–10.4、10.4–20、20–32.4、32.4–42.6秒只作定位，未重新播放或核听全片；精华特写前移建议以卖点口播同步为依据，不编造新的精确剪辑时间。",
+    "attached_image_count": 2,
+    "performance": "not_verified",
+    "product_facts": "source_claims_not_verified"
+  },
+  "unresolved": [
+    "原ASR在26—30秒有缺段，已按可读字幕补重组胶原蛋白；其他短字句可能仍有识别误差。",
+    "未逐秒听审音乐与语气；不可判断真实长期功效。",
+    "主要不认可理由按用户两点重写；其他旧理由不自动等于再次确认。"
+  ],
+  "rule_ids": [
+    "R02",
+    "R03",
+    "R05",
+    "R08",
+    "R09"
+  ],
+  "obsolete_reason_candidates": [
+    "旧迁移要求报告可读、价格明确，已被本条校准覆盖，不应复用。"
+  ],
+  "source_review": "<ARCHIVE_ROOT>/2026-10-30/20条视频标准校准/reviews/7678701137541590949.json",
+  "source_review_sha256": "e9c3c30e9f338de508f22c527295868f433ba61c4e12852273787a1d12f9e7ba",
+  "source_calibration": "<ARCHIVE_ROOT>/2026-10-30/MCN达人内容体系/skills/mcn-creator-video-analysis/references/cases/09.json",
+  "source_calibration_sha256": "14198c98e2100eb9624c5b244946113a0cc8a15fd44bac56ff1b235f2d3fd45c",
+  "suggested_rule_meanings": [
+    "证书辅助背书",
+    "必要遮蔽与失焦区分",
+    "卖点与特写同步",
+    "生活化使用素材"
+  ],
+  "original_review_record_status": "historical_source_only_not_current_confirmed_reason",
+  "original_summary": "大面积银色眼膜和贴揭动作适合做开头；中段几次重复“润、嘭、眼周状态好”，有效的新信息较晚才到“一片多用”。保留演示，压缩重复状态塑造。",
+  "original_unreviewed_reasons": [
+    "报告一闪而过、字号小，观看者难以得到一个可理解结论；接着重复润开，不如把报告关键数值或体验解释清楚。",
+    "经历设定可引起共鸣，但状态图模糊、台面产品多，无法具体看出目标问题；十秒铺垫以后仍没有新演示。",
+    "12秒继续强调同一结果，信息增量较少；可以缩成一组近景，把时间让给后面的独特覆盖范围。",
+    "数量确实能看见，但前半又重复年龄教育，结尾只笼统说划算；保留实物数量，压缩泛化催单。"
+  ],
+  "original_unreviewed_reasons_status": "历史候选，须先排除 withdrawn_reasons 和 obsolete_reason_candidates，不等于现行结论或用户确认。",
+  "user_feedback_verbatim": "部分认可09:这个不认可原因是不对的，在视频里资质证书这种图片就是不需要占用画面太大篇幅，只需要缩小放在左上角或者右上角，也不需要把报告关键数值或体验解释清楚\n不认可第二点也是不对的，痛点素材和竞品logo都是需要模糊处理的，不然涉及到平台卡审\n这条视频的我认为不认可的地方是：1、产品特写画面太靠后了，说到精华的卖点可以往前放，毕竟精华的可视化很明显2、使用画面可以多一些不同场景不同服装会让画面更丰富，而不是在同一个角度同一场地反复怼脸特写",
+  "original_script_status": "existing_ASR_OCR_with_gaps_preserved_at_source",
+  "batch": "second20",
+  "specific_feedback": true,
+  "feedback_file": "references/cases/09.json"
+}

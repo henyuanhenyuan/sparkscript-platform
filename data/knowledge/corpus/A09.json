@@ -1,0 +1,99 @@
+{
+  "case_id": "A09",
+  "batch": "first10",
+  "source_label": "不认可",
+  "product_title": "韩束面霜",
+  "creator": "爱买买买的米米",
+  "source_reason_summary": "源文档不认可明显的假效果观感、过多特效、读稿痕迹、长时间静止持品和单一重复场景。问题是该表达削弱分享可信感，不是‘有特效’本身必然违规或不佳。",
+  "keep_items": [],
+  "redo_or_reject_items": [
+    {
+      "item": "开头效果呈现让源评审感到作假",
+      "source_lines": [
+        673,
+        677
+      ],
+      "why": "保留‘源文档判断为假效果感’的归属，不能无原片核验就断言造假事实。",
+      "kind": "trust_presentation"
+    },
+    {
+      "item": "特效过多，损害KOC自然感",
+      "source_lines": [
+        679,
+        681
+      ],
+      "why": "视觉处理未服务真实使用表达。",
+      "kind": "editing"
+    },
+    {
+      "item": "读稿和长时间静止持品",
+      "source_lines": [
+        683,
+        685
+      ],
+      "why": "互动、演示及信息推进不足，镜头缺少变化。",
+      "kind": "creator"
+    },
+    {
+      "item": "使用场景单一且重复",
+      "source_lines": [
+        687,
+        687
+      ],
+      "why": "重复画面没有增加新的体验或产品信息。",
+      "kind": "scene"
+    }
+  ],
+  "rule_candidates": [
+    {
+      "id": "effects_and_demonstration_trust",
+      "rule": "当效果处理、剪辑特效造成明显假效果感或遮盖使用过程时，需评估信任损失；不能把特效数量单独作为禁用规则。",
+      "scope": "以自然体验分享为目标、且源片有具体可指认表现的案例。",
+      "source_lines": [
+        675,
+        681
+      ]
+    },
+    {
+      "id": "creator_interaction_information",
+      "rule": "静止持品和读稿若持续且没有新的产品互动或信息，会削弱达人分享表达。",
+      "scope": "以具体时段/行为说明，不要求每秒动作或禁止持品口播。",
+      "source_lines": [
+        683,
+        687
+      ]
+    }
+  ],
+  "unresolved": [
+    "‘作假’为源文档的观感评价，本轮没有独立原片证据可证明制作造假。",
+    "源文案的代言人、研发、成分百分比和功效说法未核验；本轮不沿用曲奇明星排除规则，也不据此证明商品事实。",
+    "无本例精确问题时间码。"
+  ],
+  "source_url": "https://v.douyin.com/6f8W9Wu6Eok/",
+  "source_lines": {
+    "start": 641,
+    "end": 688
+  },
+  "source_document": "<ARCHIVE_DOWNLOADS>/达人带货视频拆解首批.md",
+  "source_sha256": "d63711396bc4c61254a18e1686632e511e1d62204a3e0f1b55981241084c5edc",
+  "source_image_reference_count": 3,
+  "evidence_status": {
+    "mode": "document_based",
+    "new_video_review": false,
+    "new_audio_review": false,
+    "new_image_review": false,
+    "source_evaluation_preserved": true,
+    "video_id_resolved": false
+  },
+  "title": "韩束面霜",
+  "user_label": "不认可",
+  "original_assistant_label": null,
+  "calibrated_assistant_label": null,
+  "calibration_status": "user_source_document",
+  "withdrawn_reasons": [],
+  "obsolete_reason_candidates": [],
+  "specific_feedback": false,
+  "rule_ids": [
+    "R05"
+  ]
+}
